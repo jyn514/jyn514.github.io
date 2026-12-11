@@ -1,5 +1,5 @@
 ---
-title: "A rising tide raises all rents"
+title: "a rising tide raises all rents"
 date: 2026-10-25
 description: "If AI restructures the economy, who benefits?"
 taxonomies:
