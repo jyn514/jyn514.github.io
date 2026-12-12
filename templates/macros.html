@@ -25,6 +25,30 @@
 </li>
 {% endmacro %}
 
+{% macro series_navigation(part, total, path, title, next_post=false) -%}
+<p>This post is part {{ part }}/{{ total }} of <a href="{{ path }}">{{ title }}</a>.
+{%- if next_post %}
+The next {% if part == total - 1 %} and last {% endif %}post is <a href="{{ next_post.path }}" rel="next">{{ next_post.title | safe }}</a>.
+{%- endif %}</p>
+<hr />
+{%- endmacro %}
+
+{% macro build_system_series_navigation(post) -%}
+  {%- set kind = "four-posts-about-build-systems" -%}
+  {%- if kind in post.taxonomies -%}
+    {%- set part = post.taxonomies[kind] | first | int -%}
+    {%- set series = get_taxonomy(kind=kind) -%}
+    {%- set total = series.items | length -%}
+    {%- set next_post = false -%}
+    {%- if part < total -%}
+      {%- set next_part = part + 1 -%}
+      {%- set next_term = series.items | filter(attribute="name", value=next_part | as_str) | first -%}
+      {%- set next_post = next_term.pages | first -%}
+    {%- endif -%}
+    {{- self::series_navigation(part=part, total=total, path="/" ~ kind ~ "/", title="a series about build systems", next_post=next_post) -}}
+  {%- endif -%}
+{%- endmacro %}
+
 {#
 {%- macro format_content(resource) %}
 	{%- set content = resource.content %}

@@ -13,9 +13,7 @@ extra:
   fedi: https://tech.lgbt/@jyn/115667410263622000
 description: I want a way to gradually transition existing builds to be hermetic.
 ---
-This post is part 4/4 of [a series about build systems](/four-posts-about-build-systems/).
 
----
 {% quote(author="Steve Klabnik", url="https://steveklabnik.com/writing/i-see-a-future-in-jj/") %}
 
 The market fit is interesting. Git has clearly won, it has all of the mindshare, but since you can use jj to work on Git repositories, it can be adopted incrementally. This is, in my opinion, the only viable way to introduce a new VCS: it has to be able to be partially adopted.

@@ -12,10 +12,6 @@ taxonomies:
 description: an overview of what builds for complicated projects have to think about
 ---
 
-This post is part 1/4 of [a series about build systems](/four-posts-about-build-systems/).
-The next post is [negative build dependencies](/negative-build-dependencies/).
-
----
 {% quote(author="Qyriad", username=true, url="https://chaos.social/@Qyriad/111349762684384063") %}
 
 If I am even TEMPTED to use `sed`, in my goddamn build system, you have lost.

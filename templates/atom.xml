@@ -1,3 +1,4 @@
+{% import "macros.html" as macros -%}
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-stylesheet href="/atom.xsl" type="text/xsl"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="{{ lang }}">
@@ -48,7 +49,7 @@
         {% if page.description %}
         <summary type="html">{{ page.description }}</summary>
         {% endif %}
-        <content type="html" xml:base="{{ page.permalink | escape_xml | safe }}">{{ page.content }}</content>
+        <content type="html" xml:base="{{ page.permalink | escape_xml | safe }}">{{ macros::build_system_series_navigation(post=page) | escape_xml | safe }}{{ page.content }}</content>
     </entry>
     {%- endfor %}
 </feed>
