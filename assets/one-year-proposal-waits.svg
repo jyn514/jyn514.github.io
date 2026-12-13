@@ -1,0 +1,158 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="880" height="480" role="img" aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif">
+  <title id="title">Rust’s language proposals often wait longer</title>
+  <desc id="desc">Percentage of proposals with no recorded decision or other final exit 365 days after opening, by filing year. Rust T-lang was at 73–76% in 2025. Ranges show incomplete follow-up.</desc>
+  <rect x="0" y="0" width="880" height="480" fill="white" stroke="none" rx="0" opacity="1" />
+  <text x="25" y="43" font-size="32" font-weight="bold" text-anchor="start" fill="#253046">Rust’s language proposals often wait longer</text>
+  <text x="25" y="75" font-size="19" font-weight="normal" text-anchor="start" fill="#253046">Percentage of proposals still waiting after one year</text>
+  <line x1="27" y1="109" x2="53" y2="109" stroke="#9c3d21" stroke-width="4" />
+  <text x="60" y="115" font-size="17" font-weight="bold" text-anchor="start" fill="#253046">Rust (T-lang)</text>
+  <line x1="207" y1="109" x2="233" y2="109" stroke="#8a6518" stroke-width="2.7" stroke-dasharray="5 3" />
+  <text x="240" y="115" font-size="17" font-weight="normal" text-anchor="start" fill="#253046">Rust (all RFCs)</text>
+  <line x1="406" y1="109" x2="432" y2="109" stroke="#693b90" stroke-width="2.7" />
+  <text x="439" y="115" font-size="17" font-weight="normal" text-anchor="start" fill="#253046">Python</text>
+  <line x1="543" y1="109" x2="569" y2="109" stroke="#165c9c" stroke-width="2.7" />
+  <text x="576" y="115" font-size="17" font-weight="normal" text-anchor="start" fill="#253046">Swift</text>
+  <line x1="655" y1="109" x2="681" y2="109" stroke="#126a54" stroke-width="2.7" />
+  <text x="688" y="115" font-size="17" font-weight="normal" text-anchor="start" fill="#253046">Go</text>
+  <line x1="66" y1="362" x2="836" y2="362" stroke="#aab5c5" stroke-width="1" />
+  <line x1="66" y1="307.5" x2="836" y2="307.5" stroke="#e0e6ee" stroke-width="1" />
+  <line x1="66" y1="253" x2="836" y2="253" stroke="#e0e6ee" stroke-width="1" />
+  <line x1="66" y1="198.5" x2="836" y2="198.5" stroke="#e0e6ee" stroke-width="1" />
+  <line x1="66" y1="144" x2="836" y2="144" stroke="#e0e6ee" stroke-width="1" />
+  <text x="57" y="367" font-size="15" font-weight="normal" text-anchor="end" fill="#516077">0%</text>
+  <text x="57" y="312.5" font-size="15" font-weight="normal" text-anchor="end" fill="#516077">25%</text>
+  <text x="57" y="258" font-size="15" font-weight="normal" text-anchor="end" fill="#516077">50%</text>
+  <text x="57" y="203.5" font-size="15" font-weight="normal" text-anchor="end" fill="#516077">75%</text>
+  <text x="57" y="149" font-size="15" font-weight="normal" text-anchor="end" fill="#516077">100%</text>
+  <text x="90" y="386" font-size="16" font-weight="normal" text-anchor="middle" fill="#516077">2019</text>
+  <text x="189.714" y="386" font-size="16" font-weight="normal" text-anchor="middle" fill="#516077">2020</text>
+  <text x="289.429" y="386" font-size="16" font-weight="normal" text-anchor="middle" fill="#516077">2021</text>
+  <text x="389.143" y="386" font-size="16" font-weight="normal" text-anchor="middle" fill="#516077">2022</text>
+  <text x="488.857" y="386" font-size="16" font-weight="normal" text-anchor="middle" fill="#516077">2023</text>
+  <text x="588.571" y="386" font-size="16" font-weight="normal" text-anchor="middle" fill="#516077">2024</text>
+  <text x="688.286" y="386" font-size="16" font-weight="normal" text-anchor="middle" fill="#516077">2025</text>
+  <text x="788" y="386" font-size="16" font-weight="normal" text-anchor="middle" fill="#516077">2026*</text>
+  <circle cx="90" cy="328.584" r="3.3" fill="#126a54" stroke="white" stroke-width="1" />
+  <line x1="90" y1="328.584" x2="189.714" y2="327.938" stroke="white" stroke-width="5.5" />
+  <line x1="90" y1="328.584" x2="189.714" y2="327.938" stroke="#126a54" stroke-width="2.5" />
+  <circle cx="189.714" cy="327.938" r="3.3" fill="#126a54" stroke="white" stroke-width="1" />
+  <line x1="189.714" y1="327.938" x2="289.429" y2="330.857" stroke="white" stroke-width="5.5" />
+  <line x1="189.714" y1="327.938" x2="289.429" y2="330.857" stroke="#126a54" stroke-width="2.5" />
+  <circle cx="289.429" cy="330.857" r="3.3" fill="#126a54" stroke="white" stroke-width="1" />
+  <line x1="289.429" y1="330.857" x2="389.143" y2="323.323" stroke="white" stroke-width="5.5" />
+  <line x1="289.429" y1="330.857" x2="389.143" y2="323.323" stroke="#126a54" stroke-width="2.5" />
+  <circle cx="389.143" cy="323.323" r="3.3" fill="#126a54" stroke="white" stroke-width="1" />
+  <line x1="389.143" y1="323.323" x2="488.857" y2="334.405" stroke="white" stroke-width="5.5" />
+  <line x1="389.143" y1="323.323" x2="488.857" y2="334.405" stroke="#126a54" stroke-width="2.5" />
+  <circle cx="488.857" cy="334.405" r="3.3" fill="#126a54" stroke="white" stroke-width="1" />
+  <line x1="488.857" y1="334.405" x2="588.571" y2="353.722" stroke="white" stroke-width="5.5" />
+  <line x1="488.857" y1="334.405" x2="588.571" y2="353.722" stroke="#126a54" stroke-width="2.5" />
+  <circle cx="588.571" cy="353.722" r="3.3" fill="#126a54" stroke="white" stroke-width="1" />
+  <line x1="588.571" y1="353.722" x2="688.286" y2="351.619" stroke="white" stroke-width="5.5" />
+  <line x1="588.571" y1="353.722" x2="688.286" y2="351.619" stroke="#126a54" stroke-width="2.5" stroke-dasharray="4 4" />
+  <line x1="688.286" y1="351.619" x2="688.286" y2="344.698" stroke="#126a54" stroke-width="2.5" />
+  <line x1="684.286" y1="351.619" x2="692.286" y2="351.619" stroke="#126a54" stroke-width="2" />
+  <line x1="684.286" y1="344.698" x2="692.286" y2="344.698" stroke="#126a54" stroke-width="2" />
+  <line x1="814" y1="362" x2="814" y2="325.667" stroke="#126a54" stroke-width="2.5" />
+  <line x1="810" y1="362" x2="818" y2="362" stroke="#126a54" stroke-width="2" />
+  <line x1="810" y1="325.667" x2="818" y2="325.667" stroke="#126a54" stroke-width="2" />
+  <circle cx="90" cy="301.163" r="3.3" fill="#165c9c" stroke="white" stroke-width="1" />
+  <line x1="90" y1="301.163" x2="189.714" y2="323.071" stroke="white" stroke-width="5.5" />
+  <line x1="90" y1="301.163" x2="189.714" y2="323.071" stroke="#165c9c" stroke-width="2.5" />
+  <circle cx="189.714" cy="323.071" r="3.3" fill="#165c9c" stroke="white" stroke-width="1" />
+  <line x1="189.714" y1="323.071" x2="289.429" y2="338.304" stroke="white" stroke-width="5.5" />
+  <line x1="189.714" y1="323.071" x2="289.429" y2="338.304" stroke="#165c9c" stroke-width="2.5" />
+  <circle cx="289.429" cy="338.304" r="3.3" fill="#165c9c" stroke="white" stroke-width="1" />
+  <line x1="289.429" y1="338.304" x2="389.143" y2="332.654" stroke="white" stroke-width="5.5" />
+  <line x1="289.429" y1="338.304" x2="389.143" y2="332.654" stroke="#165c9c" stroke-width="2.5" />
+  <circle cx="389.143" cy="332.654" r="3.3" fill="#165c9c" stroke="white" stroke-width="1" />
+  <line x1="389.143" y1="332.654" x2="488.857" y2="298.582" stroke="white" stroke-width="5.5" />
+  <line x1="389.143" y1="332.654" x2="488.857" y2="298.582" stroke="#165c9c" stroke-width="2.5" />
+  <circle cx="488.857" cy="298.582" r="3.3" fill="#165c9c" stroke="white" stroke-width="1" />
+  <line x1="488.857" y1="298.582" x2="588.571" y2="336.651" stroke="white" stroke-width="5.5" />
+  <line x1="488.857" y1="298.582" x2="588.571" y2="336.651" stroke="#165c9c" stroke-width="2.5" />
+  <circle cx="588.571" cy="336.651" r="3.3" fill="#165c9c" stroke="white" stroke-width="1" />
+  <line x1="588.571" y1="336.651" x2="688.286" y2="309.519" stroke="white" stroke-width="5.5" />
+  <line x1="588.571" y1="336.651" x2="688.286" y2="309.519" stroke="#165c9c" stroke-width="2.5" />
+  <circle cx="688.286" cy="309.519" r="3.3" fill="#165c9c" stroke="white" stroke-width="1" />
+  <line x1="801" y1="362" x2="801" y2="270.211" stroke="#165c9c" stroke-width="2.5" />
+  <line x1="797" y1="362" x2="805" y2="362" stroke="#165c9c" stroke-width="2" />
+  <line x1="797" y1="270.211" x2="805" y2="270.211" stroke="#165c9c" stroke-width="2" />
+  <circle cx="90" cy="299.714" r="3.3" fill="#693b90" stroke="white" stroke-width="1" />
+  <line x1="90" y1="299.714" x2="189.714" y2="322.364" stroke="white" stroke-width="5.5" />
+  <line x1="90" y1="299.714" x2="189.714" y2="322.364" stroke="#693b90" stroke-width="2.5" />
+  <circle cx="189.714" cy="322.364" r="3.3" fill="#693b90" stroke="white" stroke-width="1" />
+  <line x1="189.714" y1="322.364" x2="289.429" y2="272.235" stroke="white" stroke-width="5.5" />
+  <line x1="189.714" y1="322.364" x2="289.429" y2="272.235" stroke="#693b90" stroke-width="2.5" />
+  <circle cx="289.429" cy="272.235" r="3.3" fill="#693b90" stroke="white" stroke-width="1" />
+  <line x1="289.429" y1="272.235" x2="389.143" y2="323.529" stroke="white" stroke-width="5.5" />
+  <line x1="289.429" y1="272.235" x2="389.143" y2="323.529" stroke="#693b90" stroke-width="2.5" />
+  <circle cx="389.143" cy="323.529" r="3.3" fill="#693b90" stroke="white" stroke-width="1" />
+  <line x1="389.143" y1="323.529" x2="488.857" y2="265.111" stroke="white" stroke-width="5.5" />
+  <line x1="389.143" y1="323.529" x2="488.857" y2="265.111" stroke="#693b90" stroke-width="2.5" />
+  <circle cx="488.857" cy="265.111" r="3.3" fill="#693b90" stroke="white" stroke-width="1" />
+  <line x1="488.857" y1="265.111" x2="588.571" y2="293.158" stroke="white" stroke-width="5.5" />
+  <line x1="488.857" y1="265.111" x2="588.571" y2="293.158" stroke="#693b90" stroke-width="2.5" />
+  <circle cx="588.571" cy="293.158" r="3.3" fill="#693b90" stroke="white" stroke-width="1" />
+  <line x1="588.571" y1="293.158" x2="688.286" y2="276.121" stroke="white" stroke-width="5.5" />
+  <line x1="588.571" y1="293.158" x2="688.286" y2="276.121" stroke="#693b90" stroke-width="2.5" stroke-dasharray="4 4" />
+  <line x1="688.286" y1="276.121" x2="688.286" y2="262.909" stroke="#693b90" stroke-width="2.5" />
+  <line x1="684.286" y1="276.121" x2="692.286" y2="276.121" stroke="#693b90" stroke-width="2" />
+  <line x1="684.286" y1="262.909" x2="692.286" y2="262.909" stroke="#693b90" stroke-width="2" />
+  <line x1="788" y1="362" x2="788" y2="187.6" stroke="#693b90" stroke-width="2.5" />
+  <line x1="784" y1="362" x2="792" y2="362" stroke="#693b90" stroke-width="2" />
+  <line x1="784" y1="187.6" x2="792" y2="187.6" stroke="#693b90" stroke-width="2" />
+  <circle cx="90" cy="254.313" r="3.3" fill="#8a6518" stroke="white" stroke-width="1" />
+  <line x1="90" y1="254.313" x2="189.714" y2="298.417" stroke="white" stroke-width="5.5" />
+  <line x1="90" y1="254.313" x2="189.714" y2="298.417" stroke="#8a6518" stroke-width="2.5" stroke-dasharray="5 3" />
+  <circle cx="189.714" cy="298.417" r="3.3" fill="#8a6518" stroke="white" stroke-width="1" />
+  <line x1="189.714" y1="298.417" x2="289.429" y2="289.333" stroke="white" stroke-width="5.5" />
+  <line x1="189.714" y1="298.417" x2="289.429" y2="289.333" stroke="#8a6518" stroke-width="2.5" stroke-dasharray="5 3" />
+  <circle cx="289.429" cy="289.333" r="3.3" fill="#8a6518" stroke="white" stroke-width="1" />
+  <line x1="289.429" y1="289.333" x2="389.143" y2="268.571" stroke="white" stroke-width="5.5" />
+  <line x1="289.429" y1="289.333" x2="389.143" y2="268.571" stroke="#8a6518" stroke-width="2.5" stroke-dasharray="5 3" />
+  <circle cx="389.143" cy="268.571" r="3.3" fill="#8a6518" stroke="white" stroke-width="1" />
+  <line x1="389.143" y1="268.571" x2="488.857" y2="259.412" stroke="white" stroke-width="5.5" />
+  <line x1="389.143" y1="268.571" x2="488.857" y2="259.412" stroke="#8a6518" stroke-width="2.5" stroke-dasharray="5 3" />
+  <circle cx="488.857" cy="259.412" r="3.3" fill="#8a6518" stroke="white" stroke-width="1" />
+  <line x1="488.857" y1="259.412" x2="588.571" y2="259.288" stroke="white" stroke-width="5.5" />
+  <line x1="488.857" y1="259.412" x2="588.571" y2="259.288" stroke="#8a6518" stroke-width="2.5" stroke-dasharray="5 3" />
+  <circle cx="588.571" cy="259.288" r="3.3" fill="#8a6518" stroke="white" stroke-width="1" />
+  <line x1="588.571" y1="259.288" x2="688.286" y2="243.657" stroke="white" stroke-width="5.5" />
+  <line x1="588.571" y1="259.288" x2="688.286" y2="243.657" stroke="#8a6518" stroke-width="2.5" stroke-dasharray="4 4" />
+  <line x1="688.286" y1="243.657" x2="688.286" y2="240.543" stroke="#8a6518" stroke-width="2.5" />
+  <line x1="684.286" y1="243.657" x2="692.286" y2="243.657" stroke="#8a6518" stroke-width="2" />
+  <line x1="684.286" y1="240.543" x2="692.286" y2="240.543" stroke="#8a6518" stroke-width="2" />
+  <line x1="775" y1="362" x2="775" y2="274.194" stroke="#8a6518" stroke-width="2.5" />
+  <line x1="771" y1="362" x2="779" y2="362" stroke="#8a6518" stroke-width="2" />
+  <line x1="771" y1="274.194" x2="779" y2="274.194" stroke="#8a6518" stroke-width="2" />
+  <circle cx="90" cy="264.474" r="4.5" fill="#9c3d21" stroke="white" stroke-width="1" />
+  <line x1="90" y1="264.474" x2="189.714" y2="274.8" stroke="white" stroke-width="7" />
+  <line x1="90" y1="264.474" x2="189.714" y2="274.8" stroke="#9c3d21" stroke-width="4" />
+  <circle cx="189.714" cy="274.8" r="4.5" fill="#9c3d21" stroke="white" stroke-width="1" />
+  <line x1="189.714" y1="274.8" x2="289.429" y2="274.8" stroke="white" stroke-width="7" />
+  <line x1="189.714" y1="274.8" x2="289.429" y2="274.8" stroke="#9c3d21" stroke-width="4" />
+  <circle cx="289.429" cy="274.8" r="4.5" fill="#9c3d21" stroke="white" stroke-width="1" />
+  <line x1="289.429" y1="274.8" x2="389.143" y2="274.8" stroke="white" stroke-width="7" />
+  <line x1="289.429" y1="274.8" x2="389.143" y2="274.8" stroke="#9c3d21" stroke-width="4" />
+  <circle cx="389.143" cy="274.8" r="4.5" fill="#9c3d21" stroke="white" stroke-width="1" />
+  <line x1="389.143" y1="274.8" x2="488.857" y2="249.484" stroke="white" stroke-width="7" />
+  <line x1="389.143" y1="274.8" x2="488.857" y2="249.484" stroke="#9c3d21" stroke-width="4" />
+  <circle cx="488.857" cy="249.484" r="4.5" fill="#9c3d21" stroke="white" stroke-width="1" />
+  <line x1="488.857" y1="249.484" x2="588.571" y2="223.273" stroke="white" stroke-width="7" />
+  <line x1="488.857" y1="249.484" x2="588.571" y2="223.273" stroke="#9c3d21" stroke-width="4" />
+  <circle cx="588.571" cy="223.273" r="4.5" fill="#9c3d21" stroke="white" stroke-width="1" />
+  <line x1="588.571" y1="223.273" x2="688.286" y2="202.488" stroke="white" stroke-width="7" />
+  <line x1="588.571" y1="223.273" x2="688.286" y2="202.488" stroke="#9c3d21" stroke-width="4" stroke-dasharray="4 4" />
+  <line x1="688.286" y1="202.488" x2="688.286" y2="197.171" stroke="#9c3d21" stroke-width="4" />
+  <line x1="684.286" y1="202.488" x2="692.286" y2="202.488" stroke="#9c3d21" stroke-width="2" />
+  <line x1="684.286" y1="197.171" x2="692.286" y2="197.171" stroke="#9c3d21" stroke-width="2" />
+  <text x="688.286" y="184.171" font-size="18" font-weight="bold" text-anchor="middle" fill="#9c3d21">73–76%</text>
+  <line x1="762" y1="362" x2="762" y2="228.387" stroke="#9c3d21" stroke-width="4" />
+  <line x1="758" y1="362" x2="766" y2="362" stroke="#9c3d21" stroke-width="2" />
+  <line x1="758" y1="228.387" x2="766" y2="228.387" stroke="#9c3d21" stroke-width="2" />
+  <text x="450" y="413" font-size="17" font-weight="normal" text-anchor="middle" fill="#253046">Filing year</text>
+  <text x="25" y="443" font-size="14" font-weight="normal" text-anchor="start" fill="#516077">*2026 is partial. Bars show what incomplete follow-up allows.</text>
+  <text x="25" y="465" font-size="14" font-weight="normal" text-anchor="start" fill="#516077">All Rust RFCs includes T-lang. Go uses the language label or a spec: title.</text>
+</svg>

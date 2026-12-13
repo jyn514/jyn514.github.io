@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Open Source is about design work</title>
+    
+    <meta name="description" content="the one thing Bezos can&#x27;t do is design a good interface">
+    
+    <meta name="author" content="jyn">
+
+    <link rel="alternate" type="application/atom+xml" title="the website of jyn" href="/atom.xml">
+    <link rel="icon" type="image/x-icon" href="https://jyn.dev/favicon.jpg">
+    <script src="/main.js?v=oQqX8u2lnlfSbG6ogg77FNPBlo+sQ5BJYIIHF+xZPzKwvbI0js2W0lrYAGLh&#x2F;KNX" defer></script>
+    <link rel="stylesheet" href="/minima.css?v=YgDJHTWTuWlUCmRYi+uD7XfeRTVkvl+fmrhg4Kcl53VAbsVekMe2bClmXNnGcqM5">
+</head>
+<body>
+      <header class="site-header" role="banner">
+
+      <div class="wrapper">
+        <a class="site-title" href="/">the website of jyn</a>
+
+        
+        
+          <nav class="site-nav">
+            <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+            <label for="nav-trigger">
+              <span class="menu-icon">
+                <svg viewBox="0 0 18 15" width="18px" height="15px">
+                  <title>menu</title>
+                  <path fill="#424242" d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.031C17.335,0,18,0.665,18,1.484L18,1.484z"/>
+                  <path fill="#424242" d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0c0-0.82,0.665-1.484,1.484-1.484 h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z"/>
+                  <path fill="#424242" d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z"/>
+                </svg>
+              </span>
+            </label>
+
+            <div class="trigger">
+              
+                
+                
+              
+                
+                
+                <a class="page-link" href="&#x2F;liberating&#x2F;">computers should be liberating</a>
+                
+              
+                
+                
+                <a class="page-link" href="&#x2F;about&#x2F;">about</a>
+                
+              
+                
+                
+                <a class="page-link" href="&#x2F;talks&#x2F;">talks</a>
+                
+              
+                <a class="page-link" href="/computer-of-the-future">the computer of the next 200 years</a>
+                <!-- <a class="page-link" href="/four-posts-about-build-systems">four posts about build systems</a> -->
+            </div>
+          </nav>
+        
+      </div>
+    </header>
+
+    <main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        
+<article class="post" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-header">
+		<h1 title="the one thing Bezos can&#x27;t do is design a good interface" class="post-title" itemprop="name headline">Open Source is about design work</h1>
+    <p class="post-meta">
+      <time datetime="2026-12-11" itemprop="datePublished">
+        2026-12-11
+      </time>
+      
+      
+      
+    </p>
+  </header>
+
+  
+
+	
+
+
+<div class=toc-container><div class="toc-content">
+	<details><summary>Table of contents</summary>
+	
+<ol class=toc>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#llms-are-good-at-prototyping-and-drudge-work">LLMs are good at prototyping and drudge work</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#llms-still-generate-a-lot-of-bad-code">LLMs still generate a lot of bad code</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#llms-are-bad-at-interface-design">LLMs are bad at interface design</a>
+		
+
+<ol class=toc>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#llms-are-not-lazy">LLMs are not lazy</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#llms-have-no-concept-of-writing-for-an-audience">LLMs have no concept of writing for an audience</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#llms-do-not-design-for-change-or-reuse">LLMs do not design for change or reuse</a>
+		
+	</li>
+		</ol>
+	</li>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#some-programs-require-interface-design">Some programs require interface design</a>
+		
+
+<ol class=toc>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#libraries">Libraries</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#oss-projects">OSS projects</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#soundness">Soundness</a>
+		
+	</li>
+		</ol>
+	</li>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#open-source-should-refocus-around-design-work">Open Source should refocus around design work</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#what-do-you-mean-by-design-work">What do you mean by design work?</a>
+		
+
+<ol class=toc>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#monoliths-are-self-defeating">Monoliths are self-defeating</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#decoupled-extensibility">Decoupled extensibility</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#extensibility-and-llms">Extensibility and LLMs</a>
+		
+	</li>
+		</ol>
+	</li>
+	<li>
+		<a href="https://jyn.dev/open-source-is-about-interface-design/#every-new-beginning-comes-from-some-other-beginning-s-end">Every new beginning comes from some other beginning&#x27;s end</a>
+		
+	</li>
+		</ol></details></div></div>
+	
+
+  
+
+  <div class="post-content" itemprop="articleBody">
+    
+    
+    
+    
+      
+        
+      
+        
+      
+        
+          
+            
+            
+          
+          <p>This post is part 3/4 of <a href="&#x2F;rust-llms-and-open-source-funding&#x2F;">What should Rust do about AI reimplementations?</a>.
+The next  and last post is <a href="&#x2F;rust-needs-to-decentralize&#x2F;" rel="next">Rust needs to decentralize</a>.</p>
+<hr />
+        
+      
+        
+      
+    
+    <figure>
+<blockquote cite="https://youtu.be/XZ3w_jec1v8?si=POimPmRnHlJ0TnqV&t=1741">
+<p>There's one thing Jeff [Bezos] can't do, and that's make a simple, easy to use interface.</p>
+</blockquote>
+<figcaption>
+<cite ><a href="https://youtu.be/XZ3w_jec1v8?si=POimPmRnHlJ0TnqV&t=1741">Evan Czaplicki</a></cite>
+</figcaption>
+</figure>
+<p>What is open source's comparative advantage?
+Why is it that dozens of the biggest tech companies in the world, with ~infinite LLM tokens and compute, tens of thousands of engineers, and more money than God, are paying a group of volunteers to build software? <sup class="footnote-reference" id="fr-11-1"><a href="#fn-11">1</a></sup></p>
+<p>Design work.</p>
+<h3 id="llms-are-good-at-prototyping-and-drudge-work">LLMs are good at prototyping and drudge work<a class="zola-anchor" href="#llms-are-good-at-prototyping-and-drudge-work" aria-label="Anchor link for: llms-are-good-at-prototyping-and-drudge-work"></a>
+</h3>
+<p>LLMs are really good at writing code, and they're getting better.
+As <a href="https://jyn.dev/tokens-too-cheap-to-meter/">the price of tokens goes to zero</a>, it's becoming easier and easier to throw projects together at a fraction of the time and cost <sup class="footnote-reference" id="fr-9-1"><a href="#fn-9">2</a></sup>.
+You can vibe-code a <a href="https://simonwillison.net/2025/Dec/23/cooking-with-claude/">custom app for a single recipe</a>, <a href="https://simonklee.dk/personal-software">build a Terraria clone in a few days</a>, or <a href="https://bun.com/blog/bun-in-rust">port a complicated language runtime from Zig to Rust in 3 months</a>.
+Software can be <strong><a href="https://gwern.net/doc/technology/2004-03-30-shirky-situatedsoftware.html">situated</a></strong> and <strong><a href="https://nothingisnttrivial.com/vines.html">malleable</a></strong> in a way it never was before.
+In many ways I think this is very <a href="https://jyn.dev/operators-not-users-and-programmers/">empowering</a>.</p>
+<h3 id="llms-still-generate-a-lot-of-bad-code">LLMs still generate a lot of bad code<a class="zola-anchor" href="#llms-still-generate-a-lot-of-bad-code" aria-label="Anchor link for: llms-still-generate-a-lot-of-bad-code"></a>
+</h3>
+<p>But this isn't the whole story.
+We're also seeing plenty of software that is, frankly, garbage.
+And even excluding the garbage, there's plenty more that is "write-only"—in practice, you need an LLM even to read it, let alone modify it.
+I see this as a resurgence of "source-available" code, as opposed to Open Source in the sense of a community around a shared technical artifact.</p>
+<p>What makes the difference?
+Why are some LLM outputs useful and us<em>able</em>, while others aren't?</p>
+<p>I think it's quite simple: useful outputs have had a lot of effort put into them by the person driving the LLM.
+The problem is the <a href="https://blog.rust-lang.org/inside-rust/2026/08/05/rust-langrust-is-adopting-an-llm-policy/#technical-products-no-longer-indicate-effort">effort shows up in different ways</a> than it did a year ago.
+You can't trust a flashy website, extensive <sup class="footnote-reference" id="fr-4-1"><a href="#fn-4">3</a></sup> tests, or detailed documentation.
+Instead, effort shows up through play-testing; careful comparison of tradeoffs; and building on prior art rather than rewriting the world.
+Often, this is operationalized as a specification that an LLM builds from, but it can be docs or well-designed tests as well, or just a codebase that's been through many iterations.</p>
+<p>In particular, I think effort is most visible in large programs.
+And I mean large in a very specific sense here:
+Large enough that you can't hold the whole program in your head, or in this case, an LLM's context window.
+At that point, garbage write-only code comes back to bite you, because you have to play whack-a-mole with all the bugs.
+It doesn't help to have a <a href="https://daniel.haxx.se/blog/2026/04/22/high-quality-chaos/">magic bug-finding AI</a> if every fix makes the program <a href="https://jyn.dev/technical-debt-is-different-from-technical-risk/">harder to modify</a>.</p>
+<p>We as programmers know this!
+As Rich Hickey <a href="https://youtu.be/SxdOUGdseq4?si=4rbSCFP7qUMGi92X&amp;t=1398">says</a>:</p>
+<blockquote>
+<p>We actually can't get much smarter. We're not going to move our brains closer to the complexity. We have to make things near by simplifying them.
+[...] The average juggler can do three balls. The most amazing juggler in the world can do, like, 9 balls or 12 or something like that. They can't do 20 or 100. We're all very limited. Compared to the complexity we can create, we're all statistically at the same point in our ability to understand it, which is not very good.</p>
+</blockquote>
+<h2 id="llms-are-bad-at-interface-design">LLMs are bad at interface design<a class="zola-anchor" href="#llms-are-bad-at-interface-design" aria-label="Anchor link for: llms-are-bad-at-interface-design"></a>
+</h2>
+<p>For the sake of argument, let's grant that frontier LLMs can juggle 12 or 15 balls at once, and maybe in a year they'll be able to juggle 20 or 30.
+This doesn't actually help them build large programs!
+The "traditional" way (as much as anything can be called that in this crazy new fast-moving world) to get LLMs to build large programs is to <a href="https://www.anthropic.com/research/building-c-compiler">give them a massive test suite</a> and tell them to get it to pass.
+I think this has a lot in common with what Hickey calls <a href="https://youtu.be/SxdOUGdseq4?si=n17lKpUXBw5KqjAT&amp;t=932">"guardrail programming"</a>:</p>
+<blockquote>
+<p>We're like: I can make change because I have tests. Who does that? Who drives their car around banging against the guardrail saying, "Whoa! I'm glad I've got these guardrails because I'd never make it to the show on time."
+[...] Do the guardrails help you get to where you want to go? Like, do guardrails guide you places? No. There are guardrails everywhere. They don't point your car in any particular direction.</p>
+</blockquote>
+<p>Normally, we can at least assume that a program is <em>mostly</em> right.
+If it passes the tests, it's probably right in other similar cases nearby, even if it's wrong in some trickier cases.
+For LLMs, we <em>cannot</em> assume this.
+In other words, if even a single test case is missing, the program is likely to be broken in some way on that case, because the LLMs aren't designing programs, they're min-maxing the test suite.
+You can tell them "write good code, make no mistakes", but they have no idea what good code is <sup class="footnote-reference" id="fr-6-1"><a href="#fn-6">4</a></sup>.
+And their code is <a href="https://arxiv.org/html/2603.16479v1">liable to be much slower</a> than before unless you explicitly tell them to optimize performance.</p>
+<p>“Bad code” is different from “bad style”. <a href="https://tech.lgbt/@jyn/115495652174630439">Code written in a bad style</a> is hard to read. Code that's badly architected, in the sense I mean it here, is <em>brittle</em>. <a href="https://lucumr.pocoo.org/2026/9/7/astra-why/">LLMs tend to write code</a> that is both. In other words, I think there is a sense in which their code is <em>objectively</em> worse than a human’s, not just off-putting, even if you never read it.</p>
+<p>Let’s look at some examples of what I mean by brittle. You can skip this if you're already convinced LLMs are bad at interface design, but I think the exact ways they fail are instructive.</p>
+<h3 id="llms-are-not-lazy">LLMs are not lazy<a class="zola-anchor" href="#llms-are-not-lazy" aria-label="Anchor link for: llms-are-not-lazy"></a>
+</h3>
+<details><summary>LLMs being dumb about APIs (summarized)</summary>
+<p>This is an exchange I had about a month ago, with <code>gpt-6.1-sol</code>.
+For context, I have a skill called <code>$session-closeout</code> that says "make sure that all the changes from this session are committed, and tell me all the hacky workarounds you did during this session so we can fix them going forward".
+The exchange went something like this (summarized):</p>
+<ul>
+<li>jyn: <code>$session-closeout</code></li>
+<li>Sol: Done. The hard part was keeping track of all the files I changed in this long session. Next time I would carry exact file+hunk references across session compaction.</li>
+<li>jyn: wat. that would clog up your context with useless info for literally the whole session until the very end. what about a tool call instead.</li>
+<li>Sol: Yes. I would extend the existing <code>read_session</code> with a "changes" view that groups by repo+file, allows querying for specific files or session ranges, and fetches the actual edit with context.</li>
+<li>jyn: seems promising, propose an API</li>
+<li>Sol:</li>
+</ul>
+<pre data-lang="js" class="language-js z-code"><code class="language-js" data-lang="js"><span class="z-source z-ts"><span class="z-meta z-function-call z-ts"><span class="z-entity z-name z-function z-ts">read_session</span></span><span class="z-meta z-brace z-round z-ts">(</span><span class="z-meta z-objectliteral z-ts"><span class="z-punctuation z-definition z-block z-ts">{</span>
+</span></span><span class="z-source z-ts"><span class="z-meta z-objectliteral z-ts">  <span class="z-meta z-object z-member z-ts"><span class="z-meta z-object-literal z-key z-ts">sessionId</span></span><span class="z-meta z-object z-member z-ts"><span class="z-meta z-object-literal z-key z-ts"><span class="z-punctuation z-separator z-key-value z-ts">:</span></span> <span class="z-string z-quoted z-double z-ts"><span class="z-punctuation z-definition z-string z-begin z-ts">&quot;</span>...<span class="z-punctuation z-definition z-string z-end z-ts">&quot;</span></span></span><span class="z-punctuation z-separator z-comma z-ts">,</span>
+</span></span><span class="z-source z-ts"><span class="z-meta z-objectliteral z-ts">  <span class="z-meta z-object z-member z-ts"><span class="z-meta z-object-literal z-key z-ts">view</span></span><span class="z-meta z-object z-member z-ts"><span class="z-meta z-object-literal z-key z-ts"><span class="z-punctuation z-separator z-key-value z-ts">:</span></span> <span class="z-string z-quoted z-double z-ts"><span class="z-punctuation z-definition z-string z-begin z-ts">&quot;</span>changes<span class="z-punctuation z-definition z-string z-end z-ts">&quot;</span></span></span><span class="z-punctuation z-separator z-comma z-ts">,</span>
+</span></span><span class="z-source z-ts"><span class="z-meta z-objectliteral z-ts">  <span class="z-meta z-object z-member z-ts"><span class="z-meta z-object-literal z-key z-ts">pathContains</span></span><span class="z-meta z-object z-member z-ts"><span class="z-meta z-object-literal z-key z-ts"><span class="z-punctuation z-separator z-key-value z-ts">:</span></span> <span class="z-string z-quoted z-double z-ts"><span class="z-punctuation z-definition z-string z-begin z-ts">&quot;</span>skills/autonomous-work/SKILL.md<span class="z-punctuation z-definition z-string z-end z-ts">&quot;</span></span></span><span class="z-punctuation z-separator z-comma z-ts">,</span>
+</span></span><span class="z-source z-ts"><span class="z-meta z-objectliteral z-ts">  <span class="z-meta z-object z-member z-ts"><span class="z-meta z-object-literal z-key z-ts">maxChanges</span></span><span class="z-meta z-object z-member z-ts"><span class="z-meta z-object-literal z-key z-ts"><span class="z-punctuation z-separator z-key-value z-ts">:</span></span> <span class="z-constant z-numeric z-decimal z-ts">20</span>
+</span></span></span><span class="z-source z-ts"><span class="z-meta z-objectliteral z-ts"><span class="z-meta z-object z-member z-ts"></span><span class="z-punctuation z-definition z-block z-ts">}</span></span><span class="z-meta z-brace z-round z-ts">)</span>
+</span></code></pre>
+<ul>
+<li>jyn: don't you already have <code>codemode</code> lol. why are you baking <code>pathContains</code> and <code>maxChanges</code> filters directly into this tool when you can filter them in JavaScript afterwards? revise your plan around <code>codemode</code>.</li>
+<li>Sol: I wrote a 120 line plan describing this change.</li>
+<li>jyn: uh huh. sure buddy. what are the hard parts.</li>
+<li>Sol: [long list of caveats, including pagination, read receipts, schema compatibility, and additional filters].</li>
+<li>jyn: ...</li>
+<li>jyn: can't we just delete <code>pathContains</code> and <code>maxChanges</code> from the call</li>
+<li>Sol: Oh yeah, you're totally right.</li>
+</ul>
+</details>
+<p>In particular, LLMs constantly <a href="https://sunshowers.io/posts/nextest-install-scripts/#:~:text=common%20theme">solve problems that <em>do not need to be solved</em></a>.
+Here, it seemed to think the problem to solve was "a tool API based around <code>codemode</code>", losing track of the overall goal of "keep track of which files have been modified in this session".</p>
+<p>This <em>sometimes</em> happens with humans, but generally not, because humans are lazy (/positive) and <a href="https://bcantrill.dtrace.org/2026/04/12/the-peril-of-laziness-lost/">LLMs are not</a>.</p>
+<h3 id="llms-have-no-concept-of-writing-for-an-audience">LLMs have no concept of writing for an audience<a class="zola-anchor" href="#llms-have-no-concept-of-writing-for-an-audience" aria-label="Anchor link for: llms-have-no-concept-of-writing-for-an-audience"></a>
+</h3>
+<p>As Abelson et al. <a href="https://web.mit.edu/6.001/6.037/sicp.pdf">say in SICP</a>,</p>
+<blockquote>
+<p>programs must be written for people to read,
+and only incidentally for machines to execute.</p>
+</blockquote>
+<p>There have been <a href="https://arxiv.org/html/2610.29162v1">formal studies</a> about how LLMs do not actually write for anyone to read, not even in prose, not even for themselves.
+Several times I have told them to refactor a piece of slop code to make it more readable, and after doing so they realize the code has a pre-existing bug.
+This despite the code going through multiple rounds of review!
+They simply do not realize the correlation between readability, understanding, and preventing bugs <sup class="footnote-reference" id="fr-7-1"><a href="#fn-7">5</a></sup>.
+If you tell them "fix this bug in the type system by making it <a href="https://lexi-lambda.github.io/blog/2020/11/01/names-are-not-type-safety/">impossible to represent</a>", they can absolutely do it, but they'll never take the initiative unless you ask.</p>
+<h3 id="llms-do-not-design-for-change-or-reuse">LLMs do not design for change or reuse<a class="zola-anchor" href="#llms-do-not-design-for-change-or-reuse" aria-label="Anchor link for: llms-do-not-design-for-change-or-reuse"></a>
+</h3>
+<p>LLMs love to hard-code constants, file paths, etc. etc. etc. in code.
+If you tell them to make it reusable, they usually respond by becoming architecture astronauts and handling absurd cases no one cares about.
+In general they are bad at handling tradeoffs and tend to swing between extremes unless you intentionally tell them to reconsider holistically.</p>
+<h2 id="some-programs-require-interface-design">Some programs require interface design<a class="zola-anchor" href="#some-programs-require-interface-design" aria-label="Anchor link for: some-programs-require-interface-design"></a>
+</h2>
+<p>You might say, well, sure, but I don't really care about all that stuff.
+Does it matter if it's bad code if it works?
+I tested the cases that matter to <em>me</em>.</p>
+<p>Sometimes not. The Terraria clone can probably work just fine with continued prompting that fixes the bugs that pop up.
+But sometimes it does; sometimes the interface is critical to it working.</p>
+<h3 id="libraries">Libraries<a class="zola-anchor" href="#libraries" aria-label="Anchor link for: libraries"></a>
+</h3>
+<p>Fundamentally, libraries are only as good as their API.
+You can be the most brilliant programmer in the world, but there's no way to implement <a href="https://www.geeksforgeeks.org/c/gets-in-c/"><code>gets</code></a> without allowing buffer overflows.
+Instead, you have to cut your losses, deprecate it, and migrate people to <code>fgets</code>.
+Actually implementing <code>fgets</code> is pretty simple in comparison.</p>
+<p>There are <a href="https://rust-lang.github.io/api-guidelines/checklist.html">many, many considerations</a> that go into designing an API.
+Most of them have tradeoffs that have to be considered for each new change, and if you're not careful, the features interact in a combinatorial explosion.
+This is work! In particular, it is <em>design work</em>, even though it will never be seen by anyone except other programmers.
+It is similar to, but not exactly the same as, language design.</p>
+<p>If you don't do this work, your library will be bad and <a href="https://kennethreitz.org/essays/2011-01-major_progress_for_requests.pdf">people will stop using it</a>.
+This is regardless of how clever/performant/readable the implementation is; the interface is itself the product.</p>
+<h3 id="oss-projects">OSS projects<a class="zola-anchor" href="#oss-projects" aria-label="Anchor link for: oss-projects"></a>
+</h3>
+<p>Unlike corporate products, which can be <a href="https://becca.ooo/blog/vertical-integration/">vertically integrated</a>,
+open source projects are forced to interact over standardized protocols: syscall ABIs, libc, HTTP, etc. etc.
+If a protocol doesn't support a feature you want, you have to extend it or <a href="https://sw.kovidgoyal.net/kitty/graphics-protocol/">make your own</a>.
+Companies generally only have to do this when they interface with other parties, e.g. when contacting the public internet, building software that runs on consumer machines, or releasing open-core projects.</p>
+<p>In this case, you very much care that the protocol was well-designed.
+Again, the interface itself is the product, not the implementation.
+<a href="https://github.com/gco/xee/blob/4fa3a6d609dd72b8493e52a68f316f7a02903276/XeePhotoshopLoader.m#L108">Controlling the implementation doesn't help if the protocol sucks</a>.</p>
+<h3 id="soundness">Soundness<a class="zola-anchor" href="#soundness" aria-label="Anchor link for: soundness"></a>
+</h3>
+<p>Earlier, I talked about how some projects are too large to hold in your head,
+and if you aren't careful, you end up playing whack-a-mole with bugs.
+The main tool we have as programmers to combat this is interface design:
+to introduce intentional boundaries <em>within</em> the program that guide or force you to use it correctly <sup class="footnote-reference" id="fr-8-1"><a href="#fn-8">6</a></sup>.</p>
+<p>Sometimes you are ok with shipping bugs.
+Skyrim, for example, is known for constantly glitching and crashing (especially when it was first released), but this didn't make it any less beloved.</p>
+<p>Sometimes you aren't.
+If you write a bit of C code, you expect the runtime behavior to match the source.
+If it doesn't, you get very very confused, and sometimes you go on the bug tracker and you <a href="https://gcc.gnu.org/bugzilla/show_bug.cgi?id=30475">call the compiler writers unprofessional and a disgrace for implementing the language rules</a> (another case where the interface is the product).</p>
+<p>But sometimes, shipping bugs is an implementation concern and not just a design concern.
+It's just <a href="https://rhaas.blogspot.com/2024/05/hacking-on-postgresql-is-really-hard.html">very very hard</a>.
+Take <a href="https://blog.rust-lang.org/2021/05/10/Rust-1.52.1/">this example</a>, where the Rust developers discovered that all versions between 1.24 and 1.52.0 could silently miscompile your code due to incorrect incremental caching.
+This was a cross-cutting bug, where:</p>
+<ol>
+<li>Rustc was designed across a <a href="https://rustc-dev-guide.rust-lang.org/query.html">pull-based model</a> rather than a traditional push-based set of passes.</li>
+<li>Clever compiler hackers had inserted caching boundaries between these pulls, including durable cross-process caching.</li>
+<li>This caching depends on "purity" for correctness: Given the same input, the code must always return the same output, or the cache will be wrong.</li>
+<li>A particular part of the compiler (<code>super_predicates_that_define_assoc_type</code>) iterated trait predicates in a different order <em>between compilations</em>.</li>
+<li>The on-disk cache returned an incorrect result, giving you a program that didn't match the source code.</li>
+</ol>
+<p>This is really really hard to catch by inspection!
+You have to reason about process lifetimes, durable state, complicated type system internals, complicated query system internals, and hashing algorithms, all at once.
+How did the Rust developers react?
+By changing the API so that the bug wasn't possible in the first place.
+Now, looking at cached collections requires you to <a href="https://doc.rust-lang.org/nightly/nightly-rustc/rustc_data_structures/unord/index.html">first sort them</a>.
+This eliminates the whole problem class at once, by letting you reason locally about the <code>unord</code> API rather than globally about cache lifetimes.</p>
+<p>What's interesting is that this kind of interface design helps <em>both</em> reliability and extensibility.
+Rather than narrowing the amount of code that touches the query system, or declaring that only people who were deeply specialized in caching could touch query implementations, we were able to make it so that this was correct <em>and</em> easy to use.
+We don't need constant vigilance if the library itself promotes the right behavior.</p>
+<h2 id="open-source-should-refocus-around-design-work">Open Source should refocus around design work<a class="zola-anchor" href="#open-source-should-refocus-around-design-work" aria-label="Anchor link for: open-source-should-refocus-around-design-work"></a>
+</h2>
+<p>And this gives us a natural new niche for open source: design work!
+This is work that we were already doing; let's do more of it, and let's be more ambitious!
+Implementations matter to the extent that we need to design their interfaces, but we don't need to fill in every <a href="https://idris2.readthedocs.io/en/stable/tutorial/typesfuns.html#holes">typed hole</a> to have a program that's sound and well-designed.
+Design work is exactly what LLMs are bad at, which means that companies aren't going to solve it by throwing more tokens at the problem.
+Moreover, companies don't have any incentive to solve this problem as long as they're able to get things done on time and within budget using vertical integration.</p>
+<p>We have lots of experience seeing how large codebases evolve over years and decades, something that LLMs can't get <sup class="footnote-reference" id="fr-12-1"><a href="#fn-12">7</a></sup>, and even many professional engineers don't get unless they stick around at the same company for a long time.
+We can use that to guide our choices; ask the right questions; think about the important tradeoffs.
+Open source, done well, is a beautiful collaboration between many stakeholders that forges a small reliable core out of a vast array of perspectives.
+Thinking about the long term, rather than the next contract that's due, helps us find that core.
+<em>That's</em> our comparative advantage.</p>
+<p>But it's not an inherent advantage.
+Done poorly, design work can result in decision paralysis, where work can't start until after dozens of rounds of review, and so nothing gets done.
+Alternatively, it can result in too <em>many</em> features being added, choking the language and making it <a href="https://jyn.dev/technical-debt-is-different-from-technical-risk/#technical-risk-means-a-program-is-hard-to-modify">impossible to tell how everything interacts</a>.
+We need to find a good balance: adding the right features at the right times, without being afraid to add features when they're needed.</p>
+<p>Beyond that, LLMs can even help us with that design work:
+We can use them as a <a href="https://sbgeoaiphd.github.io/rotating_the_space/">medium for thought</a> that helps us consider use cases and tradeoffs that we hadn't thought of before.
+This doesn't require showing anyone LLM slop, nor offloading your work to the LLM:
+it's about asking for the review that LLMs are so good at, but from a different perspective each time, quickly iterating through possible designs and poking holes in them <em>before</em> you spend a bunch of time and effort on implementation.
+In other words, <a href="https://sunshowers.io/posts/nextest-install-scripts/#conclusion">using LLMs to increase rigor</a>, not ship faster.</p>
+<h2 id="what-do-you-mean-by-design-work">What do you mean by design work?<a class="zola-anchor" href="#what-do-you-mean-by-design-work" aria-label="Anchor link for: what-do-you-mean-by-design-work"></a>
+</h2>
+<p>When I say "design work", I'm focusing on two main things: reliability and interfaces.
+I already talked about soundness above, and I think the Rust community in particular has a strong sense of how to design for reliability with things like <a href="https://lexi-lambda.github.io/blog/2019/11/05/parse-don-t-validate/">Parse, Don't Validate</a> and <a href="https://cliffle.com/blog/rust-typestate/">Typestate Patterns</a>.
+Let's talk more about interfaces.</p>
+<p>I've <a href="https://jyn.dev/i-want-a-better-action-graph-serialization/#design-goals">written</a> <a href="https://jyn.dev/the-terminal-of-the-future/#stage-3-structured-rpc">many</a> <a href="https://jyn.dev/the-core-of-rust/">times</a> about how I want <a href="https://jyn.dev/complected-and-orthogonal-persistence/">software</a> to be <a href="https://jyn.dev/simple-is-not-the-same-as-small/">simple</a>, <a href="https://jyn.dev/you-are-in-a-box/">composable</a> and <a href="https://jyn.dev/constrained-languages-are-easier-to-optimize/">extensible</a>.
+Here, I want to argue that it's not only good practice, it's the main way that OSS can distinguish itself from LLM slop.</p>
+<h3 id="monoliths-are-self-defeating">Monoliths are self-defeating<a class="zola-anchor" href="#monoliths-are-self-defeating" aria-label="Anchor link for: monoliths-are-self-defeating"></a>
+</h3>
+<p>Let's take compiler toolchains as an example.
+One way to build a toolchain is as a monolith distributed and packaged as a single unit.
+For example, Stallman <a href="https://gcc.gnu.org/legacy-ml/gcc/2000-01/msg00572.html">wrote</a> about GCC in the year 2000:</p>
+<blockquote>
+<p>Companies often try to make software non-free, and some would write
+non-free add-ons to GCC if we let them.  The reason we have free C++
+and Objective C support is because the companies which wrote these
+front ends had no <em>feasible</em> way to use them without making them part
+of GCC, where the GPL required them to be free.  It is vital that we
+preserve this situation.</p>
+</blockquote>
+<p>This didn't work; Chris Lattner (first at U of Illinois Urbana-Champaign, then at Apple) built LLVM, and nowadays most new compiled languages are built on LLVM, not GCC.
+And while LLVM is a monumental human feat, it's not the only codegen library: Cranelift and Binaryen both exist.</p>
+<p>This was done in the early 2000s, when software was orders of magnitude harder to build;
+today, with LLMs, I don't think any software has much of a moat if someone is determined enough to replace it.
+Just look at all the <a href="https://photocraft.im/">Photoshop rewrites</a>.
+These rewrites are, so far, unmaintainable and unreliable messes—but that’s because the people building them aren’t putting in the design work, not because of some inherent limitation of LLMs.</p>
+<h3 id="decoupled-extensibility">Decoupled extensibility<a class="zola-anchor" href="#decoupled-extensibility" aria-label="Anchor link for: decoupled-extensibility"></a>
+</h3>
+<p>Instead, we can be more ambitious. In particular, I want us to design products that have good defaults <em>and</em> are highly extensible.</p>
+<p>Let's consider <a href="https://github.com/dotnet/roslyn/blob/main/docs/wiki/Roslyn-Overview.md">Roslyn</a> as an example.
+Roslyn is a C# compiler that describes itself like so: “The core mission of Roslyn [is] opening up the black boxes and allowing tools and end users to share in the wealth of information compilers have about our code. Instead of being opaque source-code-in and object-code-out translators, through Roslyn, compilers become platforms—APIs that you can use for code related tasks in your tools and applications.”</p>
+<p>For example, it allows you to build:</p>
+<ul>
+<li><a href="https://github.com/dotnet/roslyn/blob/main/src/LanguageServer/roslyn-language-server/README.md">LSPs</a></li>
+<li><a href="https://github.com/dotnet/roslynator">linters</a>, including <a href="https://github.com/xunit/xunit.analyzers">project-specific linters</a></li>
+<li><a href="https://github.com/stryker-mutator/stryker-net/">mutation testing</a></li>
+<li><a href="https://www.linqpad.net/HowLINQPadWorks.aspx">transpilers that automatically compile LINQ to SQL</a></li>
+<li><a href="https://learn.microsoft.com/en-us/shows/dotnetconf-2022/leverage-the-power-of-the-gpu-dx12-and-d2d1-with-ease-using-computesharp">transpilers that automatically compile your code to GPU shaders</a></li>
+<li><a href="https://godotengine.org/article/whats-new-in-csharp-for-godot-4-0/#exported-property-improvements">opt-in runtime reflection that allows editing game data in the Godot IDE</a></li>
+</ul>
+<p>These are things that would simply not be possible if they had to live in the compiler core!
+They're deeply specialized, and other projects wouldn't want them, nor would Microsoft want to maintain them.
+But because Roslyn is <a href="https://jyn.dev/simple-is-not-the-same-as-small/">decoupled</a> and extensible, people can build these tools without needing to change the core itself.</p>
+<p>In my opinion, this is a really good model, and I would love to see other open source projects adopt it.
+In particular, I want more projects that are <em>composable libraries</em>, where you can pick-and-choose which parts of the defaults you actually use.
+Most projects have a false dichotomy between extensibility and good defaults.
+I think it's possible to have both, and more than ever, I think that design work is what distinguishes open source projects.</p>
+<h3 id="extensibility-and-llms">Extensibility and LLMs<a class="zola-anchor" href="#extensibility-and-llms" aria-label="Anchor link for: extensibility-and-llms"></a>
+</h3>
+<p>Ok, you might say, but this only works because AI didn't exist when Roslyn was built.
+If you're on one side, you might say "No one is going to write Roslyn from scratch when they could just vibe-code a parser";
+or if you're on the other, "AI ruins things and now that Microsoft is using AI everywhere Roslyn is going to get worse".
+You could imagine a world where programming "atomizes" and everyone builds their own mutually conflicting thing without talking to anyone else except on Bluesky.</p>
+<p>I think it's possible to avoid this.
+To see why, consider a third example, <a href="https://pi.dev/">Pi</a> <sup class="footnote-reference" id="fr-13-1"><a href="#fn-13">8</a></sup>.
+Pi describes itself as a "minimal agent harness"; imagine it as the Vim to Codex's IntelliJ.
+It has no built-in sandbox, subagents, goal tracking, or various other things you might expect from a harness.
+What it does have is extensibility: nearly every part of the harness is built as a TypeScript extension that has deep access to the harness internals.
+This allows you, the person running the harness, to add your own extensions, just like someone using Vim can write their own plugins.
+For example, I have plugins that:</p>
+<ul>
+<li>send me a notification when an agent ends its turn;</li>
+<li>tell the agent when it's late at night and it should nudge me to go to bed;</li>
+<li>avoid compaction by removing tool calls from the history; and</li>
+<li>rewrite parts of Pi's own system prompt to my liking, while still keeping the majority of the prompt (unlike <code>--system-prompt</code> in Claude Code).</li>
+</ul>
+<p>Does this work? Do people reuse Pi instead of rewriting their own harness from scratch? Does it form a community?
+I think so! Pi has a Discord server, allows anyone to open issues and PRs, and people regularly build off of it.
+There are forks, but those forks are "<a href="../funding-incentives-for-oss-are-changing/#forks-are-becoming-cheaper-but-also-less-destructive">fuzzy clusters</a>" around the main project, not hard-forks that draw away the community.
+All this is despite the fact that harnesses are constantly changing and everyone is using LLMs to move quickly.
+Pi allows people to move quickly on top of an existing framework.</p>
+<h2 id="every-new-beginning-comes-from-some-other-beginning-s-end">Every new beginning comes from some other beginning's end<a class="zola-anchor" href="#every-new-beginning-comes-from-some-other-beginning-s-end" aria-label="Anchor link for: every-new-beginning-comes-from-some-other-beginning-s-end"></a>
+</h2>
+<p>LLMs are rapidly changing the software industry, and what it means to be a professional programmer.
+They make it easier than ever to create disposable write-once code, but they also make it easier to do the design work that makes programs maintainable.</p>
+<p>If open source projects stay on their current path, I think there is a real risk that people build around them, rather than in collaboration with them.
+But this is not inevitable: we can redesign our projects to be extensible frameworks rather than monoliths, which again encourages people to work with us.
+To do that, we need to focus even more on design work than we are already, and to welcome extensions and forks rather than discourage them.
+In particular, we should build code that is simple, composable, and extensible, and leave the integration to applications.</p>
+<section class="footnotes">
+<ol class="footnotes-list">
+<li id="fn-11">
+<p>Every time I see that Czaplicki quote, I start humming Bezos I by Bo Burnham. “Come on Jeff, gittem!” <a href="#fr-11-1">↩</a></p>
+</li>
+<li id="fn-9">
+<p>Note that this is compatible with companies instituting cost controls on tokens, because of Jevons' Paradox. In particular, I think companies are realizing that AI is not a simple "tokens in, profit out" machine and rapidly backpedaling until they figure out what to do. <a href="#fr-9-1">↩</a></p>
+</li>
+<li id="fn-4">
+<p>not the same as <em>good</em> <a href="#fr-4-1">↩</a></p>
+</li>
+<li id="fn-6">
+<p>I've <a href="https://github.com/jyn514/dotfiles/blob/dev/skills/refactor-for-clarity/SKILL.md">spent some time</a> trying to teach them, but I'm not sure how well it actually worked. Content warning for LLM slop. <a href="#fr-6-1">↩</a></p>
+</li>
+<li id="fn-7">
+<p>In fact, one of them had an "aha" moment when I said that I wanted the code to be understandable and not just readable. It took me a while to figure out how it could possibly think those were different. (Short version is that it was making things "locally" readable without making them "holistically" understandable.) <a href="#fr-7-1">↩</a></p>
+</li>
+<li id="fn-8">
+<p>libraries that force you to use them correctly are sometimes called "correct-by-construction", by analogy with mathematics. <a href="#fr-8-1">↩</a></p>
+</li>
+<li id="fn-12">
+<p>to some extent they can learn from Git history and GitHub discussions, but they don't always learn the right lessons, and the harnesses don't encourage looking in the first place <a href="#fr-12-1">↩</a></p>
+</li>
+<li id="fn-13">
+<p>Pi started as someone's side project, but of course got bought out by a VC-backed company. <a href="#fr-13-1">↩</a></p>
+</li>
+</ol>
+</section>
+
+    
+      <hr>
+      <p><i>This post is continued in <a href="&#x2F;rust-needs-to-decentralize&#x2F;" rel="next">Rust needs to decentralize</a>.</i></p>
+    
+  </div>
+</article>
+
+<hr>
+  
+  
+  
+  
+  
+  
+  
+  
+    
+    
+  
+  
+    
+    
+  
+<small>Discuss on
+    <a href="https:&#x2F;&#x2F;hn.algolia.com&#x2F;?query=jyn.dev&#x2F;open-source-is-about-interface-design&#x2F;&amp;type=story">Hacker News</a>,
+    
+    <a href="https:&#x2F;&#x2F;lobste.rs&#x2F;stories&#x2F;url&#x2F;latest?url=https:&#x2F;&#x2F;jyn.dev&#x2F;open-source-is-about-interface-design&#x2F;">Lobste.rs</a>,
+    
+    <a href="https:&#x2F;&#x2F;tech.lgbt&#x2F;@jyn&#x2F;117779248098800826">Mastodon</a>, or
+    <a href="https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;jyn.dev&#x2F;post&#x2F;3n4kjskgybs2p">Bluesky</a></small>
+
+
+      </div>
+    </main>
+
+    <footer class="site-footer">
+
+  <div class="wrapper">
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <h2 class="footer-heading"><a href="https://jyn.dev">the website of jyn</a></h2>
+
+        <ul class="contact-list">
+            
+            <li><a href="mailto:blog@jyn.dev">blog@jyn.dev</a></li>
+            
+            
+            <li><a href="https://jyn.dev/assets/Resume.pdf">Resume</a>
+
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col-2">
+        <a type="application/atom+xml" href="/atom.xml"><img width="16px" class="icon" src="/assets/rss.png"> Subscribe via RSS</a>
+
+        <ul class="social-media-list">
+          
+          <li>
+            <a href="https://github.com/jyn514"><span class="icon icon--github"><svg role="img" aria-label="github logo" viewBox="0 0 16 16" width="16px" height="16px"><title>github logo</title><path fill="#828282" d="M7.999,0.431c-4.285,0-7.76,3.474-7.76,7.761 c0,3.428,2.223,6.337,5.307,7.363c0.388,0.071,0.53-0.168,0.53-0.374c0-0.184-0.007-0.672-0.01-1.32 c-2.159,0.469-2.614-1.04-2.614-1.04c-0.353-0.896-0.862-1.135-0.862-1.135c-0.705-0.481,0.053-0.472,0.053-0.472 c0.779,0.055,1.189,0.8,1.189,0.8c0.692,1.186,1.816,0.843,2.258,0.645c0.071-0.502,0.271-0.843,0.493-1.037 C4.86,11.425,3.049,10.76,3.049,7.786c0-0.847,0.302-1.54,0.799-2.082C3.768,5.507,3.501,4.718,3.924,3.65 c0,0,0.652-0.209,2.134,0.796C6.677,4.273,7.34,4.187,8,4.184c0.659,0.003,1.323,0.089,1.943,0.261 c1.482-1.004,2.132-0.796,2.132-0.796c0.423,1.068,0.157,1.857,0.077,2.054c0.497,0.542,0.798,1.235,0.798,2.082 c0,2.981-1.814,3.637-3.543,3.829c0.279,0.24,0.527,0.713,0.527,1.437c0,1.037-0.01,1.874-0.01,2.129 c0,0.208,0.14,0.449,0.534,0.373c3.081-1.028,5.302-3.935,5.302-7.362C15.76,3.906,12.285,0.431,7.999,0.431z"/></svg>
+</span><span class="username">jyn514</span></a>
+          </li>
+          
+
+          
+
+          
+
+          
+          <li>
+            <a href="https://www.linkedin.com/in/jynelson514">
+              <span class="icon icon--linkedin"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   role="img"
+   aria-label="LinkedIn logo"
+   width="16"
+   height="16"
+   viewBox="0 0 16 16"
+   sodipodi:docname="icon-linkedin.svg"
+   inkscape:version="0.92.1 r15371">
+  <title>LinkedIn logo</title>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>LinkedIn logo</dc:title>
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Notice" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="667"
+     inkscape:window-height="429"
+     showgrid="false"
+     inkscape:zoom="4"
+     inkscape:cx="1.6884357e-08"
+     inkscape:cy="-8"
+     inkscape:window-x="182"
+     inkscape:window-y="326"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg2" />
+  <image
+     width="16"
+     height="16"
+     preserveAspectRatio="none"
+     style="image-rendering:optimizeQuality"
+     xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABHNCSVQICAgIfAhkiAAAAydJREFU eJztmz9MGlEcx7/vghY6gJbBQEmKJl3aREgYbKJGhk6dTIhjUybHykQ76tYwMbsUJ4emqUPbyQET GRxIpUnbgQTP5CJxwEMHz3/xdbiYatJ67+jJ78HdZ4T33n3f53jv3nvhGAAg/zEGDBYANgPGouhn ON8D+AZwlkchozGz8/dqYOwBdbauwnkLOE0qwGDBdZ0HAMbCwGBBAViaOgsdbEYBYxHqGGQwFlWo M1DjCaAOQI3rBfhECw4FBpCbjCM3NYqQ36x2eHKB4uYOihUVbeP8zkLeJQxvvnCrQkOBAZTnJ5CI BP/6fa15hPTyVk9KsBwCVp0HgEQkiPL8BIYCA46G6waWAnKT8Vs7f0UiEkRuMu5Epq5iLWBqVLgx O2VlwVLA1YQnQsjv67lh4PhjsNcmQksBhycXwo3ZKSsLlgKKmzvCjdkpKwvWAioqas0jy4ZqzSMU K6oTmbqKpYC2cY708tatEvp6IQT8kbC0Xr8xzg9PLrC0Xu/ZzgOCS+F+xvW7QdcLEF/mEZAeCyOb eoj48H3MjJkH17u6AVU3oOrHKDcOsPZz/7/mH6E5gL97IdbY268d179eNxkNojQ3LrQJA4CVqobF 9TpU3RAqfx3phkA2FcO311PCnQeAV6kYthemMft0xPb1pBKQTcXwfm68o7ohvw+fXqaQjIqLAyQS kB4Ld9z565Tnn9nakUojoORA5wHzl2DnYEYaAY+GA461ZedgRhoBThLy+4QnxL4UAJhzighSLoQ2 GgcoVnaw9mMfgHkyPftkBIvPHwsPlaTgY1Q6AStVDdkP32981jbOUapqKDda2F6YFjqnFH0cSjUE dnUDuc+//vm9qhsoVTWhtkQPc6USILKuvxoWTiGVgHKj1fVrSiWgbVifKqv6saPXlEqACJ3s+G5D KgFO310RJBPg7N0VQSoBFHgCqANQ4wmgDkCNJ4A6ADWeAOoA1HgCqANQ4wmgDkCN6wV4f5GhDkCN J4A6ADWK+S6tS+F8TzFfJHYrfEMBzvLg/IA6StfhvAWc5RUUMhpwmgC/XAXnTepcdw7nTfDLVeA0 iUJG+w1B+v3Clyog6wAAAABJRU5ErkJggg== "
+     id="image10"
+     x="0"
+     y="0" />
+</svg>
+</span>
+              <span class="username">jynelson514</span>
+            </a>
+          </li>
+          
+
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col-3">
+        <p>the one thing Bezos can&#x27;t do is design a good interface</p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+
+</body>
+</html>

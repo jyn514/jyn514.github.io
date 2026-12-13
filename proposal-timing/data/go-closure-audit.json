@@ -1,0 +1,1987 @@
+{
+  "29649": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/29649#issuecomment-467626602",
+    "note": "Maintainer closes at author’s request to let the proposal rest; #28987 is only a possible related merge."
+  },
+  "29650": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/29650#issuecomment-456590046",
+    "note": "Reviewer finds the benefit insufficient for language complexity."
+  },
+  "29673": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/29673#issuecomment-467627188",
+    "targets": [
+      12296
+    ],
+    "note": "Explicit duplicate closure."
+  },
+  "29871": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/29871#issuecomment-456552269",
+    "note": "Reviewer explicitly refuses the change due to compatibility and limited benefit."
+  },
+  "30130": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30130#issuecomment-467633537",
+    "note": "Reviewer closes after finding the change unnecessary given existing alternatives."
+  },
+  "30177": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30177#issuecomment-467639307",
+    "note": "Reviewer finds this design too invasive and closes it."
+  },
+  "30294": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30294#issuecomment-476841536",
+    "note": "Reviewer closes the specific proposal following compatibility objections; see also #issuecomment-474583425."
+  },
+  "30317": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30317#issuecomment-474584350",
+    "note": "Reviewer explicitly declines this specific proposal."
+  },
+  "30321": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30321#issuecomment-474588030",
+    "note": "Reviewer finds benefit too small relative to complexity."
+  },
+  "30428": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/30428#issuecomment-571479140",
+    "note": "Author voluntarily closes due to inactivity."
+  },
+  "30438": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30438#issuecomment-476845181",
+    "note": "Reviewer explicitly declines due to behavior and consistency."
+  },
+  "30450": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30450#issuecomment-476848903",
+    "note": "Reviewer explicitly declines changing the default."
+  },
+  "30557": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30557#issuecomment-476852200",
+    "note": "Reviewer explicitly declines on merits; #21604 is cited for counterarguments, not a redirect."
+  },
+  "30572": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30572#issuecomment-476853356",
+    "note": "Reviewer declines to change the established behavior."
+  },
+  "30602": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30602#issuecomment-476857932",
+    "note": "Reviewer explicitly declines due to implementation and language costs."
+  },
+  "30653": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/30653#issuecomment-471147540",
+    "note": "Author closes an immature proposal."
+  },
+  "30680": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/30680#issuecomment-470990836",
+    "note": "Author closes after reviewer identifies the same idea in a design draft; no target issue ID."
+  },
+  "30811": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/30811#issuecomment-472820940",
+    "note": "Author closes after community feedback that the change is unlikely; no reviewer decision."
+  },
+  "30865": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30865#issuecomment-476859347",
+    "note": "Reviewer declines the specific design as incompatible with existing Go code."
+  },
+  "30916": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30916#issuecomment-476859915",
+    "note": "Reviewer explicitly refuses the change."
+  },
+  "30917": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30917#issuecomment-483844837",
+    "note": "Reviewer refuses the change as insufficiently useful."
+  },
+  "30931": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30931#issuecomment-488121233",
+    "note": "Reviewer refuses the notation, while inviting different approaches."
+  },
+  "30947": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/30947#issuecomment-483847565",
+    "note": "Reviewer finds no significant advantage and closes."
+  },
+  "31076": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/31076#issuecomment-497016420",
+    "targets": [
+      31795
+    ],
+    "note": "Closed in favor of alternative #31795; target later closed and author declined reopening. It is an alternative, not a same-design refile."
+  },
+  "31146": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/31146#issuecomment-490269008",
+    "note": "Reviewer explicitly declines moving proposal forward."
+  },
+  "31152": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/31152#issuecomment-490269885",
+    "note": "Reviewer closes because there is no concrete proposal and suggests developing one on a forum."
+  },
+  "31266": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/31266#issuecomment-480353593",
+    "note": "Author closes after feedback; #21909 concerns a different idea."
+  },
+  "31464": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/31464#issuecomment-495880889",
+    "targets": [
+      32245
+    ],
+    "note": "Author closes to file a substantially changed proposal; #32245 is identified in https://github.com/golang/go/issues/31464#issuecomment-495881479. Earlier reviewer refusal on 2019-05-14 and reopening on 2019-05-15: https://github.com/golang/go/issues/31464#issuecomment-492418089 and https://github.com/golang/go/issues/31464#issuecomment-492660344. Distinct revised design; do not splice clocks."
+  },
+  "31500": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/31500#issuecomment-498846292",
+    "note": "Reviewer explicitly declines based on cited objections."
+  },
+  "31513": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/31513#issuecomment-492418919",
+    "targets": [
+      15292
+    ],
+    "note": "Closed in favor of a general generics proposal, with possible reopening if it fails."
+  },
+  "31630": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/31630#issuecomment-492419327",
+    "note": "Reviewer explicitly refuses; later confirms speaking for language reviewers."
+  },
+  "31632": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/31632#issuecomment-492421644",
+    "note": "Reviewer closes with design objections and existing alternatives."
+  },
+  "31642": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/31642#issuecomment-486354752",
+    "note": "Reviewer closes citing complexity and cryptic notation; earlier author closure was reopened."
+  },
+  "31659": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/31659#issuecomment-509816592",
+    "note": "Proposal-review representative closes with design and benefit objections."
+  },
+  "31743": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/31743#issuecomment-509818621",
+    "note": "Proposal-review representative closes this design due to unresolved issues and lack of expected implementation of its prerequisite."
+  },
+  "31833": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/31833#issuecomment-496700068",
+    "note": "Reviewer explicitly refuses import cycles on design grounds."
+  },
+  "32022": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32022#issuecomment-498853100",
+    "note": "Reviewer refuses the type without widespread hardware support."
+  },
+  "32063": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32063#issuecomment-509822130",
+    "note": "Proposal-review rejects the stopgap and identifies type and readability problems."
+  },
+  "32076": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32076#issuecomment-496694903",
+    "note": "Reviewer closes on design grounds: zero-initialization invariants and complexity."
+  },
+  "32176": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32176#issuecomment-498858747",
+    "note": "Reviewer closes in favor of the existing stringer tool; timeline close is one second after archive."
+  },
+  "32190": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/32190#issuecomment-509822920",
+    "targets": [
+      32590
+    ],
+    "note": "Here-document syntax is refused; closure explicitly directs the broader issue to #32590."
+  },
+  "32219": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/32219#issuecomment-501033783",
+    "note": "Explicitly subsumed into #32437; similarity is stated, but same-design lineage is not established.",
+    "targets": [
+      32437
+    ]
+  },
+  "32397": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32397#issuecomment-501018239",
+    "note": "Reviewer closes for previously stated design reasons; import shorthand harms findability and tools."
+  },
+  "32437": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32437#issuecomment-512035919",
+    "note": "Explicit proposal-team decline at 2019-07-16T23:08:48Z; archive exit 23:08:49Z; saved 1,121-event timeline has no closed event."
+  },
+  "32473": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32473#issuecomment-512540163",
+    "note": "Proposal-review cites implementation and control-flow costs. Author expressly disclaimed withdrawal earlier: https://github.com/golang/go/issues/32473#issuecomment-509865410."
+  },
+  "32500": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32500#issuecomment-512546048",
+    "note": "Proposal-review refuses special-assignment complexity and insufficient benefit."
+  },
+  "32611": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32611#issuecomment-512557633",
+    "note": "Proposal-review refuses complexity for marginal benefit."
+  },
+  "32620": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/32620#issuecomment-577618038",
+    "note": "Author voluntarily closes in favor of trying an external preprocessor; timeline close one second after archive; later 2025 duplicate marker is not a contemporaneous redirect."
+  },
+  "32795": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/32795#issuecomment-506515298",
+    "note": "Author closes after negative reactions and prefers #32804; describes similar but differing scope, without directing continued discussion there."
+  },
+  "32804": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/32804#issuecomment-506934248",
+    "note": "Author closes their alternative and prefers existing error handling; #32825 represents doing nothing, not a redirect of this design. Timeline close one second after archive."
+  },
+  "32811": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/32811#issuecomment-516906983",
+    "note": "Author explicitly agrees to withdraw; reviewer closes later that day."
+  },
+  "32845": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32845#issuecomment-516606291",
+    "note": "Proposal-review finds insufficient benefit and confusing syntax; 2025 duplicate marker does not change contemporaneous refusal."
+  },
+  "32848": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32848#issuecomment-537231018",
+    "context": [
+      "https://github.com/golang/go/issues/32848#issuecomment-527653846"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "32852": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/32852#issuecomment-516609508",
+    "targets": [
+      32848
+    ],
+    "note": "Explicit duplicate closure; the differences are characterized as minor."
+  },
+  "32860": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32860#issuecomment-516610726",
+    "note": "Proposal-review refuses design on benefit and readability grounds."
+  },
+  "32863": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/32863#issuecomment-645660924",
+    "targets": [
+      39669
+    ],
+    "note": "Closed in favor of a simpler syntactic variant."
+  },
+  "32871": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/32871#issuecomment-508035584",
+    "note": "Author closes this design and plans to think about a different root-cause proposal; no target issue specified."
+  },
+  "32880": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32880#issuecomment-516612359",
+    "note": "Proposal-review closes with control-flow and correctness objections."
+  },
+  "32884": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32884#issuecomment-537231294",
+    "context": [
+      "https://github.com/golang/go/issues/32884#issuecomment-527654950"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "32941": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32941#issuecomment-537233223",
+    "context": [
+      "https://github.com/golang/go/issues/32941#issuecomment-527656465"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "32946": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32946#issuecomment-512558687",
+    "note": "Proposal-review finds the shorthand insufficient benefit for a language change."
+  },
+  "32964": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32964#issuecomment-542404434",
+    "context": [
+      "https://github.com/golang/go/issues/32964#issuecomment-532405136"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "32968": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/32968#issuecomment-512561069",
+    "note": "Proposal-review refuses the design with macro and control-flow concerns."
+  },
+  "33002": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33002#issuecomment-542404569",
+    "context": [
+      "https://github.com/golang/go/issues/33002#issuecomment-532407022"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "33029": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33029#issuecomment-547629023",
+    "context": [
+      "https://github.com/golang/go/issues/33029#issuecomment-537238217"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "33046": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33046#issuecomment-547629598",
+    "context": [
+      "https://github.com/golang/go/issues/33046#issuecomment-542416775"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "33067": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33067#issuecomment-547629136",
+    "context": [
+      "https://github.com/golang/go/issues/33067#issuecomment-537241274"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "33070": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33070#issuecomment-547629803",
+    "context": [
+      "https://github.com/golang/go/issues/33070#issuecomment-537243193"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "33088": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33088#issuecomment-550043667",
+    "note": "Reviewer closes with explicit refusal after final comments; minutes confirm no substantial change https://github.com/golang/go/issues/33892#issuecomment-550085464."
+  },
+  "33150": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33150#issuecomment-550044215",
+    "note": "Reviewer closes with explicit refusal after final comments; minutes confirm no substantial change https://github.com/golang/go/issues/33892#issuecomment-550085464."
+  },
+  "33152": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/33152#issuecomment-539758376",
+    "targets": [
+      21182,
+      32845
+    ],
+    "note": "Explicit duplicate closure; #21182 was reopened."
+  },
+  "33167": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33167#issuecomment-571799966",
+    "context": [
+      "https://github.com/golang/go/issues/33167#issuecomment-564294749"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "33171": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33171#issuecomment-537235199",
+    "note": "Proposal-review explicitly maintains refusal after additional comments; 2026 duplicate marker is later."
+  },
+  "33202": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33202#issuecomment-537235965",
+    "note": "Proposal-review explicitly says additional comments did not change its view; suggests separate checking tool."
+  },
+  "33233": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/33233#issuecomment-514988400",
+    "note": "Author closes their own proposal and states it does not save enough boilerplate."
+  },
+  "33266": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/33266#issuecomment-515491053",
+    "note": "Author explicitly says the proposal should not move forward and invites closure; reviewer closes for infeasibility https://github.com/golang/go/issues/33266#issuecomment-516947447."
+  },
+  "33325": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33325#issuecomment-525491050",
+    "note": "Reviewer closes because existing runtime.KeepAlive already supplies the requested behavior; review minutes corroborate https://github.com/golang/go/issues/33892#issuecomment-525528821."
+  },
+  "33361": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33361#issuecomment-537236495",
+    "note": "Proposal-review expressly says later comments do not change reasoning; 2025 duplicate marker is later."
+  },
+  "33371": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/33371#issuecomment-517843158",
+    "note": "Author explicitly withdraws generics proposal, mentioning #33410 as another idea rather than directing this design there; timeline close one second after archive."
+  },
+  "33387": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33387#issuecomment-537236701",
+    "context": [
+      "https://github.com/golang/go/issues/33387#issuecomment-525495560"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "33480": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33480#issuecomment-537237012",
+    "context": [
+      "https://github.com/golang/go/issues/33480#issuecomment-525497597"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "33604": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/33604#issuecomment-646861168",
+    "note": "Author agrees to close in favor of their newer #39716 after describing iterated ideas; possible earlier same-design lineage needs comparison before splicing.",
+    "targets": [
+      39716
+    ]
+  },
+  "33694": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33694#issuecomment-539703888",
+    "context": [
+      "https://github.com/golang/go/issues/33694#issuecomment-530126485"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "33913": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/33913#issuecomment-526703377",
+    "note": "Author asks whether to close; maintainer explicitly favors closing in favor of #12854, while noting designs are not identical; author then closes.",
+    "targets": [
+      12854
+    ]
+  },
+  "34140": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/34140#issuecomment-530690516",
+    "note": "Author concludes the redesign is not worth the effort and closes."
+  },
+  "34346": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/34346#issuecomment-532401414",
+    "note": "Author conditionally withdraws if language change is necessary; reviewer had identified this as a language change and subsequently closes."
+  },
+  "34546": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/34546#issuecomment-536234019",
+    "note": "Author requests closure if performance cannot improve; reviewer says it cannot and closes: https://github.com/golang/go/issues/34546#issuecomment-536816341."
+  },
+  "35093": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/35093#issuecomment-582137771",
+    "context": [
+      "https://github.com/golang/go/issues/35093#issuecomment-571797917"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "35386": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/35386#issuecomment-558851125",
+    "note": "Author explicitly retracts and closes."
+  },
+  "35452": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/35452#issuecomment-551915062",
+    "note": "Author agrees with reviewer that this duplicates #19642 and closes; duplicate indication at https://github.com/golang/go/issues/35452#issuecomment-551862458.",
+    "targets": [
+      19642
+    ]
+  },
+  "35535": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/35535#issuecomment-571799349",
+    "context": [
+      "https://github.com/golang/go/issues/35535#issuecomment-561392562"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "36177": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/36177#issuecomment-579508029",
+    "note": "Review committee explicitly folds syntax discussion into general generics #15292; distinct designs do not imply shared filing date.",
+    "targets": [
+      15292
+    ]
+  },
+  "36390": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/36390#issuecomment-576345907",
+    "note": "Author closes the proposal for lack of community interest."
+  },
+  "36457": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/36457#issuecomment-579483654",
+    "note": "Review committee explicitly folds syntax discussion into #15292; distinct designs do not imply shared filing date.",
+    "targets": [
+      15292
+    ]
+  },
+  "36528": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/36528#issuecomment-574434516",
+    "note": "Author moves proposal into #6386 as agreed with reviewer at https://github.com/golang/go/issues/36528#issuecomment-574207598; #6386 predates this filing.",
+    "targets": [
+      6386
+    ]
+  },
+  "36533": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/36533#issuecomment-579484523",
+    "note": "Review committee explicitly folds syntax discussion into #15292; distinct designs do not imply shared filing date.",
+    "targets": [
+      15292
+    ]
+  },
+  "36924": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/36924#issuecomment-582308722",
+    "note": "Author explicitly withdraws original proposal and opens a different C#-like design, not a continuation of this design."
+  },
+  "37085": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/37085#issuecomment-624307441",
+    "context": [
+      "https://github.com/golang/go/issues/37085#issuecomment-610633390"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "37280": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/37280#issuecomment-591125137",
+    "note": "Author explicitly withdraws immediately after a provisional likely-decline call; no completed reviewer refusal."
+  },
+  "37302": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/37302#issuecomment-589739884",
+    "note": "Author identifies a fatal flaw and closes."
+  },
+  "37346": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/37346#issuecomment-606877084",
+    "context": [
+      "https://github.com/golang/go/issues/37346#issuecomment-597334355"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "37717": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/37717#issuecomment-613682475",
+    "context": [
+      "https://github.com/golang/go/issues/37717#issuecomment-600307561"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "38081": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/38081#issuecomment-631083612",
+    "context": [
+      "https://github.com/golang/go/issues/38081#issuecomment-617425878"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "38280": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/38280#issuecomment-624306845",
+    "context": [
+      "https://github.com/golang/go/issues/38280#issuecomment-610629648"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "38405": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/38405#issuecomment-621848005",
+    "note": "Author closes due to negative consensus on 2020-04-30."
+  },
+  "38753": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/38753#issuecomment-655135655",
+    "note": "Reviewer closes with no change in consensus after a likely-decline call."
+  },
+  "39111": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/39111#issuecomment-634279488",
+    "note": "Review group explicitly says it will not make the change as stated, 2020-05-26; closure follows on 2020-06-23."
+  },
+  "39148": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/39148#issuecomment-648421386",
+    "context": [
+      "https://github.com/golang/go/issues/39148#issuecomment-634281698"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "39182": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/39182#issuecomment-648421803",
+    "context": [
+      "https://github.com/golang/go/issues/39182#issuecomment-634284605"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "39216": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/39216#issuecomment-632875334",
+    "note": "Reviewer explicitly refuses arbitrary compile-time code; likely-decline follows and closure is 2020-06-23. Mention of #35950 is a related topic, not a redirect."
+  },
+  "39331": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/39331#issuecomment-636484503",
+    "note": "Closing reviewer identifies continued generics discussion at #15292 and explains that simultaneous syntax issues spread discussion.",
+    "targets": [
+      15292
+    ]
+  },
+  "39355": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/39355#issuecomment-662632570",
+    "note": "Author explicitly retracts on 2020-07-22."
+  },
+  "39372": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/39372#issuecomment-662137062",
+    "context": [
+      "https://github.com/golang/go/issues/39372#issuecomment-648428793"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "39572": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/39572#issuecomment-643734853",
+    "note": "Author accepts feedback and says they will close the proposal on 2020-06-14."
+  },
+  "39890": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/39890#issuecomment-656294664",
+    "note": "Author closes for lack of traction on 2020-07-09."
+  },
+  "40349": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/40349#issuecomment-672209784",
+    "targets": [
+      377
+    ],
+    "note": "Closed as a duplicate of ideas expressed in #377."
+  },
+  "40393": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/40393#issuecomment-665179442",
+    "targets": [
+      32590
+    ],
+    "note": "Explicitly closed in favor of #32590."
+  },
+  "40708": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/40708#issuecomment-701613710",
+    "context": [
+      "https://github.com/golang/go/issues/40708#issuecomment-680231245"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "40821": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/40821#issuecomment-695062894",
+    "note": "Author explicitly retracts on 2020-09-18 after a provisional likely-decline and further feedback."
+  },
+  "40856": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/40856#issuecomment-683589826",
+    "targets": [
+      34174
+    ],
+    "note": "Explicitly closed in favor of #34174."
+  },
+  "41148": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/41148#issuecomment-708063293",
+    "context": [
+      "https://github.com/golang/go/issues/41148#issuecomment-693024742"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "41289": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/41289#issuecomment-694938588",
+    "note": "Author says to close on 2020-09-18 after provisional likely-decline and further discussion; reviewer closes."
+  },
+  "41414": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/41414#issuecomment-725013568",
+    "note": "Reviewer closes with no change in consensus after likely-decline and a previous accidental close and reopen."
+  },
+  "41539": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/41539#issuecomment-696531001",
+    "note": "Author closes because the previously cited open issue describes this proposal; #37165 is the specific matching issue cited above.",
+    "targets": [
+      37165
+    ]
+  },
+  "41695": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/41695#issuecomment-725013696",
+    "context": [
+      "https://github.com/golang/go/issues/41695#issuecomment-704555871"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "41716": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/41716#issuecomment-812731766",
+    "note": "Author retracts in favor of #45346 on 2021-04-02; explicitly says any future similar proposal would differ, so do not splice clocks.",
+    "targets": [
+      45346
+    ]
+  },
+  "41897": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/41897#issuecomment-733420567",
+    "context": [
+      "https://github.com/golang/go/issues/41897#issuecomment-713920067"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "41928": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/41928#issuecomment-707080541",
+    "note": "Author says the formatting objection stops the conversation and closes on 2020-10-12."
+  },
+  "42095": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/42095#issuecomment-713466946",
+    "note": "Author closes on 2020-10-21 because design lacks support."
+  },
+  "42232": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/42232#issuecomment-745595690",
+    "context": [
+      "https://github.com/golang/go/issues/42232#issuecomment-725013868"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "43390": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/43390#issuecomment-1212454467",
+    "targets": [
+      49085
+    ],
+    "note": "Closed in favor of the issue with more discussion."
+  },
+  "43557": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/43557#issuecomment-1581549610",
+    "targets": [
+      56413
+    ],
+    "note": "Closed in favor of the broader discussion at #56413."
+  },
+  "43659": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/43659#issuecomment-780153627",
+    "context": [
+      "https://github.com/golang/go/issues/43659#issuecomment-763218136"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "44219": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33892#issuecomment-814468330",
+    "note": "Likely-decline call and minutes explicitly say no change in consensus; retain existing close time. Corroboration: https://github.com/golang/go/issues/44219#issuecomment-780153890."
+  },
+  "44235": {
+    "outcome": "superseded",
+    "evidence": "https://github.com/golang/go/issues/44235#issuecomment-894447092",
+    "note": "Author closes because #45346 was accepted, which displaced this syntax proposal; the author does not direct its discussion elsewhere."
+  },
+  "44396": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/44396#issuecomment-832246751",
+    "context": [
+      "https://github.com/golang/go/issues/44396#issuecomment-814441805"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "44407": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/44407#issuecomment-1028402403",
+    "context": [
+      "https://github.com/golang/go/issues/44407#issuecomment-1006125129"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "44775": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/44775#issuecomment-832247479",
+    "context": [
+      "https://github.com/golang/go/issues/44775#issuecomment-814445374"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "44928": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/44928#issuecomment-832247810",
+    "context": [
+      "https://github.com/golang/go/issues/44928#issuecomment-814447890"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "45039": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/45039#issuecomment-814450112",
+    "note": "Reviewer closes with explicit reason there is no reason to add the proposed predeclared names."
+  },
+  "45319": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/45319#issuecomment-852543263",
+    "context": [
+      "https://github.com/golang/go/issues/45319#issuecomment-832249323"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "45405": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/45405#issuecomment-852543442",
+    "context": [
+      "https://github.com/golang/go/issues/45405#issuecomment-832257938"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "45472": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/45472#issuecomment-818651391",
+    "note": "Author explicitly closes after considering alternatives."
+  },
+  "45653": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/45653#issuecomment-936710488",
+    "context": [
+      "https://github.com/golang/go/issues/45653#issuecomment-915602964"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "46105": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/46105#issuecomment-936706761",
+    "context": [
+      "https://github.com/golang/go/issues/46105#issuecomment-915601384"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "46109": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/46109#issuecomment-892166715",
+    "context": [
+      "https://github.com/golang/go/issues/46109#issuecomment-852536922"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "46205": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/46205#issuecomment-936705682",
+    "context": [
+      "https://github.com/golang/go/issues/46205#issuecomment-915598557"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "46620": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/46620#issuecomment-936704991",
+    "context": [
+      "https://github.com/golang/go/issues/46620#issuecomment-915593959"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "46717": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/46717#issuecomment-915567970",
+    "context": [
+      "https://github.com/golang/go/issues/46717#issuecomment-892176436"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "46847": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/46847#issuecomment-1100083269",
+    "note": "Closer says purpose appears to be blog post and closes; flags possible classification as reviewer decline because it also says unlikely to be accepted."
+  },
+  "47067": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/47067#issuecomment-877556944",
+    "note": "Reviewer explicitly rules out making this change and closes."
+  },
+  "47358": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/47358#issuecomment-885836942",
+    "note": "Reviewer directs idea to #21498; author agrees and posts there before closing. Corroboration: https://github.com/golang/go/issues/47358#issuecomment-885902570.",
+    "targets": [
+      21498
+    ]
+  },
+  "47429": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/47429#issuecomment-915568655",
+    "context": [
+      "https://github.com/golang/go/issues/47429#issuecomment-892185010"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "47680": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/47680#issuecomment-936703345",
+    "context": [
+      "https://github.com/golang/go/issues/47680#issuecomment-915571852"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "47709": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/47709#issuecomment-960059604",
+    "context": [
+      "https://github.com/golang/go/issues/47709#issuecomment-936715239"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "47934": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/47934#issuecomment-936704130",
+    "context": [
+      "https://github.com/golang/go/issues/47934#issuecomment-915583282"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "48174": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/48174#issuecomment-960060918",
+    "context": [
+      "https://github.com/golang/go/issues/48174#issuecomment-936720090"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "48288": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/48288#issuecomment-937849111",
+    "note": "Author explicitly withdraws."
+  },
+  "48592": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/48592#issuecomment-1006113447",
+    "context": [
+      "https://github.com/golang/go/issues/48592#issuecomment-960072035"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "48896": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/48896#issuecomment-1006113716",
+    "context": [
+      "https://github.com/golang/go/issues/48896#issuecomment-960081190"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "49091": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/49091#issuecomment-1006113874",
+    "context": [
+      "https://github.com/golang/go/issues/49091#issuecomment-960086210"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "49202": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/49202#issuecomment-1028401816",
+    "context": [
+      "https://github.com/golang/go/issues/49202#issuecomment-1006114604"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "49535": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/49535#issuecomment-998284111",
+    "note": "Author announces replacement, then reports newer #50280 ready at closure; the proposed design changed. https://github.com/golang/go/issues/49535#issuecomment-994376180",
+    "targets": [
+      50280
+    ]
+  },
+  "50207": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/50207#issuecomment-995932816",
+    "note": "Closer identifies duplicate #42214 using different token; flag possible distinct syntax versus redirect interpretation.",
+    "targets": [
+      42214
+    ]
+  },
+  "50280": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/50280#issuecomment-999173051",
+    "note": "Closer rules out changes as too drastic while directing further exploration to mailing list; flag reviewer authority and intake-versus-merits interpretation."
+  },
+  "50324": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33892#issuecomment-1028423270",
+    "note": "Likely-decline call followed by minutes explicitly stating no change in consensus (misspelled); retain existing close time. Corroboration: https://github.com/golang/go/issues/50324#issuecomment-1006118382."
+  },
+  "50368": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/50368#issuecomment-1002241836",
+    "targets": [
+      21218
+    ],
+    "note": "Explicit duplicate closure; refers back to the prior decision."
+  },
+  "50678": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33892#issuecomment-1057481000",
+    "note": "Likely decline followed by closure and unchanged consensus; minutes misspell consensus, explaining why the existing evidence extractor missed the inference. Corroboration: https://github.com/golang/go/issues/33892#issuecomment-1028423270, https://github.com/golang/go/issues/50678#issuecomment-1057439908."
+  },
+  "50681": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/50681#issuecomment-1063158008",
+    "note": "Closer explicitly states infeasibility. Timeline close is one second after archive exit."
+  },
+  "50836": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/50836#issuecomment-1022593451",
+    "note": "Closer explains design objections and explicitly rules out adoption."
+  },
+  "51166": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/51166#issuecomment-1090806875",
+    "context": [
+      "https://github.com/golang/go/issues/51166#issuecomment-1057442529"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "51176": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/33892#issuecomment-1090872815",
+    "note": "Likely decline followed by closure and explicit no change in consensus; minutes misspell consensus. Corroboration: https://github.com/golang/go/issues/33892#issuecomment-1057481000, https://github.com/golang/go/issues/51176#issuecomment-1090807373."
+  },
+  "51338": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/51338#issuecomment-1302802151",
+    "note": "Author explicitly retracts in favor of a named successor. Determine separately whether successor is same design for lineage: do not infer start inheritance merely from redirect.",
+    "targets": [
+      56548
+    ]
+  },
+  "51405": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/51405#issuecomment-1150411829",
+    "context": [
+      "https://github.com/golang/go/issues/51405#issuecomment-1117939633"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "51415": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/51415#issuecomment-1056616471",
+    "note": "Author explains closing after feedback because proposal needs more elaboration. Deleted account makes closure actor unavailable, but author comment confirms action. Comment follows archive exit by two minutes."
+  },
+  "52151": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/52151#issuecomment-1117938588",
+    "context": [
+      "https://github.com/golang/go/issues/52151#issuecomment-1090827975"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "52175": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/52175#issuecomment-1091948573",
+    "note": "Author closes because the original and variants have problems."
+  },
+  "52415": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/52415#issuecomment-1101791634",
+    "note": "Reviewer explicitly closes without running the formal process."
+  },
+  "52474": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/52474#issuecomment-1109152683",
+    "note": "Author explicitly withdraws. Later reference to #52614 is not a redirect."
+  },
+  "52509": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/52509#issuecomment-1302488274",
+    "targets": [
+      56548
+    ],
+    "note": "Closed in favor of #56548, with possible reopening if it fails."
+  },
+  "52637": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/52637#issuecomment-1268982955",
+    "context": [
+      "https://github.com/golang/go/issues/52637#issuecomment-1150425807"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "52831": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/52831#issuecomment-1122886437",
+    "note": "Closer explicitly rules out implementing the suggestion. Invitation to general discussion is not a redirect to a proposal. Timeline close is one second after archive exit."
+  },
+  "52977": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/52977#issuecomment-1130298891",
+    "note": "Closer explicitly calls it a duplicate, pointing to several precedents; no single canonical target is identified.",
+    "targets": [
+      33113,
+      27135,
+      27794,
+      32860
+    ]
+  },
+  "53074": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/53074#issuecomment-1268983530",
+    "context": [
+      "https://github.com/golang/go/issues/53074#issuecomment-1150431306"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "53138": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/53138#issuecomment-1495055006",
+    "targets": [
+      59338
+    ],
+    "note": "Reviewer proposes closing as duplicate of newer #59338; author agrees in https://github.com/golang/go/issues/53138#issuecomment-1495062849. Existing distinct-design judgment remains; no same-design splice implied."
+  },
+  "53238": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/53238#issuecomment-1146734194",
+    "targets": [
+      19623
+    ],
+    "note": "Explicit duplicate closure."
+  },
+  "54047": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/54047#issuecomment-1206842999",
+    "targets": [
+      54245
+    ],
+    "note": "Closed in favor of continuing the discussion in #54245."
+  },
+  "54249": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/54249#issuecomment-1301257906",
+    "context": [
+      "https://github.com/golang/go/issues/54249#issuecomment-1268998157"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "54361": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/54361#issuecomment-1371482270",
+    "context": [
+      "https://github.com/golang/go/issues/54361#issuecomment-1341684170"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "54434": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/54434#issuecomment-1214207109",
+    "note": "Reviewer closes, finding the change lacks appreciable gain and unlikely to be adopted."
+  },
+  "54463": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/54463#issuecomment-1215842575",
+    "note": "Reviewer closes, finding the change redundant, inconsistent and unlikely to be adopted."
+  },
+  "54677": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/54677#issuecomment-1301258648",
+    "context": [
+      "https://github.com/golang/go/issues/54677#issuecomment-1269015215"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "54799": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/54799#issuecomment-1371482583",
+    "context": [
+      "https://github.com/golang/go/issues/54799#issuecomment-1341706360"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "55093": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/55093#issuecomment-1341654053",
+    "context": [
+      "https://github.com/golang/go/issues/55093#issuecomment-1301275422"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "55863": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/55863#issuecomment-1341654440",
+    "context": [
+      "https://github.com/golang/go/issues/55863#issuecomment-1301297634"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "56094": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/56094#issuecomment-1341654960",
+    "context": [
+      "https://github.com/golang/go/issues/56094#issuecomment-1301305694"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "56126": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/56126#issuecomment-1341655313",
+    "context": [
+      "https://github.com/golang/go/issues/56126#issuecomment-1301309854"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "56236": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/56236#issuecomment-1341655686",
+    "context": [
+      "https://github.com/golang/go/issues/56236#issuecomment-1301313335"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "56355": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/56355#issuecomment-1286212346",
+    "targets": [
+      42214
+    ],
+    "note": "Explicit duplicate closure; the author disputes design equivalence."
+  },
+  "56647": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/56647#issuecomment-1412930381",
+    "context": [
+      "https://github.com/golang/go/issues/56647#issuecomment-1371504733"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "57616": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/57616#issuecomment-1450917242",
+    "note": "Closer says string interpolation does not justify a language addition."
+  },
+  "57620": {
+    "outcome": "declined_unspecified",
+    "evidence": "https://github.com/golang/go/issues/57620#issuecomment-1562948324",
+    "note": "Author closes after design objections; the record does not clearly distinguish withdrawal from reviewer refusal."
+  },
+  "57822": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/57822#issuecomment-1450917950",
+    "context": [
+      "https://github.com/golang/go/issues/57822#issuecomment-1412948610"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "57949": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/57949#issuecomment-1450921678",
+    "note": "Closer says discussion and data do not justify new syntax."
+  },
+  "58589": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/58589#issuecomment-1435777947",
+    "note": "Closer declines to relitigate the design for insufficient novelty; earlier issues are precedent."
+  },
+  "58897": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/58897#issuecomment-1542807818",
+    "context": [
+      "https://github.com/golang/go/issues/58897#issuecomment-1505956897"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "58990": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/58990#issuecomment-1465287837",
+    "note": "Closer rejects the compatibility cost after an earlier close was reopened."
+  },
+  "59460": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/59460#issuecomment-1499422158",
+    "note": "Closer refuses the proposed spec treatment; author disputes the closure."
+  },
+  "59664": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/59664#issuecomment-1513711402",
+    "note": "Author explicitly withdraws."
+  },
+  "60779": {
+    "outcome": "declined_unspecified",
+    "evidence": "https://github.com/golang/go/issues/60779#issuecomment-1593612686",
+    "note": "Reviewer says adoption is very unlikely and offers retraction; author closes without explicit retraction or definitive review decision."
+  },
+  "61750": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/61750#issuecomment-1747643551",
+    "context": [
+      "https://github.com/golang/go/issues/61750#issuecomment-1709138520"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "61920": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/61920#issuecomment-1747643920",
+    "context": [
+      "https://github.com/golang/go/issues/61920#issuecomment-1709156291"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "62041": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/62041#issuecomment-1678770128",
+    "note": "Closer cites prior decision; follow-up confirms no reason to revisit it. The prior issue is precedent."
+  },
+  "62078": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/62078#issuecomment-1681136858",
+    "note": "Closer finds no concrete proposal and directs general discussion to forums."
+  },
+  "62317": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/62317#issuecomment-1695598821",
+    "note": "Closer says ordinary code and the existing logging API make the language feature unnecessary."
+  },
+  "62487": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/62487#issuecomment-1731969656",
+    "note": "Author retracts this proposal alongside #61372."
+  },
+  "62637": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/62637#issuecomment-1789774147",
+    "note": "Likely decline followed by no substantial change in consensus; archive close is 22:26:03Z, timeline has closes at 22:26:04Z and 22:28:07Z."
+  },
+  "62658": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/62658#issuecomment-1720833528",
+    "targets": [
+      45380
+    ],
+    "note": "Explicit duplicate closure."
+  },
+  "62685": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/62685#issuecomment-1789689298",
+    "note": "Likely decline followed by no change in consensus; archive close is 21:09:22Z, timeline also has a later close at 22:29:00Z."
+  },
+  "63406": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/63406#issuecomment-1750114819",
+    "note": "Closer says container-package changes are not being considered pending a way forward on iterators."
+  },
+  "63515": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/63515#issuecomment-1759458835",
+    "note": "Closer folds operator overloading into #27605; author disputes equivalence and maintainer confirms consolidation. Do not splice clocks.",
+    "targets": [
+      27605
+    ]
+  },
+  "63582": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/63582#issuecomment-1765599227",
+    "note": "Explicit duplicate closure to #49085.",
+    "targets": [
+      49085
+    ]
+  },
+  "64079": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/64079#issuecomment-1807103811",
+    "note": "Closer adopts preceding explanation referencing prior decision against more sophisticated integer-range syntax; precedent is not redirect."
+  },
+  "64118": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/64118#issuecomment-1885828494",
+    "note": "Signed language review group comment explicitly declines the proposal."
+  },
+  "64457": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/64457#issuecomment-1846303986",
+    "note": "Author retracts this proposal in favor of #33080 and its rephrasing #64613; these are alternatives, not verified same-design refilings.",
+    "targets": [
+      33080,
+      64613
+    ]
+  },
+  "64461": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/64461#issuecomment-1833891172",
+    "note": "Closer declines changing standard style now, suggesting adoption outside the standard library first."
+  },
+  "64814": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/64814#issuecomment-2465916718",
+    "targets": [
+      70128
+    ],
+    "note": "Closed in favor of the issue addressing the general problem."
+  },
+  "64922": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/64922#issuecomment-1873473187",
+    "note": "Closer says filing gives syntax without semantics or justification; possible relationship to #63621 and #63961 is unverified."
+  },
+  "65345": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/65345#issuecomment-1914540683",
+    "note": "Closer rejects breaking change citing earlier proposals as precedent, not redirects."
+  },
+  "65579": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/65579#issuecomment-2035586768",
+    "context": [
+      "https://github.com/golang/go/issues/65579#issuecomment-1981912494"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "65645": {
+    "outcome": "declined_unspecified",
+    "evidence": "https://github.com/golang/go/issues/65645#issuecomment-1936694432",
+    "note": "Author accepts reflection as alternative and cannot identify need for a constant, then closes; subtype is unclear."
+  },
+  "65700": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/65700#issuecomment-1944902267",
+    "note": "Reviewer explicitly says the incompatible proposal will not be adopted."
+  },
+  "65839": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/65839#issuecomment-1956637378",
+    "note": "Closer calls the proposed change infeasible, adopting preceding objection."
+  },
+  "66123": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/66123#issuecomment-2101478170",
+    "targets": [
+      63940
+    ],
+    "note": "Explicit duplicate closure; closer says another change should cover this."
+  },
+  "66184": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/66184#issuecomment-2101461756",
+    "context": [
+      "https://github.com/golang/go/issues/66184#issuecomment-2035629690"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "67196": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/67196#issuecomment-2150971548",
+    "context": [
+      "https://github.com/golang/go/issues/67196#issuecomment-2101500511"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "67231": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/67231#issuecomment-2098900107",
+    "note": "Closer says toolchain does not issue warnings; maintainer immediately explains behavior is essential and should not produce a warning."
+  },
+  "67372": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/67372#issuecomment-2112455796",
+    "note": "Author explicitly withdraws the alternative while waiting for #67316; reference is not a redirect."
+  },
+  "67511": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/67511#issuecomment-2119161107",
+    "note": "Closer says filing is discussion starting point rather than evaluable proposal and directs general discussion to forums."
+  },
+  "67710": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/67710#issuecomment-2139258148",
+    "note": "Closer gives reason against changing return type; maintainers subsequently explain compatibility break."
+  },
+  "67955": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/67955#issuecomment-2330109977",
+    "context": [
+      "https://github.com/golang/go/issues/67955#issuecomment-2274363387"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "68022": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/68022#issuecomment-2170875209",
+    "note": "Closer says proposals need substantially more development to be considered."
+  },
+  "68146": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/68146#issuecomment-2330110753",
+    "context": [
+      "https://github.com/golang/go/issues/68146#issuecomment-2274366502"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "68391": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/68391#issuecomment-2223944718",
+    "note": "Closer says design does not address reasons earlier approach was declined; author disputes similarity."
+  },
+  "68486": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/68486#issuecomment-2233083016",
+    "note": "Author closes after discovering proposed syntax already has conflicting meaning."
+  },
+  "68720": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/68720#issuecomment-2330119661",
+    "context": [
+      "https://github.com/golang/go/issues/68720#issuecomment-2274371925"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "68924": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/68924#issuecomment-2294853595",
+    "note": "Closer says issue concerns a non-Go templating language and identifies nothing for Go project to do."
+  },
+  "69008": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/69008#issuecomment-2303396275",
+    "note": "Author says nevermind and closes after discovering prior discussion; no redirect stated."
+  },
+  "69337": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/69337#issuecomment-2335643706",
+    "note": "Closer applies limitations of prior proposal to this syntax; maintainer subsequently rules out incompatible change."
+  },
+  "69364": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/69364#issuecomment-2341577169",
+    "note": "Author concludes existing alternative is good enough and closes after reviewer objection."
+  },
+  "69822": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/69822#issuecomment-2405716518",
+    "note": "Author agrees failing is more important than inferring the type and explicitly closes."
+  },
+  "69967": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/69967#issuecomment-2427501589",
+    "note": "Closer identifies this as an editor setting outside the Go project."
+  },
+  "69983": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/69983#issuecomment-2429432180",
+    "note": "Author explicitly closes after feedback that proposal is not specific enough to be actionable."
+  },
+  "70147": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/70147#issuecomment-2518656836",
+    "context": [
+      "https://github.com/golang/go/issues/70147#issuecomment-2460909166"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "70169": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/70169#issuecomment-2453037679",
+    "note": "Closer identifies a design problem and says proposal does not address reasons for earlier decline; author disputes assessment."
+  },
+  "70170": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/70170#issuecomment-2518657344",
+    "context": [
+      "https://github.com/golang/go/issues/70170#issuecomment-2460917102"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "70333": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/70333#issuecomment-2476186723",
+    "note": "Closer says reflection and existing decoding packages address problem; it is a library rather than language limitation."
+  },
+  "70564": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/70564#issuecomment-2578760678",
+    "note": "Language proposal review group explicitly records a decline."
+  },
+  "70629": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/70629#issuecomment-2512529722",
+    "note": "After bare close a maintainer explains proposals and tracker are not used for general discussion."
+  },
+  "70752": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/70752#issuecomment-2578779980",
+    "targets": [
+      57644
+    ],
+    "note": "Explicit duplicate closure; the restricted variant can be considered alongside #57644."
+  },
+  "70955": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/70955#issuecomment-2558228258",
+    "targets": [
+      44253
+    ],
+    "note": "Explicit duplicate closure."
+  },
+  "71050": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/71050#issuecomment-2564401406",
+    "note": "Closer gives existing alternatives and says language change for syntactic sugar is not on the table."
+  },
+  "71526": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/71526#issuecomment-2629056854",
+    "note": "Closer says the filing is not actionable; earlier issues are cited as precedent, not a destination."
+  },
+  "71527": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/71527#issuecomment-2629164951",
+    "note": "Closer rules out making this a built-in identifier and notes it is already usable as a receiver name."
+  },
+  "71528": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/71528#issuecomment-2648626630",
+    "note": "Author explicitly retracts the proposal."
+  },
+  "71553": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/71553#issuecomment-2648617052",
+    "note": "Author explicitly retracts both linked proposals."
+  },
+  "71641": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/71641#issuecomment-2648809985",
+    "note": "Filing lacks enough substance to evaluate."
+  },
+  "71764": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/71764#issuecomment-2660770198",
+    "note": "Closer asks for separate, actionable proposals with API designs and rationale."
+  },
+  "71808": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/71808#issuecomment-2672299675",
+    "note": "Author explicitly closes after further discussion following reopening."
+  },
+  "71891": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/71891#issuecomment-2676040891",
+    "targets": [
+      19814
+    ],
+    "note": "Explicit duplicate closure."
+  },
+  "72149": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/72149#issuecomment-2941772513",
+    "note": "Closure cites the team's decision to stop work on error-handling syntax, after this proposal was already open."
+  },
+  "72153": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/72153#issuecomment-2941771636",
+    "note": "Closure cites the team's decision to stop work on error-handling syntax, after this proposal was already open."
+  },
+  "72782": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/72782#issuecomment-2713533413",
+    "targets": [
+      21146,
+      38349
+    ],
+    "note": "Closure identifies the proposal as the same design with a different keyword."
+  },
+  "73002": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/73002#issuecomment-2745337978",
+    "targets": [
+      26712,
+      33115
+    ],
+    "note": "Explicit duplicate closure."
+  },
+  "73125": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/73125#issuecomment-2781685130",
+    "note": "Closer responds against the proposal's process changes, then closes it."
+  },
+  "73373": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/73373#issuecomment-2802416185",
+    "note": "Closer rejects the proposal's rationale that the feature reduces coupling."
+  },
+  "73376": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/73376#issuecomment-2941770710",
+    "note": "Closure cites the team's decision to stop work on error-handling syntax, after this proposal was already open."
+  },
+  "73502": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/73502#issuecomment-3358250246",
+    "note": "The proposer concludes the feature is not worth adding and closes the proposal."
+  },
+  "73509": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/73509#issuecomment-2832930829",
+    "targets": [
+      42269,
+      71968
+    ],
+    "note": "Explicit duplicate closure."
+  },
+  "73857": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/73857#issuecomment-2906501248",
+    "note": "Closer explains immediately after closure why the existing pattern is preferable and the new syntax less clear."
+  },
+  "73897": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/73897#issuecomment-2915589451",
+    "note": "Closer rejects the trade-off between wrapped and unwrapped errors."
+  },
+  "74031": {
+    "outcome": "declined_unspecified",
+    "evidence": "https://github.com/golang/go/issues/74031#issuecomment-2952142012",
+    "note": "Closer says these belong in libraries; this establishes a refusal but does not distinguish an intake scope decision from a design decline."
+  },
+  "74148": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/74148#issuecomment-2970609028",
+    "note": "Incoming error-handling syntax proposal closed under the team's intake policy."
+  },
+  "74244": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/74244#issuecomment-2973671254",
+    "note": "Incoming error-handling syntax proposal closed under the team's intake policy."
+  },
+  "74255": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/74255#issuecomment-2977304343",
+    "note": "Incoming error-handling syntax proposal closed under the team's intake policy; earlier variants are cited, not assigned as the place to continue."
+  },
+  "74343": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/74343#issuecomment-2997091559",
+    "note": "Closer adopts the preceding maintainer response that build-tagged constant declarations cover the use case."
+  },
+  "74619": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/74619#issuecomment-3072417480",
+    "note": "Closer rejects the proposed coding style as outside Go's goals."
+  },
+  "74621": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/74621#issuecomment-3072903120",
+    "note": "Incoming error-handling syntax proposal closed under the team's intake policy."
+  },
+  "74666": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/74666#issuecomment-3089792039",
+    "note": "Closer explains that the earlier refusal of one-line if statements applies despite the changed syntax."
+  },
+  "74731": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/74731#issuecomment-3112284229",
+    "note": "Closer rules out a language change after similar library proposals were rejected."
+  },
+  "74916": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/74916#issuecomment-3161779663",
+    "note": "Closer declines the design because it would be ambiguous; another maintainer subsequently characterizes this as a decline."
+  },
+  "74956": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/74956#issuecomment-3172050259",
+    "targets": [
+      74957
+    ],
+    "same_design_refiling": true,
+    "note": "The author says they used the wrong template and reopened the same proposal as #74957."
+  },
+  "74957": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/74957#issuecomment-3172067765",
+    "note": "Closer explains why existing partial inference deliberately works from one side, then closes this change."
+  },
+  "74995": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/74995#issuecomment-3183438962",
+    "note": "Incoming error-handling syntax proposal closed under the team's intake policy."
+  },
+  "75011": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/75011#issuecomment-3186221432",
+    "note": "Reviewer says the proposed nil-check syntax is not worth adding."
+  },
+  "75023": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/75023#issuecomment-3190674481",
+    "note": "Closer points to existing helpers and iterators as sufficient instead of changing the language."
+  },
+  "75059": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/75059#issuecomment-3194473657",
+    "note": "Closer rules the requested change out of scope, citing precedent rather than explicitly redirecting the proposal."
+  },
+  "75454": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/75454#issuecomment-3287755619",
+    "note": "Closer applies the error-syntax intake policy; the proposer disputes whether it applies. This records the actual closure basis, not whether the filer was right."
+  },
+  "75466": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/75466#issuecomment-3290893246",
+    "note": "Incoming error-handling syntax proposal closed under the team's intake policy."
+  },
+  "75476": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/75476#issuecomment-3293057385",
+    "note": "Closer explains why the change is more convoluted than an existing expression."
+  },
+  "75803": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/75803#issuecomment-3381990578",
+    "note": "Closer rules out the change as incompatible and infeasible."
+  },
+  "75855": {
+    "outcome": "declined_unspecified",
+    "evidence": "https://github.com/golang/go/issues/75855#issuecomment-3393490896",
+    "note": "Closer identifies both lack of sufficient detail for review and flaws in the rationale; a second maintainer seconds the design objections. The record supports a refusal without a unique subtype."
+  },
+  "75895": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/75895#issuecomment-3402845629",
+    "note": "Closer rules out automatic goroutine creation as a language design choice."
+  },
+  "76200": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/76200#issuecomment-3497419946",
+    "note": "Closer rejects a built-in solution in favor of a library and does not redirect the proposal."
+  },
+  "76261": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/76261#issuecomment-3518342652",
+    "note": "Filing lacks enough detail for an actionable proposal."
+  },
+  "76705": {
+    "outcome": "declined_unspecified",
+    "evidence": "https://github.com/golang/go/issues/76705#issuecomment-3615539173",
+    "note": "Reviewer offers the existing slice conversion as sufficient and the author then closes. The thread supports ending consideration without distinguishing withdrawal from reviewer refusal."
+  },
+  "76734": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/76734#issuecomment-3621478100",
+    "note": "Reviewer expressly rules out a change to const and explains why execution cost is outside the spec."
+  },
+  "76936": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/76936#issuecomment-3677778130",
+    "note": "After reviewers explain the existing alternatives and problems with the proposal, the author explains the original motivation and closes it."
+  },
+  "77178": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/77178#issuecomment-3752070798",
+    "note": "Closer rejects the nilness check as too weak to establish a valid struct state."
+  },
+  "77304": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/77304#issuecomment-3795827837",
+    "note": "Closer offers existing generic input functions as the expected solution instead of the proposed change."
+  },
+  "77546": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/77546#issuecomment-3885161249",
+    "note": "Closer invokes the policy of closing incoming error-handling syntax proposals without further investigation."
+  },
+  "77916": {
+    "outcome": "intake_declined",
+    "evidence": "https://github.com/golang/go/issues/77916#issuecomment-3990605497",
+    "note": "Closer invokes the policy of closing incoming error-handling syntax proposals without further investigation."
+  },
+  "78792": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/78792#issuecomment-4258523934",
+    "note": "Closer offers the existing Len() == 0 check instead of the proposed addition."
+  },
+  "78878": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/78878#issuecomment-4284849668",
+    "note": "Closer objects that the proposed type constraint does not imply the methods and unused types should be removable."
+  },
+  "79015": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/79015#issuecomment-4344108617",
+    "note": "Closer explains why the suggested language change, vet check and documentation warning are unsuitable."
+  },
+  "79048": {
+    "outcome": "redirect",
+    "evidence": "https://github.com/golang/go/issues/79048#issuecomment-4354386527",
+    "targets": [
+      74472
+    ],
+    "note": "Explicit duplicate closure with direction to take any ideas to #74472; does not establish identical designs."
+  },
+  "80171": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/80171#issuecomment-4810838769",
+    "note": "Closer expressly rules out the change, citing explicitness and ambiguity."
+  },
+  "80607": {
+    "outcome": "rejected",
+    "evidence": "https://github.com/golang/go/issues/80607#issuecomment-5608481919",
+    "context": [
+      "https://github.com/golang/go/issues/80607#issuecomment-5272828935"
+    ],
+    "note": "The same reviewer made a likely-decline final call and closed the issue after reporting no further comments on the proposal."
+  },
+  "81030": {
+    "outcome": "withdrawn",
+    "evidence": "https://github.com/golang/go/issues/81030#issuecomment-5403222929",
+    "note": "Author explicitly rescinds the proposal before closure."
+  }
+}

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" width="900" height="430" role="img" aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif">
+  <title id="title">Most 2025 Rust RFCs were still waiting after a year</title>
+  <desc id="desc">Outcomes of proposals opened in 2025, measured 365 days after opening. Rust T-lang: 30–31 of 41 still waiting (73–76%). All Rust RFCs: 38–39 of 70 still waiting (54–56%). Python: 13–15 of 33 still waiting (39–45%). Swift: 13 of 54 still waiting (24%). Go: 3–5 of 63 still waiting (5–8%).</desc>
+  <rect x="0" y="0" width="900" height="430" fill="white" stroke="none" rx="0" opacity="1" />
+  <text x="25" y="43" font-size="30" font-weight="bold" text-anchor="start" fill="#253046">Most 2025 Rust RFCs were still waiting after a year</text>
+  <defs>
+    <pattern id="incomplete" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#f9ede7" />
+      <path stroke-width="1.2" d="M-1,1 l2,-2 M0,6 l6,-6 M5,7 l2,-2" stroke="#9c3d21" />
+    </pattern>
+  </defs>
+  <rect x="26" y="66" width="17" height="16" fill="#16816e" stroke="none" rx="0" opacity="1" />
+  <text x="50" y="80" font-size="16" font-weight="normal" text-anchor="start" fill="#253046">Accepted</text>
+  <rect x="142" y="66" width="17" height="16" fill="#775496" stroke="none" rx="0" opacity="1" />
+  <text x="166" y="80" font-size="16" font-weight="normal" text-anchor="start" fill="#253046">Rejected</text>
+  <rect x="252" y="66" width="17" height="16" fill="#c4cbd3" stroke="none" rx="0" opacity="1" />
+  <text x="276" y="80" font-size="16" font-weight="normal" text-anchor="start" fill="#253046">Otherwise ended</text>
+  <rect x="426" y="66" width="17" height="16" fill="url(#incomplete)" stroke="#8b919a" rx="0" opacity="1" />
+  <text x="450" y="80" font-size="16" font-weight="normal" text-anchor="start" fill="#253046">Not enough follow-up</text>
+  <rect x="644" y="66" width="17" height="16" fill="#9c3d21" stroke="none" rx="0" opacity="1" />
+  <text x="668" y="80" font-size="16" font-weight="normal" text-anchor="start" fill="#253046">Still waiting</text>
+  <text x="742" y="111" font-size="16" font-weight="bold" text-anchor="start" fill="#253046">Still waiting</text>
+  <text x="151" y="139" font-size="17" font-weight="bold" text-anchor="end" fill="#253046">Rust T-lang</text>
+  <rect x="163" y="119" width="55.024" height="28" fill="#16816e" stroke="none" rx="0" opacity="1" />
+  <rect x="218.024" y="119" width="82.537" height="28" fill="#c4cbd3" stroke="none" rx="0" opacity="1" />
+  <rect x="300.561" y="119" width="13.756" height="28" fill="url(#incomplete)" stroke="none" rx="0" opacity="1" />
+  <rect x="314.317" y="119" width="412.683" height="28" fill="#9c3d21" stroke="none" rx="0" opacity="1" />
+  <rect x="163" y="119" width="564" height="28" fill="none" stroke="#adb4bd" rx="0" opacity="1" />
+  <text x="742" y="140" font-size="20" font-weight="bold" text-anchor="start" fill="#9c3d21">73–76%</text>
+  <text x="151" y="184" font-size="17" font-weight="bold" text-anchor="end" fill="#253046">All Rust RFCs</text>
+  <rect x="163" y="164" width="128.914" height="28" fill="#16816e" stroke="none" rx="0" opacity="1" />
+  <rect x="291.914" y="164" width="120.857" height="28" fill="#c4cbd3" stroke="none" rx="0" opacity="1" />
+  <rect x="412.771" y="164" width="8.057" height="28" fill="url(#incomplete)" stroke="none" rx="0" opacity="1" />
+  <rect x="420.829" y="164" width="306.171" height="28" fill="#9c3d21" stroke="none" rx="0" opacity="1" />
+  <rect x="163" y="164" width="564" height="28" fill="none" stroke="#adb4bd" rx="0" opacity="1" />
+  <text x="742" y="185" font-size="20" font-weight="bold" text-anchor="start" fill="#9c3d21">54–56%</text>
+  <text x="151" y="229" font-size="17" font-weight="normal" text-anchor="end" fill="#253046">Python</text>
+  <rect x="163" y="209" width="188" height="28" fill="#16816e" stroke="none" rx="0" opacity="1" />
+  <rect x="351" y="209" width="34.182" height="28" fill="#775496" stroke="none" rx="0" opacity="1" />
+  <rect x="385.182" y="209" width="85.455" height="28" fill="#c4cbd3" stroke="none" rx="0" opacity="1" />
+  <rect x="470.636" y="209" width="34.182" height="28" fill="url(#incomplete)" stroke="none" rx="0" opacity="1" />
+  <rect x="504.818" y="209" width="222.182" height="28" fill="#9c3d21" stroke="none" rx="0" opacity="1" />
+  <rect x="163" y="209" width="564" height="28" fill="none" stroke="#adb4bd" rx="0" opacity="1" />
+  <text x="742" y="230" font-size="20" font-weight="bold" text-anchor="start" fill="#9c3d21">39–45%</text>
+  <text x="151" y="274" font-size="17" font-weight="normal" text-anchor="end" fill="#253046">Swift</text>
+  <rect x="163" y="254" width="386.444" height="28" fill="#16816e" stroke="none" rx="0" opacity="1" />
+  <rect x="549.444" y="254" width="10.444" height="28" fill="#775496" stroke="none" rx="0" opacity="1" />
+  <rect x="559.889" y="254" width="31.333" height="28" fill="#c4cbd3" stroke="none" rx="0" opacity="1" />
+  <rect x="591.222" y="254" width="135.778" height="28" fill="#9c3d21" stroke="none" rx="0" opacity="1" />
+  <rect x="163" y="254" width="564" height="28" fill="none" stroke="#adb4bd" rx="0" opacity="1" />
+  <text x="742" y="275" font-size="20" font-weight="bold" text-anchor="start" fill="#9c3d21">24%</text>
+  <text x="151" y="319" font-size="17" font-weight="normal" text-anchor="end" fill="#253046">Go</text>
+  <rect x="163" y="299" width="17.905" height="28" fill="#16816e" stroke="none" rx="0" opacity="1" />
+  <rect x="180.905" y="299" width="241.714" height="28" fill="#775496" stroke="none" rx="0" opacity="1" />
+  <rect x="422.619" y="299" width="259.619" height="28" fill="#c4cbd3" stroke="none" rx="0" opacity="1" />
+  <rect x="682.238" y="299" width="17.905" height="28" fill="url(#incomplete)" stroke="none" rx="0" opacity="1" />
+  <rect x="700.143" y="299" width="26.857" height="28" fill="#9c3d21" stroke="none" rx="0" opacity="1" />
+  <rect x="163" y="299" width="564" height="28" fill="none" stroke="#adb4bd" rx="0" opacity="1" />
+  <text x="742" y="320" font-size="20" font-weight="bold" text-anchor="start" fill="#9c3d21">5–8%</text>
+  <line x1="163" y1="335" x2="163" y2="341" stroke="#516077" stroke-width="1" />
+  <text x="163" y="359" font-size="15" font-weight="normal" text-anchor="middle" fill="#516077">0%</text>
+  <line x1="304" y1="335" x2="304" y2="341" stroke="#516077" stroke-width="1" />
+  <text x="304" y="359" font-size="15" font-weight="normal" text-anchor="middle" fill="#516077">25%</text>
+  <line x1="445" y1="335" x2="445" y2="341" stroke="#516077" stroke-width="1" />
+  <text x="445" y="359" font-size="15" font-weight="normal" text-anchor="middle" fill="#516077">50%</text>
+  <line x1="586" y1="335" x2="586" y2="341" stroke="#516077" stroke-width="1" />
+  <text x="586" y="359" font-size="15" font-weight="normal" text-anchor="middle" fill="#516077">75%</text>
+  <line x1="727" y1="335" x2="727" y2="341" stroke="#516077" stroke-width="1" />
+  <text x="727" y="359" font-size="15" font-weight="normal" text-anchor="middle" fill="#516077">100%</text>
+  <text x="25" y="384" font-size="15" font-weight="normal" text-anchor="start" fill="#253046">Still waiting: no recorded decision or other final exit. Hatching shows how much higher it could be.</text>
+  <text x="25" y="405" font-size="15" font-weight="normal" text-anchor="start" fill="#516077">“Otherwise ended” includes withdrawals, intake refusals, and closures with no clear outcome.</text>
+  <text x="25" y="425" font-size="14" font-weight="normal" text-anchor="start" fill="#516077">All Rust RFCs includes T-lang. Go uses the language label or a spec: title.</text>
+</svg>

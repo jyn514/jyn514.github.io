@@ -1,0 +1,5440 @@
+[
+  {
+    "number": 972,
+    "start": "2019-01-05T17:45:21Z",
+    "ready": "2019-01-05T17:45:21Z",
+    "ready_state": "ready",
+    "exit": "2022-08-16T21:59:10Z",
+    "outcome": "closed",
+    "sources": [
+      972
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/972#event-7200842977"
+    ]
+  },
+  {
+    "number": 973,
+    "start": "2019-01-08T07:58:43Z",
+    "ready": "2019-01-08T07:58:43Z",
+    "ready_state": "ready",
+    "exit": "2022-10-11T20:58:31Z",
+    "outcome": "closed",
+    "sources": [
+      973
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/973#event-7566338661"
+    ]
+  },
+  {
+    "number": 974,
+    "start": "2019-01-10T19:09:44Z",
+    "ready": "2019-01-10T19:09:44Z",
+    "ready_state": "ready",
+    "exit": "2022-08-16T21:59:23Z",
+    "outcome": "closed",
+    "sources": [
+      974
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/974#event-7200843904"
+    ]
+  },
+  {
+    "number": 976,
+    "start": "2019-01-15T18:29:17Z",
+    "ready": "2019-01-15T18:29:17Z",
+    "ready_state": "ready",
+    "exit": "2019-08-27T18:01:20Z",
+    "outcome": "closed",
+    "sources": [
+      976
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/976#event-2587982265"
+    ]
+  },
+  {
+    "number": 977,
+    "start": "2019-01-17T17:24:22Z",
+    "ready": "2019-01-17T17:24:22Z",
+    "ready_state": "ready",
+    "exit": "2019-03-28T17:08:35.241Z",
+    "outcome": "accepted",
+    "sources": [
+      977
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0249-key-paths-expressions-as-functions/22287"
+    ]
+  },
+  {
+    "number": 982,
+    "start": "2019-01-29T00:37:08Z",
+    "ready": "2019-01-29T00:37:08Z",
+    "ready_state": "ready",
+    "exit": "2019-02-15T20:07:21.818Z",
+    "outcome": "accepted",
+    "sources": [
+      982
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0241-explicit-encoded-offsets-for-string-indices/20540"
+    ]
+  },
+  {
+    "number": 983,
+    "start": "2019-01-29T21:23:24Z",
+    "ready": "2019-01-29T21:23:24Z",
+    "ready_state": "ready",
+    "exit": "2019-11-20T19:42:58Z",
+    "outcome": "closed",
+    "sources": [
+      983
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/983#event-2816563075"
+    ]
+  },
+  {
+    "number": 990,
+    "start": "2019-02-27T04:06:38Z",
+    "ready": "2019-03-06T18:42:31Z",
+    "ready_state": "ready",
+    "exit": "2019-04-18T05:03:54.508Z",
+    "outcome": "rejected",
+    "sources": [
+      990
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/rejected-se-0256-introduce-mutable-contiguouscollection-protocol/23298"
+    ]
+  },
+  {
+    "number": 991,
+    "start": "2019-02-27T23:00:48Z",
+    "ready": "2019-02-27T23:00:48Z",
+    "ready_state": "ready",
+    "exit": "2019-03-22T14:36:13.900Z",
+    "outcome": "accepted",
+    "sources": [
+      991
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0248-string-gaps-and-missing-apis/21951"
+    ]
+  },
+  {
+    "number": 992,
+    "start": "2019-02-28T16:15:10Z",
+    "ready": "2019-03-07T01:08:52Z",
+    "ready_state": "ready",
+    "exit": "2019-03-28T00:37:34.093Z",
+    "outcome": "accepted",
+    "sources": [
+      992
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0246-generic-math-functions/22244"
+    ]
+  },
+  {
+    "number": 993,
+    "start": "2019-02-28T17:29:21Z",
+    "ready": "2019-03-06T18:41:48Z",
+    "ready_state": "ready",
+    "exit": "2019-03-21T06:09:54.101Z",
+    "outcome": "accepted",
+    "sources": [
+      993
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0245-add-an-array-initializer-with-access-to-uninitialized-storage/21859"
+    ]
+  },
+  {
+    "number": 995,
+    "start": "2019-02-28T21:33:03Z",
+    "ready": "2019-02-28T21:33:03Z",
+    "ready_state": "ready",
+    "exit": "2019-04-18T03:34:34.897Z",
+    "outcome": "accepted",
+    "sources": [
+      995
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0244-opaque-result-types/23294"
+    ]
+  },
+  {
+    "number": 996,
+    "start": "2019-03-04T20:27:48Z",
+    "ready": "2019-03-04T20:27:48Z",
+    "ready_state": "ready",
+    "exit": "2019-03-25T23:48:37.162Z",
+    "outcome": "accepted",
+    "sources": [
+      996
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modification-se-0247-contiguous-strings/22111"
+    ]
+  },
+  {
+    "number": 997,
+    "start": "2019-03-05T18:06:35Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": "2022-08-16T21:59:46Z",
+    "outcome": "closed",
+    "sources": [
+      997
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/997#event-7200845599"
+    ]
+  },
+  {
+    "number": 999,
+    "start": "2019-03-07T14:20:49Z",
+    "ready": "2019-03-07T14:20:49Z",
+    "ready_state": "ready",
+    "exit": "2019-12-04T16:57:29Z",
+    "outcome": "closed",
+    "sources": [
+      999
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/999#event-2854769362"
+    ]
+  },
+  {
+    "number": 1004,
+    "start": "2019-03-19T20:57:01Z",
+    "ready": "2019-03-19T20:57:01Z",
+    "ready_state": "ready",
+    "exit": "2019-04-08T03:03:12.984Z",
+    "outcome": "accepted",
+    "sources": [
+      1004
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0251-simd-additions/22801"
+    ]
+  },
+  {
+    "number": 1007,
+    "start": "2019-03-25T19:59:51Z",
+    "ready": "2019-03-25T19:59:51Z",
+    "ready_state": "ready",
+    "exit": "2019-04-10T23:00:44.397Z",
+    "outcome": "accepted",
+    "sources": [
+      1007
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0254-static-and-class-subscripts/22941"
+    ]
+  },
+  {
+    "number": 1008,
+    "start": "2019-03-25T22:35:59Z",
+    "ready": "2019-03-25T22:35:59Z",
+    "ready_state": "ready",
+    "exit": "2019-04-03T06:51:50.186Z",
+    "outcome": "accepted",
+    "sources": [
+      1008
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0252-key-path-member-lookup/22570"
+    ]
+  },
+  {
+    "number": 1009,
+    "start": "2019-03-26T07:35:48Z",
+    "ready": "2019-03-26T07:35:48Z",
+    "ready_state": "ready",
+    "exit": "2019-05-16T23:09:07.804Z",
+    "outcome": "accepted",
+    "sources": [
+      1009
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modification-se-0253-callable-values-of-user-defined-nominal-types/24605"
+    ]
+  },
+  {
+    "number": 1011,
+    "start": "2019-04-01T14:43:37Z",
+    "ready": "2019-04-01T14:43:37Z",
+    "ready_state": "ready",
+    "exit": "2019-11-04T21:00:47.995Z",
+    "outcome": "accepted",
+    "sources": [
+      1011
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0267-where-clauses-on-contextually-generic-declarations/30474"
+    ]
+  },
+  {
+    "number": 1012,
+    "start": "2019-04-01T16:59:58Z",
+    "ready": "2019-04-01T16:59:58Z",
+    "ready_state": "ready",
+    "exit": "2022-08-16T21:59:56Z",
+    "outcome": "closed",
+    "sources": [
+      1012
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1012#event-7200846195"
+    ]
+  },
+  {
+    "number": 1015,
+    "start": "2019-04-02T16:20:54Z",
+    "ready": "2019-04-02T16:20:54Z",
+    "ready_state": "ready",
+    "exit": "2019-04-23T23:45:35.502Z",
+    "outcome": "accepted",
+    "sources": [
+      1015
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0255-implicit-returns-from-single-expression-functions/23581"
+    ]
+  },
+  {
+    "number": 1020,
+    "start": "2019-04-06T17:59:00Z",
+    "ready": "2019-04-06T17:59:00Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1020
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1022,
+    "start": "2019-04-08T22:03:58Z",
+    "ready": "2019-04-08T22:03:58Z",
+    "ready_state": "ready",
+    "exit": "2019-10-21T19:47:24.242Z",
+    "outcome": "accepted",
+    "sources": [
+      1022
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0263-add-a-string-initializer-with-access-to-uninitialized-storage/30057"
+    ]
+  },
+  {
+    "number": 1023,
+    "start": "2019-04-09T18:23:30Z",
+    "ready": "2019-04-09T18:23:30Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1023
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1024,
+    "start": "2019-04-10T21:39:40Z",
+    "ready": "2019-04-10T21:39:40Z",
+    "ready_state": "ready",
+    "exit": "2019-11-23T07:00:12.136Z",
+    "outcome": "accepted",
+    "sources": [
+      1024
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0269-increase-availability-of-implicit-self-in-escaping-closures-when-reference-cycles-are-unlikely-to-occur/31064"
+    ]
+  },
+  {
+    "number": 1025,
+    "start": "2019-04-12T21:13:48Z",
+    "ready": "2019-04-12T21:13:48Z",
+    "ready_state": "ready",
+    "exit": "2019-05-25T07:36:33.176Z",
+    "outcome": "accepted",
+    "sources": [
+      1025
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0260-library-evolution-for-stable-abis/24845"
+    ]
+  },
+  {
+    "number": 1026,
+    "start": "2019-04-13T14:53:53Z",
+    "ready": "2019-04-13T14:53:53Z",
+    "ready_state": "ready",
+    "exit": "2019-07-10T20:16:42.216Z",
+    "outcome": "accepted",
+    "sources": [
+      1026,
+      1041
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modification-se-0258-property-wrappers/26828"
+    ]
+  },
+  {
+    "number": 1045,
+    "start": "2019-05-30T10:19:41Z",
+    "ready": "2019-05-30T10:19:41Z",
+    "ready_state": "ready",
+    "exit": "2020-09-15T22:46:14.790Z",
+    "outcome": "accepted",
+    "sources": [
+      1045
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0288-adding-ispower-of-to-binaryinteger/40325"
+    ]
+  },
+  {
+    "number": 1046,
+    "start": "2019-06-03T19:42:06Z",
+    "ready": "2019-06-03T19:42:06Z",
+    "ready_state": "ready",
+    "exit": "2019-11-20T19:25:57Z",
+    "outcome": "closed",
+    "sources": [
+      1046
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1046#event-2816511558"
+    ]
+  },
+  {
+    "number": 1049,
+    "start": "2019-06-13T20:07:59Z",
+    "ready": "2019-06-13T20:07:59Z",
+    "ready_state": "ready",
+    "exit": "2022-08-16T22:00:06Z",
+    "outcome": "closed",
+    "sources": [
+      1049
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1049#event-7200846977"
+    ]
+  },
+  {
+    "number": 1053,
+    "start": "2019-06-20T01:51:53Z",
+    "ready": "2019-06-20T01:51:53Z",
+    "ready_state": "ready",
+    "exit": "2019-10-16T01:52:22.933Z",
+    "outcome": "accepted",
+    "sources": [
+      1053
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0266-synthesized-comparable-conformance-for-enum-types/29854"
+    ]
+  },
+  {
+    "number": 1057,
+    "start": "2019-07-03T18:44:11Z",
+    "ready": "2019-07-03T18:44:11Z",
+    "ready_state": "ready",
+    "exit": "2019-07-26T22:38:39.705Z",
+    "outcome": "accepted",
+    "sources": [
+      1057
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0261-identifiable-protocol/27358"
+    ]
+  },
+  {
+    "number": 1060,
+    "start": "2019-07-15T15:16:58Z",
+    "ready": "2019-07-15T15:16:58Z",
+    "ready_state": "ready",
+    "exit": "2019-07-22T15:27:53Z",
+    "outcome": "closed",
+    "sources": [
+      1060
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1060#event-2500249214"
+    ]
+  },
+  {
+    "number": 1061,
+    "start": "2019-07-15T17:25:53Z",
+    "ready": "2019-07-15T17:25:53Z",
+    "ready_state": "ready",
+    "exit": "2026-01-13T00:20:17Z",
+    "outcome": "withdrawn",
+    "sources": [
+      1061
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/commit/10514576464af23735eb5c17ce85fb412a6dd103"
+    ]
+  },
+  {
+    "number": 1065,
+    "start": "2019-07-28T19:44:07Z",
+    "ready": "2019-07-28T19:44:07Z",
+    "ready_state": "ready",
+    "exit": "2019-11-22T03:26:35Z",
+    "outcome": "closed",
+    "sources": [
+      1065
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1065#event-2821904562"
+    ]
+  },
+  {
+    "number": 1067,
+    "start": "2019-08-06T17:07:20Z",
+    "ready": "2019-08-06T17:07:20Z",
+    "ready_state": "ready",
+    "exit": "2019-11-20T19:22:45Z",
+    "outcome": "rejected",
+    "sources": [
+      1067
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1067#issuecomment-556276564"
+    ]
+  },
+  {
+    "number": 1068,
+    "start": "2019-08-16T22:17:07Z",
+    "ready": "2019-08-16T22:17:07Z",
+    "ready_state": "ready",
+    "exit": "2019-12-18T17:32:51.842Z",
+    "outcome": "accepted",
+    "sources": [
+      1068
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0268-refine-didset-semantics/31822"
+    ]
+  },
+  {
+    "number": 1070,
+    "start": "2019-08-26T18:17:43Z",
+    "ready": "2019-08-26T18:17:43Z",
+    "ready_state": "ready",
+    "exit": "2019-08-29T09:31:00Z",
+    "outcome": "closed",
+    "sources": [
+      1070
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1070#event-2593317317"
+    ]
+  },
+  {
+    "number": 1071,
+    "start": "2019-08-28T18:39:23Z",
+    "ready": "2019-08-28T18:39:23Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1071
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1084,
+    "start": "2019-10-30T15:47:24Z",
+    "ready": "2019-10-30T15:47:24Z",
+    "ready_state": "ready",
+    "exit": "2020-01-29T17:33:39.790Z",
+    "outcome": "accepted",
+    "sources": [
+      1084
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0276-multi-pattern-catch-clauses/33220"
+    ]
+  },
+  {
+    "number": 1088,
+    "start": "2019-11-08T23:02:54Z",
+    "ready": "2019-11-08T23:02:54Z",
+    "ready_state": "ready",
+    "exit": "2023-12-20T00:41:04.841Z",
+    "outcome": "accepted",
+    "sources": [
+      1088
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0270-add-collection-operations-on-noncontiguous-elements/69080"
+    ]
+  },
+  {
+    "number": 1101,
+    "start": "2019-12-12T00:37:34Z",
+    "ready": "2019-12-12T00:37:34Z",
+    "ready_state": "ready",
+    "exit": "2020-02-26T17:06:13.770Z",
+    "outcome": "accepted",
+    "sources": [
+      1101
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0274-concise-magic-file-names/34115"
+    ]
+  },
+  {
+    "number": 1105,
+    "start": "2020-01-03T15:58:31Z",
+    "ready": "2020-01-03T15:58:31Z",
+    "ready_state": "ready",
+    "exit": "2020-01-28T19:13:01.362Z",
+    "outcome": "rejected",
+    "sources": [
+      1105
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/rejected-se-0275-allow-more-characters-like-whitespaces-and-punctuations-for-escaped-identifiers/33174"
+    ]
+  },
+  {
+    "number": 1109,
+    "start": "2020-01-14T02:49:41Z",
+    "ready": "2020-01-14T02:49:41Z",
+    "ready_state": "ready",
+    "exit": "2020-05-19T20:03:08.386Z",
+    "outcome": "accepted",
+    "sources": [
+      1109
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0283-tuples-conform-to-equatable-comparable-and-hashable/36658"
+    ]
+  },
+  {
+    "number": 1119,
+    "start": "2020-02-02T20:39:57Z",
+    "ready": "2020-02-02T20:39:57Z",
+    "ready_state": "ready",
+    "exit": "2020-03-27T00:18:57.230Z",
+    "outcome": "accepted",
+    "sources": [
+      1119
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0280-enum-cases-as-protocol-witnesses/34850"
+    ]
+  },
+  {
+    "number": 1120,
+    "start": "2020-02-05T16:26:54Z",
+    "ready": "2020-02-05T16:26:54Z",
+    "ready_state": "ready",
+    "exit": "2020-02-26T21:28:13.066Z",
+    "outcome": "accepted",
+    "sources": [
+      1120
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0277-float16/34121"
+    ]
+  },
+  {
+    "number": 1125,
+    "start": "2020-02-19T16:19:04Z",
+    "ready": "2020-02-19T16:19:04Z",
+    "ready_state": "ready",
+    "exit": "2020-07-19T19:25:34.217Z",
+    "outcome": "accepted",
+    "sources": [
+      1125
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0284-allow-multiple-variadic-parameters-in-functions-subscripts-and-initializers/38567"
+    ]
+  },
+  {
+    "number": 1127,
+    "start": "2020-02-24T01:06:01Z",
+    "ready": "2020-02-24T01:06:01Z",
+    "ready_state": "ready",
+    "exit": "2020-02-26T21:04:19Z",
+    "outcome": "closed",
+    "sources": [
+      1127
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1127#event-3075424327"
+    ]
+  },
+  {
+    "number": 1128,
+    "start": "2020-02-25T17:34:14Z",
+    "ready": "2020-02-25T17:34:14Z",
+    "ready_state": "ready",
+    "exit": "2020-05-04T19:36:07.949Z",
+    "outcome": "accepted",
+    "sources": [
+      1128
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0279-multiple-trailing-closures/36141"
+    ]
+  },
+  {
+    "number": 1130,
+    "start": "2020-03-10T19:31:59Z",
+    "ready": "2020-03-10T19:31:59Z",
+    "ready_state": "ready",
+    "exit": "2022-08-16T22:00:14Z",
+    "outcome": "closed",
+    "sources": [
+      1130
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1130#event-7200847461"
+    ]
+  },
+  {
+    "number": 1133,
+    "start": "2020-03-22T21:57:47Z",
+    "ready": "2020-03-22T21:57:47Z",
+    "ready_state": "ready",
+    "exit": "2021-08-12T01:40:54Z",
+    "outcome": "closed",
+    "sources": [
+      1133
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1133#event-5146024953"
+    ]
+  },
+  {
+    "number": 1137,
+    "start": "2020-03-28T04:46:29Z",
+    "ready": "2020-03-28T04:46:29Z",
+    "ready_state": "ready",
+    "exit": "2020-04-15T19:35:58.821Z",
+    "outcome": "accepted",
+    "sources": [
+      1137
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0281-main-type-based-program-entry-points/35400"
+    ]
+  },
+  {
+    "number": 1142,
+    "start": "2020-04-10T22:09:28Z",
+    "ready": "2020-04-10T22:09:28Z",
+    "ready_state": "ready",
+    "exit": "2020-06-30T21:20:12.721Z",
+    "outcome": "accepted",
+    "sources": [
+      1142
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0282-interoperability-with-the-c-atomic-operations-library/38050"
+    ]
+  },
+  {
+    "number": 1148,
+    "start": "2020-05-12T16:44:43Z",
+    "ready": "2020-05-12T16:44:43Z",
+    "ready_state": "ready",
+    "exit": "2020-07-28T17:57:10Z",
+    "outcome": "closed",
+    "sources": [
+      1148
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1148#event-3595534711"
+    ]
+  },
+  {
+    "number": 1152,
+    "start": "2020-05-21T22:09:29Z",
+    "ready": "2020-05-21T22:09:29Z",
+    "ready_state": "ready",
+    "exit": "2020-08-25T23:17:29.772Z",
+    "outcome": "accepted",
+    "sources": [
+      1152
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0287-extend-implicit-member-syntax-to-cover-chains-of-member-references/39714"
+    ]
+  },
+  {
+    "number": 1155,
+    "start": "2020-06-07T19:49:24Z",
+    "ready": "2020-06-07T19:49:24Z",
+    "ready_state": "ready",
+    "exit": "2022-08-16T22:00:39Z",
+    "outcome": "closed",
+    "sources": [
+      1155
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1155#event-7200849202"
+    ]
+  },
+  {
+    "number": 1159,
+    "start": "2020-07-06T01:40:32Z",
+    "ready": "2020-07-06T01:40:32Z",
+    "ready_state": "ready",
+    "exit": "2020-07-16T23:27:38.431Z",
+    "outcome": "accepted",
+    "sources": [
+      1159
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0285-ease-the-transition-to-concise-magic-file-strings/38516"
+    ]
+  },
+  {
+    "number": 1165,
+    "start": "2020-07-17T05:07:08Z",
+    "ready": "2020-07-17T05:07:08Z",
+    "ready_state": "ready",
+    "exit": "2020-07-28T20:19:31.636Z",
+    "outcome": "accepted",
+    "sources": [
+      1165
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0286-forward-scan-for-trailing-closures/38836"
+    ]
+  },
+  {
+    "number": 1167,
+    "start": "2020-08-09T20:12:41Z",
+    "ready": "2020-08-09T20:12:41Z",
+    "ready_state": "ready",
+    "exit": "2022-08-16T22:05:15Z",
+    "outcome": "closed",
+    "sources": [
+      1167
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1167#event-7200867817"
+    ]
+  },
+  {
+    "number": 1170,
+    "start": "2020-08-19T13:25:27Z",
+    "ready": "2020-08-19T13:25:27Z",
+    "ready_state": "ready",
+    "exit": "2020-09-04T15:18:11Z",
+    "outcome": "superseded",
+    "sources": [
+      1170
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1170#issuecomment-687214196"
+    ]
+  },
+  {
+    "number": 1171,
+    "start": "2020-08-24T20:12:50Z",
+    "ready": "2020-08-24T20:12:50Z",
+    "ready_state": "ready",
+    "exit": "2020-11-03T18:40:39Z",
+    "outcome": "closed",
+    "sources": [
+      1171
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1171#event-3954301177"
+    ]
+  },
+  {
+    "number": 1174,
+    "start": "2020-08-28T21:21:19Z",
+    "ready": "2020-08-28T21:21:19Z",
+    "ready_state": "ready",
+    "exit": "2020-10-22T15:38:05.418Z",
+    "outcome": "accepted",
+    "sources": [
+      1174
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0289-result-builders/41377"
+    ]
+  },
+  {
+    "number": 1176,
+    "start": "2020-09-04T14:33:40Z",
+    "ready": "2020-09-04T14:35:42Z",
+    "ready_state": "ready",
+    "exit": "2021-05-04T21:00:30.344Z",
+    "outcome": "accepted",
+    "sources": [
+      1176
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0309-unlock-existentials-for-all-protocols/47902"
+    ]
+  },
+  {
+    "number": 1180,
+    "start": "2020-09-08T22:27:13Z",
+    "ready": "2020-11-10T03:30:57Z",
+    "ready_state": "ready",
+    "exit": "2021-03-30T17:32:30.276Z",
+    "outcome": "accepted",
+    "sources": [
+      1180
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0293-extend-property-wrappers-to-function-and-closure-parameters/47030"
+    ]
+  },
+  {
+    "number": 1184,
+    "start": "2020-09-13T12:28:01Z",
+    "ready": "2020-09-13T12:28:01Z",
+    "ready_state": "ready",
+    "exit": "2021-03-02T19:42:38.080Z",
+    "outcome": "accepted",
+    "sources": [
+      1184
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/se-290-second-review-unavailability-condition/43544/59"
+    ]
+  },
+  {
+    "number": 1210,
+    "start": "2020-11-21T00:33:06Z",
+    "ready": "2020-11-21T00:33:06Z",
+    "ready_state": "ready",
+    "exit": "2021-03-23T15:55:49.221Z",
+    "outcome": "accepted",
+    "sources": [
+      1210
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0295-codable-synthesis-for-enums-with-associated-values/46851"
+    ]
+  },
+  {
+    "number": 1212,
+    "start": "2020-12-01T00:02:35Z",
+    "ready": "2020-12-01T00:02:35Z",
+    "ready_state": "ready",
+    "exit": "2021-03-02T21:27:14.741Z",
+    "outcome": "accepted",
+    "sources": [
+      1212
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modification-se-0299-extending-static-member-lookup-in-generic-contexts/45238"
+    ]
+  },
+  {
+    "number": 1219,
+    "start": "2020-12-03T00:54:17Z",
+    "ready": "2020-12-03T00:54:17Z",
+    "ready_state": "ready",
+    "exit": "2020-12-24T00:06:38.430Z",
+    "outcome": "accepted",
+    "sources": [
+      1219
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modification-se-0296-async-await/43318"
+    ]
+  },
+  {
+    "number": 1230,
+    "start": "2020-12-09T00:06:18Z",
+    "ready": "2020-12-09T00:06:18Z",
+    "ready_state": "ready",
+    "exit": "2020-12-23T19:21:34.977Z",
+    "outcome": "accepted",
+    "sources": [
+      1230
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0297-concurrency-interoperability-with-objective-c/43306"
+    ]
+  },
+  {
+    "number": 1237,
+    "start": "2020-12-17T21:14:48Z",
+    "ready": "2020-12-17T21:14:48Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1237
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1244,
+    "start": "2021-01-06T01:25:46Z",
+    "ready": "2021-01-06T01:25:46Z",
+    "ready_state": "ready",
+    "exit": "2021-03-31T04:48:04.302Z",
+    "outcome": "accepted",
+    "sources": [
+      1244
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0300-continuations-for-interfacing-with-async/47046"
+    ]
+  },
+  {
+    "number": 1245,
+    "start": "2021-01-06T01:37:56Z",
+    "ready": "2021-01-06T01:37:56Z",
+    "ready_state": "ready",
+    "exit": "2021-06-30T06:10:11.638Z",
+    "outcome": "accepted",
+    "sources": [
+      1245
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0311-task-local-values/50120"
+    ]
+  },
+  {
+    "number": 1246,
+    "start": "2021-01-08T23:47:59Z",
+    "ready": "2021-01-08T23:47:59Z",
+    "ready_state": "ready",
+    "exit": "2021-01-27T23:31:24.140Z",
+    "outcome": "accepted",
+    "sources": [
+      1246
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modification-se-0298-async-await-sequences/44231"
+    ]
+  },
+  {
+    "number": 1257,
+    "start": "2021-01-29T22:54:16Z",
+    "ready": "2021-01-29T22:54:16Z",
+    "ready_state": "ready",
+    "exit": "2021-07-27T21:04:07Z",
+    "outcome": "closed",
+    "sources": [
+      1257
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1257#event-5076693755"
+    ]
+  },
+  {
+    "number": 1258,
+    "start": "2021-02-01T20:59:29Z",
+    "ready": "2021-02-01T20:59:29Z",
+    "ready_state": "ready",
+    "exit": "2021-04-29T03:37:29.239Z",
+    "outcome": "accepted",
+    "sources": [
+      1258
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0308-postfix-if-config-expressions/47780"
+    ]
+  },
+  {
+    "number": 1268,
+    "start": "2021-02-15T21:15:03Z",
+    "ready": "2021-02-15T21:15:03Z",
+    "ready_state": "ready",
+    "exit": "2021-03-16T18:57:28.455Z",
+    "outcome": "accepted",
+    "sources": [
+      1268
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0302-sendable-and-sendable-closures/45786"
+    ]
+  },
+  {
+    "number": 1271,
+    "start": "2021-02-17T20:21:03Z",
+    "ready": "2021-02-17T20:21:03Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1271
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1282,
+    "start": "2021-03-02T16:50:45Z",
+    "ready": "2021-03-02T16:50:45Z",
+    "ready_state": "ready",
+    "exit": "2021-09-07T16:37:36.460Z",
+    "outcome": "accepted",
+    "sources": [
+      1282
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0304-structured-concurrency/51850"
+    ]
+  },
+  {
+    "number": 1288,
+    "start": "2021-03-08T10:40:28Z",
+    "ready": "2021-03-08T10:40:28Z",
+    "ready_state": "ready",
+    "exit": "2021-09-14T21:05:16.694Z",
+    "outcome": "accepted",
+    "sources": [
+      1288
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0320-coding-of-non-string-int-keyed-dictionary-into-a-keyedcontainer/52057"
+    ]
+  },
+  {
+    "number": 1289,
+    "start": "2021-03-08T14:36:54Z",
+    "ready": "2021-03-08T14:36:54Z",
+    "ready_state": "ready",
+    "exit": "2021-09-14T19:37:15Z",
+    "outcome": "closed",
+    "sources": [
+      1289
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1289#event-5301747407"
+    ]
+  },
+  {
+    "number": 1290,
+    "start": "2021-03-09T16:59:56Z",
+    "ready": "2021-03-09T16:59:56Z",
+    "ready_state": "ready",
+    "exit": "2021-04-23T22:26:04.631Z",
+    "outcome": "accepted",
+    "sources": [
+      1290
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modification-se-0306-actors/47662"
+    ]
+  },
+  {
+    "number": 1294,
+    "start": "2021-03-11T23:46:19Z",
+    "ready": "2021-03-11T23:46:19Z",
+    "ready_state": "ready",
+    "exit": "2021-04-01T05:47:40.783Z",
+    "outcome": "accepted",
+    "sources": [
+      1294
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0307-allow-interchangeable-use-of-cgfloat-and-double-types/47074"
+    ]
+  },
+  {
+    "number": 1317,
+    "start": "2021-04-03T14:32:05Z",
+    "ready": "2021-04-03T14:32:05Z",
+    "ready_state": "ready",
+    "exit": "2021-07-26T17:33:57.834Z",
+    "outcome": "accepted",
+    "sources": [
+      1317
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0315-placeholder-types/50671"
+    ]
+  },
+  {
+    "number": 1320,
+    "start": "2021-04-05T22:02:29Z",
+    "ready": "2021-04-10T00:22:19Z",
+    "ready_state": "ready",
+    "exit": "2021-04-27T23:48:19.577Z",
+    "outcome": "accepted",
+    "sources": [
+      1320
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0310-effectful-read-only-properties/47739"
+    ]
+  },
+  {
+    "number": 1326,
+    "start": "2021-04-13T14:34:49Z",
+    "ready": "2021-04-13T14:34:49Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1326
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1338,
+    "start": "2021-04-26T09:40:25Z",
+    "ready": "2021-04-26T09:40:25Z",
+    "ready_state": "ready",
+    "exit": "2021-07-27T18:50:38.718Z",
+    "outcome": "accepted",
+    "sources": [
+      1338,
+      1362
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0317-async-let/50695"
+    ]
+  },
+  {
+    "number": 1346,
+    "start": "2021-04-29T00:23:28Z",
+    "ready": "2021-04-29T00:23:28Z",
+    "ready_state": "ready",
+    "exit": "2021-05-18T23:56:07.544Z",
+    "outcome": "accepted",
+    "sources": [
+      1346
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-revisions-se-0313-improved-control-over-actor-isolation/48573"
+    ]
+  },
+  {
+    "number": 1355,
+    "start": "2021-05-06T22:48:55Z",
+    "ready": "2021-05-06T22:48:55Z",
+    "ready_state": "ready",
+    "exit": "2021-07-27T19:45:22.184Z",
+    "outcome": "accepted",
+    "sources": [
+      1355
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0314-asyncstream-and-asyncthrowingstream/50699"
+    ]
+  },
+  {
+    "number": 1379,
+    "start": "2021-06-01T17:10:59Z",
+    "ready": "2021-06-01T17:10:59Z",
+    "ready_state": "ready",
+    "exit": "2021-10-01T23:02:38.360Z",
+    "outcome": "accepted",
+    "sources": [
+      1379
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0322-temporary-uninitialized-buffers/52532"
+    ]
+  },
+  {
+    "number": 1382,
+    "start": "2021-06-06T19:56:47Z",
+    "ready": "2021-06-06T19:56:47Z",
+    "ready_state": "ready",
+    "exit": "2021-08-18T03:34:46Z",
+    "outcome": "closed",
+    "sources": [
+      1382
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1382#event-5172325524"
+    ]
+  },
+  {
+    "number": 1396,
+    "start": "2021-06-23T15:14:30Z",
+    "ready": "2021-06-23T15:14:30Z",
+    "ready_state": "ready",
+    "exit": "2021-07-27T21:12:42Z",
+    "outcome": "closed",
+    "sources": [
+      1396
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1396#event-5076727094"
+    ]
+  },
+  {
+    "number": 1399,
+    "start": "2021-06-29T16:49:21Z",
+    "ready": "2021-06-29T16:49:21Z",
+    "ready_state": "ready",
+    "exit": "2021-07-15T15:55:33.323Z",
+    "outcome": "accepted",
+    "sources": [
+      1399
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0319-never-as-identifiable/50473"
+    ]
+  },
+  {
+    "number": 1427,
+    "start": "2021-08-19T13:12:19Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1427
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1429,
+    "start": "2021-08-23T17:31:25Z",
+    "ready": "2021-08-23T17:31:25Z",
+    "ready_state": "ready",
+    "exit": "2021-09-13T18:07:30Z",
+    "outcome": "closed",
+    "sources": [
+      1429
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1429#event-5294675226"
+    ]
+  },
+  {
+    "number": 1430,
+    "start": "2021-08-26T21:19:50Z",
+    "ready": "2021-08-26T21:19:50Z",
+    "ready_state": "ready",
+    "exit": "2021-10-05T02:19:08.645Z",
+    "outcome": "accepted",
+    "sources": [
+      1430
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0324-relax-diagnostics-for-pointer-arguments-to-c-functions/52599"
+    ]
+  },
+  {
+    "number": 1431,
+    "start": "2021-08-28T13:05:09Z",
+    "ready": "2021-08-28T13:05:09Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1431
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1433,
+    "start": "2021-08-31T13:27:12Z",
+    "ready": "2021-08-31T13:27:12Z",
+    "ready_state": "ready",
+    "exit": "2021-12-14T01:57:45Z",
+    "outcome": "superseded",
+    "sources": [
+      1433
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1433#issuecomment-993082891"
+    ]
+  },
+  {
+    "number": 1437,
+    "start": "2021-09-07T18:03:28Z",
+    "ready": "2021-09-07T18:03:28Z",
+    "ready_state": "ready",
+    "exit": "2021-10-01T22:41:39.102Z",
+    "outcome": "accepted",
+    "sources": [
+      1437
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0323-asynchronous-main-semantics/52531"
+    ]
+  },
+  {
+    "number": 1438,
+    "start": "2021-09-08T01:07:12Z",
+    "ready": "2021-09-08T05:24:35Z",
+    "ready_state": "ready",
+    "exit": "2022-01-12T20:38:38.111Z",
+    "outcome": "accepted",
+    "sources": [
+      1438
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0327-on-actors-and-initialization/54587"
+    ]
+  },
+  {
+    "number": 1447,
+    "start": "2021-09-27T03:54:36Z",
+    "ready": "2021-09-27T03:54:36Z",
+    "ready_state": "ready",
+    "exit": "2022-08-23T21:07:11Z",
+    "outcome": "closed",
+    "sources": [
+      1447
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1447#event-7245567606"
+    ]
+  },
+  {
+    "number": 1450,
+    "start": "2021-09-28T16:04:26Z",
+    "ready": "2021-09-28T16:04:26Z",
+    "ready_state": "ready",
+    "exit": "2021-11-05T05:01:42Z",
+    "outcome": "rejected",
+    "sources": [
+      1450
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1450#issuecomment-961629000"
+    ]
+  },
+  {
+    "number": 1452,
+    "start": "2021-09-30T18:16:26Z",
+    "ready": "2021-09-30T18:16:26Z",
+    "ready_state": "ready",
+    "exit": "2022-02-14T21:04:09.137Z",
+    "outcome": "accepted",
+    "sources": [
+      1452
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0329-clock-instant-and-duration/55324"
+    ]
+  },
+  {
+    "number": 1455,
+    "start": "2021-10-08T15:05:35Z",
+    "ready": "2021-10-08T15:05:35Z",
+    "ready_state": "ready",
+    "exit": "2024-01-02T23:33:32.859Z",
+    "outcome": "accepted",
+    "sources": [
+      1455
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0416-subtyping-for-keypath-literals-as-functions/69241"
+    ]
+  },
+  {
+    "number": 1456,
+    "start": "2021-10-11T18:14:09Z",
+    "ready": "2021-10-11T18:14:09Z",
+    "ready_state": "ready",
+    "exit": "2021-11-15T16:06:59.158Z",
+    "outcome": "accepted",
+    "sources": [
+      1456
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0326-multi-statement-closure-parameter-result-type-inference/53502"
+    ]
+  },
+  {
+    "number": 1470,
+    "start": "2021-10-28T05:30:48Z",
+    "ready": "2021-10-28T05:30:48Z",
+    "ready_state": "ready",
+    "exit": "2021-11-30T18:32:25.273Z",
+    "outcome": "accepted",
+    "sources": [
+      1470
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0328-structural-opaque-result-type/53789"
+    ]
+  },
+  {
+    "number": 1474,
+    "start": "2021-11-10T00:48:23Z",
+    "ready": "2021-11-10T00:48:23Z",
+    "ready_state": "ready",
+    "exit": "2022-01-18T19:38:48.178Z",
+    "outcome": "accepted",
+    "sources": [
+      1474
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0333-expand-usability-of-withmemoryrebound/54699"
+    ]
+  },
+  {
+    "number": 1475,
+    "start": "2021-11-10T00:53:10Z",
+    "ready": "2021-11-10T00:53:10Z",
+    "ready_state": "ready",
+    "exit": "2022-01-18T19:44:48.572Z",
+    "outcome": "accepted",
+    "sources": [
+      1475
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0334-pointer-usability-improvements/54700"
+    ]
+  },
+  {
+    "number": 1478,
+    "start": "2021-11-13T02:00:34Z",
+    "ready": "2021-11-13T02:00:34Z",
+    "ready_state": "ready",
+    "exit": "2022-01-19T20:37:42.343Z",
+    "outcome": "accepted",
+    "sources": [
+      1478
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0336-distributed-actor-isolation/54726"
+    ]
+  },
+  {
+    "number": 1481,
+    "start": "2021-11-20T00:28:48Z",
+    "ready": "2022-01-04T17:14:03Z",
+    "ready_state": "ready",
+    "exit": "2022-01-28T19:04:21.023Z",
+    "outcome": "accepted",
+    "sources": [
+      1481
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0337-incremental-migration-to-concurrency-checking/54944"
+    ]
+  },
+  {
+    "number": 1482,
+    "start": "2021-11-20T00:36:50Z",
+    "ready": "2021-11-20T00:36:50Z",
+    "ready_state": "ready",
+    "exit": "2021-12-10T22:14:19.466Z",
+    "outcome": "accepted",
+    "sources": [
+      1482
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0331-remove-sendable-conformance-from-unsafe-pointer-types/53979"
+    ]
+  },
+  {
+    "number": 1483,
+    "start": "2021-11-21T22:08:47Z",
+    "ready": "2021-11-21T22:08:47Z",
+    "ready_state": "ready",
+    "exit": "2022-01-07T19:12:27.301Z",
+    "outcome": "accepted",
+    "sources": [
+      1483
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0335-introduce-existential-any/54504"
+    ]
+  },
+  {
+    "number": 1488,
+    "start": "2021-11-29T21:22:41Z",
+    "ready": "2021-11-29T21:22:41Z",
+    "ready_state": "ready",
+    "exit": "2022-03-01T22:15:52Z",
+    "outcome": "superseded",
+    "sources": [
+      1488
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1488#issuecomment-1055912751"
+    ]
+  },
+  {
+    "number": 1498,
+    "start": "2021-12-14T06:49:28Z",
+    "ready": "2021-12-14T06:49:28Z",
+    "ready_state": "ready",
+    "exit": "2022-03-31T18:50:06.810Z",
+    "outcome": "accepted",
+    "sources": [
+      1498
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0344-distributed-actor-runtime/56416"
+    ]
+  },
+  {
+    "number": 1503,
+    "start": "2021-12-22T02:58:10Z",
+    "ready": "2021-12-22T02:58:10Z",
+    "ready_state": "ready",
+    "exit": "2022-01-28T05:44:45.072Z",
+    "outcome": "accepted",
+    "sources": [
+      1503
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0338-clarify-the-execution-of-non-actor-isolated-async-functions/54929"
+    ]
+  },
+  {
+    "number": 1504,
+    "start": "2021-12-22T22:21:53Z",
+    "ready": "2021-12-22T22:21:53Z",
+    "ready_state": "ready",
+    "exit": "2022-03-31T04:18:21.230Z",
+    "outcome": "accepted",
+    "sources": [
+      1504
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0345-if-let-shorthand-for-shadowing-an-existing-optional-variable/56364"
+    ]
+  },
+  {
+    "number": 1506,
+    "start": "2021-12-24T16:31:49Z",
+    "ready": "2021-12-24T16:31:49Z",
+    "ready_state": "ready",
+    "exit": "2022-08-08T14:45:22.097Z",
+    "outcome": "accepted",
+    "sources": [
+      1506
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0365-allow-implicit-self-for-weak-self-captures-after-self-is-unwrapped/59517"
+    ]
+  },
+  {
+    "number": 1510,
+    "start": "2022-01-08T05:30:10Z",
+    "ready": "2022-01-08T05:30:10Z",
+    "ready_state": "ready",
+    "exit": "2023-01-09T21:10:48Z",
+    "outcome": "superseded",
+    "sources": [
+      1510
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1510#issuecomment-1376320656"
+    ]
+  },
+  {
+    "number": 1512,
+    "start": "2022-01-13T18:15:11Z",
+    "ready": "2022-01-13T18:15:11Z",
+    "ready_state": "ready",
+    "exit": "2022-02-15T23:02:33.739Z",
+    "outcome": "accepted",
+    "sources": [
+      1512
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0340-unavailable-from-async-attribute/55356"
+    ]
+  },
+  {
+    "number": 1527,
+    "start": "2022-01-27T19:29:27Z",
+    "ready": "2022-01-27T19:29:27Z",
+    "ready_state": "ready",
+    "exit": "2022-02-17T04:40:10.368Z",
+    "outcome": "accepted",
+    "sources": [
+      1527
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0341-opaque-parameters/55397"
+    ]
+  },
+  {
+    "number": 1537,
+    "start": "2022-02-02T01:26:30Z",
+    "ready": "2022-02-08T23:22:35Z",
+    "ready_state": "ready",
+    "exit": "2022-04-14T02:33:11.505Z",
+    "outcome": "accepted",
+    "sources": [
+      1537
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0349-unaligned-loads-and-stores-from-raw-memory/56748"
+    ]
+  },
+  {
+    "number": 1538,
+    "start": "2022-02-03T17:18:32Z",
+    "ready": "2022-02-03T17:18:32Z",
+    "ready_state": "ready",
+    "exit": "2022-04-14T02:17:36.369Z",
+    "outcome": "accepted",
+    "sources": [
+      1538
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0346-lightweight-same-type-requirements-for-primary-associated-types/56747"
+    ]
+  },
+  {
+    "number": 1542,
+    "start": "2022-02-08T21:27:21Z",
+    "ready": "2022-02-08T21:27:21Z",
+    "ready_state": "ready",
+    "exit": "2022-03-13T17:36:45.621Z",
+    "outcome": "accepted",
+    "sources": [
+      1542
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0343-concurrency-in-top-level-code/55904"
+    ]
+  },
+  {
+    "number": 1549,
+    "start": "2022-02-17T18:49:40Z",
+    "ready": "2022-04-04T06:00:31Z",
+    "ready_state": "ready",
+    "exit": "2022-05-24T20:41:22.286Z",
+    "outcome": "accepted",
+    "sources": [
+      1549
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0352-implicitly-opened-existentials/57553"
+    ]
+  },
+  {
+    "number": 1561,
+    "start": "2022-03-01T21:32:41Z",
+    "ready": "2022-04-19T18:51:43Z",
+    "ready_state": "ready",
+    "exit": "2022-08-31T00:13:20.893Z",
+    "outcome": "accepted",
+    "sources": [
+      1561
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0370-pointer-family-initialization-improvements-and-better-buffer-slices/60007"
+    ]
+  },
+  {
+    "number": 1564,
+    "start": "2022-03-03T22:11:55Z",
+    "ready": "2022-03-03T22:11:55Z",
+    "ready_state": "ready",
+    "exit": "2022-04-05T01:03:32.963Z",
+    "outcome": "accepted",
+    "sources": [
+      1564
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0348-buildpartialblock-for-result-builders/56527"
+    ]
+  },
+  {
+    "number": 1566,
+    "start": "2022-03-04T17:00:09Z",
+    "ready": "2022-03-04T17:00:09Z",
+    "ready_state": "ready",
+    "exit": "2023-02-02T01:17:52.724Z",
+    "outcome": "accepted",
+    "sources": [
+      1566
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0376-function-back-deployment/62905"
+    ]
+  },
+  {
+    "number": 1567,
+    "start": "2022-03-04T19:14:41Z",
+    "ready": "2022-03-04T19:14:41Z",
+    "ready_state": "ready",
+    "exit": "2022-04-05T23:41:31.136Z",
+    "outcome": "accepted",
+    "sources": [
+      1567
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0347-type-inference-from-default-expressions/56558"
+    ]
+  },
+  {
+    "number": 1584,
+    "start": "2022-03-21T23:30:42Z",
+    "ready": "2022-03-21T23:30:42Z",
+    "ready_state": "ready",
+    "exit": "2022-08-29T22:38:14.654Z",
+    "outcome": "accepted",
+    "sources": [
+      1584
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0368-staticbigint/59962"
+    ]
+  },
+  {
+    "number": 1599,
+    "start": "2022-03-31T23:50:15Z",
+    "ready": "2022-05-10T01:23:02Z",
+    "ready_state": "ready",
+    "exit": "2022-06-29T03:00:04.362Z",
+    "outcome": "accepted",
+    "sources": [
+      1599
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0358-primary-associated-types-in-the-standard-library/58547"
+    ]
+  },
+  {
+    "number": 1601,
+    "start": "2022-04-01T21:10:31Z",
+    "ready": "2022-04-01T21:10:31Z",
+    "ready_state": "ready",
+    "exit": "2022-05-03T22:29:54.417Z",
+    "outcome": "accepted",
+    "sources": [
+      1601
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0350-regex-type-and-overview/57127"
+    ]
+  },
+  {
+    "number": 1602,
+    "start": "2022-04-05T04:19:56Z",
+    "ready": "2022-04-05T04:19:56Z",
+    "ready_state": "ready",
+    "exit": "2022-07-15T14:22:27.193Z",
+    "outcome": "accepted",
+    "sources": [
+      1602
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0351-regex-builder-dsl/58972"
+    ]
+  },
+  {
+    "number": 1614,
+    "start": "2022-04-08T14:45:26Z",
+    "ready": "2022-04-08T14:45:26Z",
+    "ready_state": "ready",
+    "exit": "2022-07-26T18:52:22.484Z",
+    "outcome": "accepted",
+    "sources": [
+      1614
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0355-regex-syntax-and-runtime-construction/59232"
+    ]
+  },
+  {
+    "number": 1622,
+    "start": "2022-04-14T20:20:17Z",
+    "ready": "2022-04-14T20:20:17Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1622
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1625,
+    "start": "2022-04-20T00:37:18Z",
+    "ready": "2022-04-20T00:37:18Z",
+    "ready_state": "ready",
+    "exit": "2022-05-24T23:06:12.016Z",
+    "outcome": "accepted",
+    "sources": [
+      1625
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0353-constrained-existential-types/57560"
+    ]
+  },
+  {
+    "number": 1631,
+    "start": "2022-04-22T19:15:11Z",
+    "ready": "2022-05-31T19:32:50Z",
+    "ready_state": "ready",
+    "exit": "2022-08-30T20:29:23.823Z",
+    "outcome": "accepted",
+    "sources": [
+      1631
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0363-unicode-for-string-processing/59998"
+    ]
+  },
+  {
+    "number": 1635,
+    "start": "2022-04-26T01:22:20Z",
+    "ready": "2022-04-26T01:22:20Z",
+    "ready_state": "ready",
+    "exit": "2022-07-05T16:48:14.053Z",
+    "outcome": "accepted",
+    "sources": [
+      1635
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0357-regex-string-processing-algorithms/58706"
+    ]
+  },
+  {
+    "number": 1636,
+    "start": "2022-04-26T14:31:33Z",
+    "ready": "2022-04-26T14:31:33Z",
+    "ready_state": "ready",
+    "exit": "2022-06-28T14:53:12.998Z",
+    "outcome": "accepted",
+    "sources": [
+      1636
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0354-regex-literals/58537"
+    ]
+  },
+  {
+    "number": 1637,
+    "start": "2022-04-29T00:58:11Z",
+    "ready": "2022-04-29T00:58:11Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1637
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1660,
+    "start": "2022-05-24T00:59:37Z",
+    "ready": "2022-05-24T00:59:37Z",
+    "ready_state": "ready",
+    "exit": "2022-07-19T17:38:46.436Z",
+    "outcome": "accepted",
+    "sources": [
+      1660
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0362-piecemeal-adoption-of-future-language-improvements/59076"
+    ]
+  },
+  {
+    "number": 1662,
+    "start": "2022-05-24T20:58:44Z",
+    "ready": "2022-05-24T20:58:44Z",
+    "ready_state": "ready",
+    "exit": "2022-07-05T19:09:15.900Z",
+    "outcome": "accepted",
+    "sources": [
+      1662
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0360-opaque-result-types-with-limited-availability/58712"
+    ]
+  },
+  {
+    "number": 1678,
+    "start": "2022-06-02T04:56:31Z",
+    "ready": "2022-06-02T04:56:31Z",
+    "ready_state": "ready",
+    "exit": "2023-05-16T19:28:16.406Z",
+    "outcome": "accepted",
+    "sources": [
+      1678
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0364-warning-for-retroactive-conformances-of-external-types/65015"
+    ]
+  },
+  {
+    "number": 1683,
+    "start": "2022-06-10T14:09:51Z",
+    "ready": "2022-06-10T14:09:51Z",
+    "ready_state": "ready",
+    "exit": "2022-08-23T02:33:39Z",
+    "outcome": "closed",
+    "sources": [
+      1683
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1683#event-7237827315"
+    ]
+  },
+  {
+    "number": 1684,
+    "start": "2022-06-10T19:55:44Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": "2022-12-14T23:47:53Z",
+    "outcome": "superseded",
+    "sources": [
+      1684
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1684#issuecomment-1352369245"
+    ]
+  },
+  {
+    "number": 1685,
+    "start": "2022-06-18T21:23:10Z",
+    "ready": "2022-06-18T21:23:10Z",
+    "ready_state": "ready",
+    "exit": "2026-06-30T00:53:08Z",
+    "outcome": "superseded",
+    "sources": [
+      1685
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1685#issuecomment-4838892451"
+    ]
+  },
+  {
+    "number": 1686,
+    "start": "2022-06-21T05:54:19Z",
+    "ready": "2022-06-28T05:59:02Z",
+    "ready_state": "ready",
+    "exit": "2022-08-19T00:27:13.029Z",
+    "outcome": "accepted",
+    "sources": [
+      1686
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0367-conditional-compilation-for-attributes/59756"
+    ]
+  },
+  {
+    "number": 1688,
+    "start": "2022-06-21T20:02:45Z",
+    "ready": "2022-06-21T22:55:51Z",
+    "ready_state": "ready",
+    "exit": "2022-07-05T22:46:04.462Z",
+    "outcome": "accepted",
+    "sources": [
+      1688
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0361-extensions-on-bound-generic-types/58716"
+    ]
+  },
+  {
+    "number": 1693,
+    "start": "2022-06-23T21:20:09Z",
+    "ready": "2022-06-23T21:20:09Z",
+    "ready_state": "ready",
+    "exit": "2023-01-24T00:10:00.260Z",
+    "outcome": "accepted",
+    "sources": [
+      1693
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0366-consume-operator-to-end-the-lifetime-of-a-variable-binding/62758"
+    ]
+  },
+  {
+    "number": 1712,
+    "start": "2022-07-14T12:32:54Z",
+    "ready": "2022-07-14T12:32:54Z",
+    "ready_state": "ready",
+    "exit": "2024-08-19T14:29:15.003Z",
+    "outcome": "accepted",
+    "sources": [
+      1712
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0371-isolated-synchronous-deinit/74042"
+    ]
+  },
+  {
+    "number": 1724,
+    "start": "2022-07-19T16:57:07Z",
+    "ready": "2022-07-19T16:57:07Z",
+    "ready_state": "ready",
+    "exit": "2022-08-30T21:56:30.290Z",
+    "outcome": "accepted",
+    "sources": [
+      1724
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0369-add-customdebugstringconvertible-conformance-to-anykeypath/60001"
+    ]
+  },
+  {
+    "number": 1739,
+    "start": "2022-08-11T01:30:43Z",
+    "ready": "2022-09-14T23:55:15Z",
+    "ready_state": "ready",
+    "exit": "2023-01-24T00:16:08.700Z",
+    "outcome": "accepted",
+    "sources": [
+      1739
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0377-borrowing-and-consuming-parameter-ownership-modifiers/62759"
+    ]
+  },
+  {
+    "number": 1770,
+    "start": "2022-09-02T19:58:08Z",
+    "ready": "2022-09-02T19:58:08Z",
+    "ready_state": "ready",
+    "exit": "2022-09-21T14:33:29.210Z",
+    "outcome": "accepted",
+    "sources": [
+      1770
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0372-document-sorting-as-stable/60425"
+    ]
+  },
+  {
+    "number": 1786,
+    "start": "2022-09-21T12:45:03Z",
+    "ready": "2022-09-21T12:45:03Z",
+    "ready_state": "ready",
+    "exit": "2022-12-20T17:51:55.328Z",
+    "outcome": "accepted",
+    "sources": [
+      1786
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0374-add-sleep-for-to-clock/62148"
+    ]
+  },
+  {
+    "number": 1795,
+    "start": "2022-09-26T22:20:01Z",
+    "ready": "2022-09-26T22:20:01Z",
+    "ready_state": "ready",
+    "exit": "2022-10-26T19:59:30.353Z",
+    "outcome": "accepted",
+    "sources": [
+      1795
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0373-lift-all-limitations-on-variables-in-result-builders/61041"
+    ]
+  },
+  {
+    "number": 1797,
+    "start": "2022-09-27T21:01:39Z",
+    "ready": "2022-09-27T21:01:39Z",
+    "ready_state": "ready",
+    "exit": "2022-10-26T22:57:41.969Z",
+    "outcome": "accepted",
+    "sources": [
+      1797,
+      1799
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0375-opening-existential-arguments-to-optional-parameters/61045"
+    ]
+  },
+  {
+    "number": 1817,
+    "start": "2022-10-17T18:25:43Z",
+    "ready": "2022-10-17T18:25:43Z",
+    "ready_state": "ready",
+    "exit": "2025-01-13T20:12:42Z",
+    "outcome": "closed",
+    "sources": [
+      1817
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1817#event-15912160619"
+    ]
+  },
+  {
+    "number": 1823,
+    "start": "2022-10-26T05:20:30Z",
+    "ready": "2022-10-26T05:20:30Z",
+    "ready_state": "ready",
+    "exit": "2023-08-29T17:56:16Z",
+    "outcome": "closed",
+    "sources": [
+      1823
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1823#event-10224256004"
+    ]
+  },
+  {
+    "number": 1824,
+    "start": "2022-10-26T10:25:33Z",
+    "ready": "2022-10-26T10:25:33Z",
+    "ready_state": "ready",
+    "exit": "2023-03-07T19:18:43.393Z",
+    "outcome": "accepted",
+    "sources": [
+      1824
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0388-convenience-async-throwing-stream-makestream-methods/63568"
+    ]
+  },
+  {
+    "number": 1846,
+    "start": "2022-11-17T01:16:03Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": "2023-05-15T21:32:51Z",
+    "outcome": "closed",
+    "sources": [
+      1846
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1846#event-9251315892"
+    ]
+  },
+  {
+    "number": 1847,
+    "start": "2022-11-18T22:11:57Z",
+    "ready": "2022-11-18T22:14:05Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1847
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1848,
+    "start": "2022-11-19T17:03:43Z",
+    "ready": "2022-11-19T17:03:43Z",
+    "ready_state": "ready",
+    "exit": "2022-12-16T15:23:23Z",
+    "outcome": "closed",
+    "sources": [
+      1848
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1848#event-8057591569"
+    ]
+  },
+  {
+    "number": 1856,
+    "start": "2022-11-29T21:38:27Z",
+    "ready": "2022-12-01T05:01:02Z",
+    "ready_state": "ready",
+    "exit": "2023-01-20T22:02:58.565Z",
+    "outcome": "accepted",
+    "sources": [
+      1856
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0380-if-and-switch-expressions/62695"
+    ]
+  },
+  {
+    "number": 1861,
+    "start": "2022-12-06T06:51:24Z",
+    "ready": "2022-12-06T06:51:24Z",
+    "ready_state": "ready",
+    "exit": "2023-03-03T04:18:39.441Z",
+    "outcome": "accepted",
+    "sources": [
+      1861
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0382-expression-macros/63495"
+    ]
+  },
+  {
+    "number": 1865,
+    "start": "2022-12-06T20:59:35Z",
+    "ready": "2023-02-13T17:37:38Z",
+    "ready_state": "ready",
+    "exit": "2023-03-22T00:17:39.594Z",
+    "outcome": "accepted",
+    "sources": [
+      1865
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-in-principle-se-0390-noncopyable-structs-and-enums/63865"
+    ]
+  },
+  {
+    "number": 1877,
+    "start": "2022-12-12T23:37:30Z",
+    "ready": "2022-12-12T23:37:30Z",
+    "ready_state": "ready",
+    "exit": "2023-05-10T03:01:15.251Z",
+    "outcome": "accepted",
+    "sources": [
+      1877
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0386-package-access-modifier/64904"
+    ]
+  },
+  {
+    "number": 1878,
+    "start": "2022-12-12T23:48:34Z",
+    "ready": "2022-12-12T23:48:34Z",
+    "ready_state": "ready",
+    "exit": "2022-12-14T16:05:13Z",
+    "outcome": "closed",
+    "sources": [
+      1878
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1878#event-8038821182"
+    ]
+  },
+  {
+    "number": 1879,
+    "start": "2022-12-13T09:10:53Z",
+    "ready": "2022-12-13T09:10:53Z",
+    "ready_state": "ready",
+    "exit": "2023-01-17T17:58:45.410Z",
+    "outcome": "accepted",
+    "sources": [
+      1879
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0381-discardingtaskgroups/62615"
+    ]
+  },
+  {
+    "number": 1881,
+    "start": "2022-12-14T05:25:14Z",
+    "ready": "2022-12-14T05:25:14Z",
+    "ready_state": "ready",
+    "exit": "2023-01-18T23:19:34.662Z",
+    "outcome": "accepted",
+    "sources": [
+      1881
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0383-deprecate-uiapplicationmain-and-nsapplicationmain/62645"
+    ]
+  },
+  {
+    "number": 1884,
+    "start": "2022-12-16T22:40:30Z",
+    "ready": "2022-12-16T22:48:01Z",
+    "ready_state": "ready",
+    "exit": "2023-01-19T18:42:55.111Z",
+    "outcome": "accepted",
+    "sources": [
+      1884
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0384-importing-forward-declared-objective-c-interfaces-and-protocols/62670"
+    ]
+  },
+  {
+    "number": 1897,
+    "start": "2023-01-04T00:23:26Z",
+    "ready": "2023-01-04T00:23:26Z",
+    "ready_state": "ready",
+    "exit": "2023-01-04T00:23:45Z",
+    "outcome": "closed",
+    "sources": [
+      1897
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1897#event-8146971205"
+    ]
+  },
+  {
+    "number": 1908,
+    "start": "2023-01-06T02:40:54Z",
+    "ready": "2023-01-06T02:40:54Z",
+    "ready_state": "ready",
+    "exit": "2025-01-13T20:13:59Z",
+    "outcome": "closed",
+    "sources": [
+      1908
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1908#event-15912181932"
+    ]
+  },
+  {
+    "number": 1910,
+    "start": "2023-01-12T00:50:02Z",
+    "ready": "2023-01-19T06:03:18Z",
+    "ready_state": "ready",
+    "exit": "2025-01-22T20:10:08Z",
+    "outcome": "closed",
+    "sources": [
+      1910
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1910#event-16034331721"
+    ]
+  },
+  {
+    "number": 1915,
+    "start": "2023-01-18T23:40:54Z",
+    "ready": "2023-01-18T23:40:54Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1915
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1921,
+    "start": "2023-01-24T01:04:04Z",
+    "ready": "2023-01-24T01:04:04Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1921
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1924,
+    "start": "2023-01-24T20:38:45Z",
+    "ready": "2023-01-24T20:38:45Z",
+    "ready_state": "ready",
+    "exit": "2023-02-02T19:37:13Z",
+    "outcome": "closed",
+    "sources": [
+      1924
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1924#event-8424850400"
+    ]
+  },
+  {
+    "number": 1931,
+    "start": "2023-01-27T00:30:22Z",
+    "ready": "2023-01-27T00:30:22Z",
+    "ready_state": "ready",
+    "exit": "2023-05-23T22:35:50.964Z",
+    "outcome": "accepted",
+    "sources": [
+      1931
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0397-freestanding-declaration-macros/65167"
+    ]
+  },
+  {
+    "number": 1932,
+    "start": "2023-01-27T00:49:08Z",
+    "ready": "2023-01-27T00:49:08Z",
+    "ready_state": "ready",
+    "exit": "2023-03-08T21:14:54.905Z",
+    "outcome": "accepted",
+    "sources": [
+      1932
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0389-attached-macros/63593"
+    ]
+  },
+  {
+    "number": 1945,
+    "start": "2023-02-09T00:38:22Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": "2025-01-07T22:38:55Z",
+    "outcome": "superseded",
+    "sources": [
+      1945
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1945#issuecomment-2576361935"
+    ]
+  },
+  {
+    "number": 1948,
+    "start": "2023-02-11T04:35:17Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": "2023-03-03T03:35:28Z",
+    "outcome": "superseded",
+    "sources": [
+      1948
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1948#issuecomment-1452913167"
+    ]
+  },
+  {
+    "number": 1949,
+    "start": "2023-02-14T00:34:18Z",
+    "ready": "2023-02-14T00:34:18Z",
+    "ready_state": "ready",
+    "exit": "2025-01-13T20:23:30Z",
+    "outcome": "closed",
+    "sources": [
+      1949
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1949#event-15912309693"
+    ]
+  },
+  {
+    "number": 1952,
+    "start": "2023-02-15T12:25:58Z",
+    "ready": "2023-02-15T12:25:58Z",
+    "ready_state": "ready",
+    "exit": "2023-05-04T16:57:16.222Z",
+    "outcome": "accepted",
+    "sources": [
+      1952
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0392-custom-actor-executors/64817"
+    ]
+  },
+  {
+    "number": 1956,
+    "start": "2023-02-20T07:37:03Z",
+    "ready": "2023-03-15T04:36:37Z",
+    "ready_state": "ready",
+    "exit": "2023-04-14T01:32:44.079Z",
+    "outcome": "accepted",
+    "sources": [
+      1956
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0393-value-and-type-parameter-packs/64382"
+    ]
+  },
+  {
+    "number": 1962,
+    "start": "2023-02-24T13:59:05Z",
+    "ready": "2023-02-24T13:59:05Z",
+    "ready_state": "ready",
+    "exit": "2023-07-18T22:29:55.938Z",
+    "outcome": "accepted",
+    "sources": [
+      1962
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0401-remove-actor-isolation-inference-caused-by-property-wrappers/66241"
+    ]
+  },
+  {
+    "number": 1963,
+    "start": "2023-02-28T05:34:39Z",
+    "ready": "2023-02-28T05:34:39Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      1963
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 1968,
+    "start": "2023-03-05T01:41:47Z",
+    "ready": "2023-03-05T01:41:47Z",
+    "ready_state": "ready",
+    "exit": "2025-01-13T20:28:17Z",
+    "outcome": "closed",
+    "sources": [
+      1968
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1968#event-15912371064"
+    ]
+  },
+  {
+    "number": 1987,
+    "start": "2023-03-20T18:50:49Z",
+    "ready": "2023-03-20T18:50:49Z",
+    "ready_state": "ready",
+    "exit": "2025-02-08T02:46:37Z",
+    "outcome": "closed",
+    "sources": [
+      1987
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1987#event-16232334590"
+    ]
+  },
+  {
+    "number": 1993,
+    "start": "2023-03-23T19:00:27Z",
+    "ready": "2023-03-23T19:00:27Z",
+    "ready_state": "ready",
+    "exit": "2023-04-17T19:37:22Z",
+    "outcome": "closed",
+    "sources": [
+      1993
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/1993#event-9028483033"
+    ]
+  },
+  {
+    "number": 1998,
+    "start": "2023-03-29T23:34:13Z",
+    "ready": "2023-03-29T23:34:13Z",
+    "ready_state": "ready",
+    "exit": "2023-08-15T00:26:07.457Z",
+    "outcome": "accepted",
+    "sources": [
+      1998
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-revision-se-0395-observability/66760"
+    ]
+  },
+  {
+    "number": 2003,
+    "start": "2023-04-04T21:56:59Z",
+    "ready": "2023-04-04T21:56:59Z",
+    "ready_state": "ready",
+    "exit": "2023-05-06T00:10:08.694Z",
+    "outcome": "accepted",
+    "sources": [
+      2003
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0396-conform-never-to-codable/64848"
+    ]
+  },
+  {
+    "number": 2007,
+    "start": "2023-04-10T20:50:37Z",
+    "ready": "2023-04-10T20:50:37Z",
+    "ready_state": "ready",
+    "exit": "2023-08-07T23:44:05Z",
+    "outcome": "closed",
+    "sources": [
+      2007
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2007#event-10029545812"
+    ]
+  },
+  {
+    "number": 2013,
+    "start": "2023-04-13T18:04:20Z",
+    "ready": "2023-04-25T16:18:52Z",
+    "ready_state": "ready",
+    "exit": "2023-05-15T21:37:07.511Z",
+    "outcome": "accepted",
+    "sources": [
+      2013
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0398-allow-generic-types-to-abstract-over-packs/64998"
+    ]
+  },
+  {
+    "number": 2016,
+    "start": "2023-04-14T21:24:02Z",
+    "ready": "2023-04-14T21:24:02Z",
+    "ready_state": "ready",
+    "exit": "2023-05-30T21:17:35.845Z",
+    "outcome": "accepted",
+    "sources": [
+      2016
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0399-tuple-of-value-pack-expansion/65271"
+    ]
+  },
+  {
+    "number": 2042,
+    "start": "2023-05-09T18:47:49Z",
+    "ready": "2023-06-13T00:47:14Z",
+    "ready_state": "ready",
+    "exit": "2023-07-17T22:10:13.751Z",
+    "outcome": "accepted",
+    "sources": [
+      2042
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0400-init-accessors/66212"
+    ]
+  },
+  {
+    "number": 2070,
+    "start": "2023-05-31T17:32:43Z",
+    "ready": "2023-05-31T17:32:43Z",
+    "ready_state": "ready",
+    "exit": "2023-08-09T04:54:38.717Z",
+    "outcome": "accepted",
+    "sources": [
+      2070
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0404-allow-protocols-to-be-nested-in-non-generic-contexts/66668"
+    ]
+  },
+  {
+    "number": 2077,
+    "start": "2023-06-09T08:47:35Z",
+    "ready": "2023-06-09T08:47:35Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2077
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2078,
+    "start": "2023-06-11T19:31:39Z",
+    "ready": "2023-06-11T19:31:39Z",
+    "ready_state": "ready",
+    "exit": "2023-10-30T17:16:17Z",
+    "outcome": "closed",
+    "sources": [
+      2078
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2078#event-10810886052"
+    ]
+  },
+  {
+    "number": 2088,
+    "start": "2023-06-21T13:36:06Z",
+    "ready": "2023-06-21T13:36:06Z",
+    "ready_state": "ready",
+    "exit": "2023-08-07T23:37:12Z",
+    "outcome": "closed",
+    "sources": [
+      2088
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2088#event-10029515604"
+    ]
+  },
+  {
+    "number": 2090,
+    "start": "2023-06-27T13:54:14Z",
+    "ready": "2023-06-27T13:54:14Z",
+    "ready_state": "ready",
+    "exit": "2023-07-20T19:37:02.042Z",
+    "outcome": "accepted",
+    "sources": [
+      2090
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0402-generalize-conformance-macros-as-extension-macros/66276"
+    ]
+  },
+  {
+    "number": 2107,
+    "start": "2023-07-15T05:24:45Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": "2023-07-15T05:28:53Z",
+    "outcome": "closed",
+    "sources": [
+      2107
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2107#event-9827665852"
+    ]
+  },
+  {
+    "number": 2108,
+    "start": "2023-07-15T05:31:04Z",
+    "ready": "2023-09-06T15:12:55Z",
+    "ready_state": "ready",
+    "exit": "2023-09-29T18:17:22.797Z",
+    "outcome": "accepted",
+    "sources": [
+      2108
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0408-pack-iteration/67598"
+    ]
+  },
+  {
+    "number": 2110,
+    "start": "2023-07-18T00:59:34Z",
+    "ready": "2023-07-18T00:59:34Z",
+    "ready_state": "ready",
+    "exit": "2023-09-05T19:03:24.339Z",
+    "outcome": "accepted",
+    "sources": [
+      2110
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0405-string-initializers-with-encoding-validation/67134"
+    ]
+  },
+  {
+    "number": 2123,
+    "start": "2023-08-07T23:38:38Z",
+    "ready": "2023-08-07T23:38:38Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2123
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2126,
+    "start": "2023-08-11T19:16:57Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": "2024-02-23T22:46:31Z",
+    "outcome": "closed",
+    "sources": [
+      2126
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2126#event-11908895134"
+    ]
+  },
+  {
+    "number": 2131,
+    "start": "2023-08-19T07:01:27Z",
+    "ready": "2023-08-19T07:01:27Z",
+    "ready_state": "ready",
+    "exit": "2023-09-18T18:39:31.852Z",
+    "outcome": "accepted",
+    "sources": [
+      2131
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0407-member-macro-conformances/67345"
+    ]
+  },
+  {
+    "number": 2135,
+    "start": "2023-08-24T22:22:40Z",
+    "ready": "2023-08-24T22:22:40Z",
+    "ready_state": "ready",
+    "exit": "2023-10-04T16:38:53.851Z",
+    "outcome": "accepted",
+    "sources": [
+      2135
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0409-access-level-modifiers-on-import-declarations/67666"
+    ]
+  },
+  {
+    "number": 2139,
+    "start": "2023-08-29T16:34:03Z",
+    "ready": "2023-08-29T16:34:03Z",
+    "ready_state": "ready",
+    "exit": "2024-01-03T00:16:08.402Z",
+    "outcome": "accepted",
+    "sources": [
+      2139
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0418-inferring-sendable-for-methods-and-key-path-literals/69242"
+    ]
+  },
+  {
+    "number": 2140,
+    "start": "2023-08-30T15:56:11Z",
+    "ready": "2023-08-30T15:56:11Z",
+    "ready_state": "ready",
+    "exit": "2024-02-27T20:51:51.493Z",
+    "outcome": "accepted",
+    "sources": [
+      2140
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0419-swift-backtracing-api/70318"
+    ]
+  },
+  {
+    "number": 2153,
+    "start": "2023-09-06T21:32:11Z",
+    "ready": "2023-09-06T21:32:11Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2153
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2167,
+    "start": "2023-09-18T20:29:55Z",
+    "ready": "2023-09-18T20:29:55Z",
+    "ready_state": "ready",
+    "exit": "2024-01-03T01:50:33.448Z",
+    "outcome": "accepted",
+    "sources": [
+      2167
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0410-atomics/69244"
+    ]
+  },
+  {
+    "number": 2169,
+    "start": "2023-09-19T18:09:05Z",
+    "ready": "2023-09-19T18:09:05Z",
+    "ready_state": "ready",
+    "exit": "2024-07-30T13:45:06.767Z",
+    "outcome": "accepted",
+    "sources": [
+      2169,
+      2356
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0427-noncopyable-generics/73560"
+    ]
+  },
+  {
+    "number": 2172,
+    "start": "2023-09-25T19:14:08Z",
+    "ready": "2023-09-25T19:14:08Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2172
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2173,
+    "start": "2023-09-26T21:53:27Z",
+    "ready": "2023-09-26T21:53:27Z",
+    "ready_state": "ready",
+    "exit": "2023-12-15T04:08:32.061Z",
+    "outcome": "accepted",
+    "sources": [
+      2173
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0412-strict-concurrency-for-global-variables/69004"
+    ]
+  },
+  {
+    "number": 2174,
+    "start": "2023-09-28T04:09:27Z",
+    "ready": "2023-09-28T04:09:27Z",
+    "ready_state": "ready",
+    "exit": "2023-11-10T01:18:58Z",
+    "outcome": "superseded",
+    "sources": [
+      2174
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2174#issuecomment-1804925747"
+    ]
+  },
+  {
+    "number": 2183,
+    "start": "2023-10-06T23:12:15Z",
+    "ready": "2023-10-06T23:12:15Z",
+    "ready_state": "ready",
+    "exit": "2023-12-04T18:29:56.288Z",
+    "outcome": "accepted",
+    "sources": [
+      2183
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0411-isolated-default-value-expressions/68806"
+    ]
+  },
+  {
+    "number": 2184,
+    "start": "2023-10-10T19:22:03Z",
+    "ready": "2023-10-10T19:22:03Z",
+    "ready_state": "ready",
+    "exit": "2023-12-20T19:06:48.322Z",
+    "outcome": "accepted",
+    "sources": [
+      2184
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0413-typed-throws/69099"
+    ]
+  },
+  {
+    "number": 2187,
+    "start": "2023-10-17T04:26:49Z",
+    "ready": "2023-10-17T04:26:49Z",
+    "ready_state": "ready",
+    "exit": "2024-01-29T18:29:13.790Z",
+    "outcome": "accepted",
+    "sources": [
+      2187
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0417-task-executor-preference/69705"
+    ]
+  },
+  {
+    "number": 2193,
+    "start": "2023-10-25T14:23:18Z",
+    "ready": "2023-10-25T14:23:18Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2193
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2197,
+    "start": "2023-10-25T20:05:01Z",
+    "ready": "2023-11-02T13:47:48Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2197
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2208,
+    "start": "2023-11-09T01:06:56Z",
+    "ready": "2024-01-31T18:43:08Z",
+    "ready_state": "ready",
+    "exit": "2024-02-20T21:37:23Z",
+    "outcome": "closed",
+    "sources": [
+      2208
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2208#event-11867694790"
+    ]
+  },
+  {
+    "number": 2209,
+    "start": "2023-11-09T23:35:15Z",
+    "ready": "2023-11-09T23:35:15Z",
+    "ready_state": "ready",
+    "exit": "2025-01-13T20:11:15Z",
+    "outcome": "closed",
+    "sources": [
+      2209
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2209#event-15912140330"
+    ]
+  },
+  {
+    "number": 2210,
+    "start": "2023-11-10T01:18:15Z",
+    "ready": "2023-11-10T09:32:11Z",
+    "ready_state": "ready",
+    "exit": "2024-04-01T21:23:20Z",
+    "outcome": "superseded",
+    "sources": [
+      2210
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2210#issuecomment-2030580766"
+    ]
+  },
+  {
+    "number": 2219,
+    "start": "2023-11-27T20:59:36Z",
+    "ready": "2023-11-27T20:59:36Z",
+    "ready_state": "ready",
+    "exit": "2024-05-22T12:23:45.841Z",
+    "outcome": "accepted",
+    "sources": [
+      2219
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0415-function-body-macros/72013"
+    ]
+  },
+  {
+    "number": 2222,
+    "start": "2023-12-01T02:05:57Z",
+    "ready": "2023-12-01T02:05:57Z",
+    "ready_state": "ready",
+    "exit": "2024-06-27T01:21:54Z",
+    "outcome": "superseded",
+    "sources": [
+      2222
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2222#issuecomment-2192879614"
+    ]
+  },
+  {
+    "number": 2224,
+    "start": "2023-12-04T17:51:55Z",
+    "ready": "2023-12-04T17:51:55Z",
+    "ready_state": "ready",
+    "exit": "2024-02-15T00:58:03.462Z",
+    "outcome": "accepted",
+    "sources": [
+      2224
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0414-region-based-isolation/70051"
+    ]
+  },
+  {
+    "number": 2264,
+    "start": "2024-01-05T03:57:57Z",
+    "ready": "2024-01-05T03:57:57Z",
+    "ready_state": "ready",
+    "exit": "2024-02-11T17:16:04.815Z",
+    "outcome": "accepted",
+    "sources": [
+      2264
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0421-generalize-effect-polymorphism-for-asyncsequence-and-asynciteratorprotocol/69973"
+    ]
+  },
+  {
+    "number": 2273,
+    "start": "2024-01-13T03:11:05Z",
+    "ready": "2024-01-13T03:11:05Z",
+    "ready_state": "ready",
+    "exit": "2024-02-07T22:03:36.790Z",
+    "outcome": "accepted",
+    "sources": [
+      2273
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0420-inheritance-of-actor-isolation/69913"
+    ]
+  },
+  {
+    "number": 2277,
+    "start": "2024-01-17T22:25:45Z",
+    "ready": "2024-01-17T22:25:45Z",
+    "ready_state": "ready",
+    "exit": "2024-04-20T16:41:50.847Z",
+    "outcome": "accepted",
+    "sources": [
+      2277
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0428-resolve-distributedactor-protocols/71366"
+    ]
+  },
+  {
+    "number": 2279,
+    "start": "2024-01-23T00:56:05Z",
+    "ready": "2024-01-23T00:56:05Z",
+    "ready_state": "ready",
+    "exit": "2024-02-15T00:23:38.563Z",
+    "outcome": "accepted",
+    "sources": [
+      2279
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0422-expression-macro-as-caller-side-default-argument/70050"
+    ]
+  },
+  {
+    "number": 2294,
+    "start": "2024-01-30T13:42:56Z",
+    "ready": "2024-01-30T13:42:56Z",
+    "ready_state": "ready",
+    "exit": "2024-03-06T23:36:32.044Z",
+    "outcome": "accepted",
+    "sources": [
+      2294
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0424-custom-isolation-checking-for-serialexecutor/70480"
+    ]
+  },
+  {
+    "number": 2304,
+    "start": "2024-02-02T20:37:19Z",
+    "ready": "2024-02-02T20:37:19Z",
+    "ready_state": "ready",
+    "exit": "2024-10-21T16:33:45.133Z",
+    "outcome": "accepted",
+    "sources": [
+      2304
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0446-nonescapable-types/75504"
+    ]
+  },
+  {
+    "number": 2305,
+    "start": "2024-02-05T22:14:10Z",
+    "ready": "2024-02-05T22:14:10Z",
+    "ready_state": "ready",
+    "exit": "2026-10-06T18:27:24Z",
+    "outcome": "superseded",
+    "sources": [
+      2305
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2305#issuecomment-6022799772"
+    ]
+  },
+  {
+    "number": 2307,
+    "start": "2024-02-06T22:37:02Z",
+    "ready": "2024-02-06T22:37:02Z",
+    "ready_state": "ready",
+    "exit": "2024-10-21T17:07:00.128Z",
+    "outcome": "accepted",
+    "sources": [
+      2307
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0447-span-safe-access-to-contiguous-storage/75508"
+    ]
+  },
+  {
+    "number": 2308,
+    "start": "2024-02-06T23:47:43Z",
+    "ready": "2024-02-06T23:47:43Z",
+    "ready_state": "ready",
+    "exit": "2024-04-25T14:57:07.183Z",
+    "outcome": "accepted",
+    "sources": [
+      2308
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0433-synchronous-mutual-exclusion-lock/71463"
+    ]
+  },
+  {
+    "number": 2309,
+    "start": "2024-02-07T00:22:57Z",
+    "ready": "2024-02-07T00:22:57Z",
+    "ready_state": "ready",
+    "exit": "2025-02-11T21:18:11Z",
+    "outcome": "closed",
+    "sources": [
+      2309
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2309#event-16271470700"
+    ]
+  },
+  {
+    "number": 2314,
+    "start": "2024-02-09T22:42:53Z",
+    "ready": "2024-02-09T22:42:53Z",
+    "ready_state": "ready",
+    "exit": "2024-05-03T14:17:35.660Z",
+    "outcome": "accepted",
+    "sources": [
+      2314
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0426-bitwisecopyable/71600"
+    ]
+  },
+  {
+    "number": 2317,
+    "start": "2024-02-14T21:37:26Z",
+    "ready": "2024-02-14T21:37:26Z",
+    "ready_state": "ready",
+    "exit": "2024-03-29T04:22:42.302Z",
+    "outcome": "accepted",
+    "sources": [
+      2317
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0429-partial-consumption-of-noncopyable-values/70972"
+    ]
+  },
+  {
+    "number": 2322,
+    "start": "2024-02-15T02:00:54Z",
+    "ready": "2024-02-15T02:00:54Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2322
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2325,
+    "start": "2024-02-16T18:03:47Z",
+    "ready": "2024-04-10T01:48:24Z",
+    "ready_state": "ready",
+    "exit": "2024-05-07T03:55:44.651Z",
+    "outcome": "accepted",
+    "sources": [
+      2325
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0432-borrowing-and-consuming-pattern-matching-for-noncopyable-types/71656"
+    ]
+  },
+  {
+    "number": 2329,
+    "start": "2024-02-20T08:30:08Z",
+    "ready": "2024-02-20T08:30:08Z",
+    "ready_state": "ready",
+    "exit": "2024-07-11T21:01:18Z",
+    "outcome": "closed",
+    "sources": [
+      2329
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2329#event-13478029608"
+    ]
+  },
+  {
+    "number": 2333,
+    "start": "2024-02-20T21:37:38Z",
+    "ready": "2024-02-20T21:37:38Z",
+    "ready_state": "ready",
+    "exit": "2024-04-30T15:47:13.225Z",
+    "outcome": "accepted",
+    "sources": [
+      2333
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0423-dynamic-actor-isolation-enforcement-from-non-strict-concurrency-contexts/71540"
+    ]
+  },
+  {
+    "number": 2339,
+    "start": "2024-02-23T06:06:09Z",
+    "ready": "2024-02-23T06:06:09Z",
+    "ready_state": "ready",
+    "exit": "2024-05-14T22:27:59.929Z",
+    "outcome": "accepted",
+    "sources": [
+      2339
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0430-second-review-sendable-parameter-and-result-values/71850"
+    ]
+  },
+  {
+    "number": 2344,
+    "start": "2024-02-26T20:26:59Z",
+    "ready": "2024-04-23T13:38:36Z",
+    "ready_state": "ready",
+    "exit": "2024-07-16T22:38:24.587Z",
+    "outcome": "accepted",
+    "sources": [
+      2344
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0439-allow-trailing-comma-in-comma-separated-lists/73216"
+    ]
+  },
+  {
+    "number": 2348,
+    "start": "2024-03-05T15:12:28Z",
+    "ready": "2024-03-05T15:12:28Z",
+    "ready_state": "ready",
+    "exit": "2024-04-03T16:08:15.201Z",
+    "outcome": "accepted",
+    "sources": [
+      2348
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0425-128-bit-integer-types/71063"
+    ]
+  },
+  {
+    "number": 2357,
+    "start": "2024-03-09T04:22:14Z",
+    "ready": "2024-03-18T17:36:09Z",
+    "ready_state": "ready",
+    "exit": "2024-05-03T23:30:25.201Z",
+    "outcome": "accepted",
+    "sources": [
+      2357
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0431-isolated-any-function-types/71611"
+    ]
+  },
+  {
+    "number": 2363,
+    "start": "2024-03-14T12:27:48Z",
+    "ready": "2024-03-14T12:27:48Z",
+    "ready_state": "ready",
+    "exit": "2024-03-15T00:55:37Z",
+    "outcome": "closed",
+    "sources": [
+      2363
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2363#event-12125472516"
+    ]
+  },
+  {
+    "number": 2372,
+    "start": "2024-03-20T04:06:00Z",
+    "ready": "2024-03-20T04:06:00Z",
+    "ready_state": "ready",
+    "exit": "2024-06-25T18:08:59.888Z",
+    "outcome": "accepted",
+    "sources": [
+      2372
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0434-usability-of-global-actor-isolated-types/72743"
+    ]
+  },
+  {
+    "number": 2408,
+    "start": "2024-04-17T18:27:16Z",
+    "ready": "2024-04-17T18:27:16Z",
+    "ready_state": "ready",
+    "exit": "2024-05-24T12:31:30.512Z",
+    "outcome": "accepted",
+    "sources": [
+      2408
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0436-objective-c-implementations-in-swift/72053"
+    ]
+  },
+  {
+    "number": 2418,
+    "start": "2024-04-23T23:38:32Z",
+    "ready": "2024-08-14T19:55:22Z",
+    "ready_state": "ready",
+    "exit": "2024-09-26T18:06:38.977Z",
+    "outcome": "accepted",
+    "sources": [
+      2418
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0444-member-import-visibility/74966"
+    ]
+  },
+  {
+    "number": 2420,
+    "start": "2024-04-25T03:18:33Z",
+    "ready": "2024-04-25T03:18:33Z",
+    "ready_state": "ready",
+    "exit": "2024-07-01T19:48:31.550Z",
+    "outcome": "accepted",
+    "sources": [
+      2420
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0438-metatype-keypaths/72878"
+    ]
+  },
+  {
+    "number": 2441,
+    "start": "2024-05-06T23:54:23Z",
+    "ready": "2024-05-24T23:08:22Z",
+    "ready_state": "ready",
+    "exit": "2024-08-06T19:56:30.633Z",
+    "outcome": "accepted",
+    "sources": [
+      2441
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0440-debugdescription-macro/73741"
+    ]
+  },
+  {
+    "number": 2449,
+    "start": "2024-05-14T18:59:08Z",
+    "ready": "2024-05-14T18:59:08Z",
+    "ready_state": "ready",
+    "exit": "2024-06-05T18:22:14.062Z",
+    "outcome": "accepted",
+    "sources": [
+      2449
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0437-generalizing-standard-library-primitives-for-non-copyable-types/72275"
+    ]
+  },
+  {
+    "number": 2494,
+    "start": "2024-06-18T15:02:33Z",
+    "ready": "2024-06-20T13:53:40Z",
+    "ready_state": "ready",
+    "exit": "2024-08-06T22:47:33.990Z",
+    "outcome": "accepted",
+    "sources": [
+      2494
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0422-allow-taskgroups-childtaskresult-type-to-be-inferred/73747"
+    ]
+  },
+  {
+    "number": 2512,
+    "start": "2024-07-03T17:40:55Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2512
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2525,
+    "start": "2024-07-20T19:43:14Z",
+    "ready": "2024-07-20T19:43:14Z",
+    "ready_state": "ready",
+    "exit": "2024-10-02T15:07:59.293Z",
+    "outcome": "accepted",
+    "sources": [
+      2525
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0448-regex-lookbehind-assertions/75111"
+    ]
+  },
+  {
+    "number": 2529,
+    "start": "2024-07-24T04:32:56Z",
+    "ready": "2024-07-24T04:32:56Z",
+    "ready_state": "ready",
+    "exit": "2024-10-02T14:15:43.886Z",
+    "outcome": "accepted",
+    "sources": [
+      2529
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0445-improving-string-index-s-printed-descriptions/75108"
+    ]
+  },
+  {
+    "number": 2553,
+    "start": "2024-08-26T20:01:57Z",
+    "ready": "2024-08-26T20:01:57Z",
+    "ready_state": "ready",
+    "exit": "2025-01-28T12:57:04.193Z",
+    "outcome": "accepted",
+    "sources": [
+      2553
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0452-integer-generic-parameters/77507"
+    ]
+  },
+  {
+    "number": 2559,
+    "start": "2024-09-07T01:22:16Z",
+    "ready": "2025-09-15T20:46:49Z",
+    "ready_state": "ready",
+    "exit": "2025-12-17T00:26:25Z",
+    "outcome": "closed",
+    "sources": [
+      2559
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2559#event-21605349885"
+    ]
+  },
+  {
+    "number": 2560,
+    "start": "2024-09-10T23:54:13Z",
+    "ready": "2024-09-10T23:54:13Z",
+    "ready_state": "ready",
+    "exit": "2024-10-22T19:37:32.245Z",
+    "outcome": "accepted",
+    "sources": [
+      2560
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0449-allow-nonisolated-to-prevent-global-actor-interference/75539"
+    ]
+  },
+  {
+    "number": 2570,
+    "start": "2024-09-22T13:33:57Z",
+    "ready": "2024-09-22T13:33:57Z",
+    "ready_state": "ready",
+    "exit": "2024-12-04T21:55:34.894Z",
+    "outcome": "accepted",
+    "sources": [
+      2570
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-revision-se-0451-raw-identifiers/76387"
+    ]
+  },
+  {
+    "number": 2572,
+    "start": "2024-09-22T23:26:06Z",
+    "ready": "2025-02-17T00:59:37Z",
+    "ready_state": "ready",
+    "exit": "2025-03-28T22:08:20.199Z",
+    "outcome": "accepted",
+    "sources": [
+      2572
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-and-focused-re-review-se-0461-run-nonisolated-async-functions-on-the-callers-actor-by-default/78920"
+    ]
+  },
+  {
+    "number": 2587,
+    "start": "2024-10-08T00:51:22Z",
+    "ready": "2024-10-08T00:51:22Z",
+    "ready_state": "ready",
+    "exit": "2025-02-05T19:14:21.897Z",
+    "outcome": "accepted",
+    "sources": [
+      2587
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0453-inlinearray-formerly-vector-a-fixed-size-array/77678"
+    ]
+  },
+  {
+    "number": 2596,
+    "start": "2024-10-21T18:29:08Z",
+    "ready": "2024-10-21T18:29:08Z",
+    "ready_state": "ready",
+    "exit": "2025-06-03T18:41:18.026Z",
+    "outcome": "accepted",
+    "sources": [
+      2596,
+      2697
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0474-yielding-accessors/80273"
+    ]
+  },
+  {
+    "number": 2619,
+    "start": "2024-11-19T00:08:24Z",
+    "ready": "2024-11-19T00:08:24Z",
+    "ready_state": "ready",
+    "exit": "2025-04-22T05:11:30.023Z",
+    "outcome": "accepted",
+    "sources": [
+      2619
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0469-task-naming/79438"
+    ]
+  },
+  {
+    "number": 2620,
+    "start": "2024-11-19T16:14:38Z",
+    "ready": "2024-11-19T16:14:38Z",
+    "ready_state": "ready",
+    "exit": "2025-02-05T22:26:36.455Z",
+    "outcome": "accepted",
+    "sources": [
+      2620
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifiers-se-0456-add-span-providing-properties-to-standard-library-types/77684"
+    ]
+  },
+  {
+    "number": 2633,
+    "start": "2024-12-15T14:05:42Z",
+    "ready": "2024-12-19T16:04:46Z",
+    "ready_state": "ready",
+    "exit": "2025-02-03T14:04:39.628Z",
+    "outcome": "accepted",
+    "sources": [
+      2633
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0457-expose-attosecond-representation-of-duration/77627"
+    ]
+  },
+  {
+    "number": 2634,
+    "start": "2024-12-16T21:23:47Z",
+    "ready": "2024-12-16T21:23:47Z",
+    "ready_state": "ready",
+    "exit": "2025-02-25T03:38:34.108Z",
+    "outcome": "accepted",
+    "sources": [
+      2634
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modification-se-0459-add-collection-conformances-for-enumerated/78082"
+    ]
+  },
+  {
+    "number": 2635,
+    "start": "2024-12-17T00:38:36Z",
+    "ready": "2024-12-17T00:38:36Z",
+    "ready_state": "ready",
+    "exit": "2025-02-26T00:39:52.327Z",
+    "outcome": "accepted",
+    "sources": [
+      2635
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0458-opt-in-strict-memory-safety-checking/78116"
+    ]
+  },
+  {
+    "number": 2638,
+    "start": "2025-01-01T21:17:44Z",
+    "ready": "2025-01-01T21:17:44Z",
+    "ready_state": "ready",
+    "exit": "2025-03-17T19:56:59.797Z",
+    "outcome": "accepted",
+    "sources": [
+      2638
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0460-explicit-specialization/78583"
+    ]
+  },
+  {
+    "number": 2639,
+    "start": "2025-01-02T00:28:49Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2639
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2647,
+    "start": "2025-01-13T12:17:36Z",
+    "ready": "2025-01-13T12:17:36Z",
+    "ready_state": "ready",
+    "exit": "2025-01-16T10:42:59Z",
+    "outcome": "closed",
+    "sources": [
+      2647
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2647#event-15955472314"
+    ]
+  },
+  {
+    "number": 2654,
+    "start": "2025-01-16T17:17:21Z",
+    "ready": "2025-03-14T16:17:32Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2654
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2657,
+    "start": "2025-01-17T02:17:30Z",
+    "ready": "2025-02-13T00:13:40Z",
+    "ready_state": "ready",
+    "exit": "2025-03-18T22:00:24.747Z",
+    "outcome": "accepted",
+    "sources": [
+      2657
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0465-standard-library-primitives-for-nonescapable-type/78637"
+    ]
+  },
+  {
+    "number": 2667,
+    "start": "2025-01-27T12:34:58Z",
+    "ready": "2025-03-04T17:00:06Z",
+    "ready_state": "ready",
+    "exit": "2025-03-29T02:07:13.401Z",
+    "outcome": "accepted",
+    "sources": [
+      2667
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0466-control-default-actor-isolation-inference/78926"
+    ]
+  },
+  {
+    "number": 2675,
+    "start": "2025-01-30T22:08:40Z",
+    "ready": "2025-01-30T22:08:40Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2675
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2677,
+    "start": "2025-02-02T21:41:36Z",
+    "ready": "2025-02-02T21:41:36Z",
+    "ready_state": "ready",
+    "exit": "2025-08-05T19:38:43.714Z",
+    "outcome": "accepted",
+    "sources": [
+      2677,
+      2679
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0487-nonexhaustive-enums/81508"
+    ]
+  },
+  {
+    "number": 2681,
+    "start": "2025-02-05T17:29:25Z",
+    "ready": "2025-02-05T17:29:25Z",
+    "ready_state": "ready",
+    "exit": "2025-03-27T01:40:04.564Z",
+    "outcome": "accepted",
+    "sources": [
+      2681
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0467-mutablespan/78875"
+    ]
+  },
+  {
+    "number": 2685,
+    "start": "2025-02-06T15:30:53Z",
+    "ready": "2025-02-11T00:08:49Z",
+    "ready_state": "ready",
+    "exit": "2025-03-13T01:59:37.584Z",
+    "outcome": "accepted",
+    "sources": [
+      2685
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0462-task-priority-escalation-apis/78488"
+    ]
+  },
+  {
+    "number": 2688,
+    "start": "2025-02-11T21:23:27Z",
+    "ready": "2025-02-11T21:23:27Z",
+    "ready_state": "ready",
+    "exit": "2025-04-10T19:41:38.307Z",
+    "outcome": "accepted",
+    "sources": [
+      2688
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0464-safe-utf-8-processing-over-contiguous-bytes/79218"
+    ]
+  },
+  {
+    "number": 2693,
+    "start": "2025-02-15T01:08:29Z",
+    "ready": "2025-02-15T01:08:29Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2693
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2694,
+    "start": "2025-02-15T22:14:54Z",
+    "ready": "2025-02-15T22:35:23Z",
+    "ready_state": "ready",
+    "exit": "2025-03-13T05:04:47.506Z",
+    "outcome": "accepted",
+    "sources": [
+      2694
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0463-import-objective-c-completion-handler-parameters-as-sendable/78489"
+    ]
+  },
+  {
+    "number": 2698,
+    "start": "2025-02-19T08:14:55Z",
+    "ready": "2025-02-19T08:14:55Z",
+    "ready_state": "ready",
+    "exit": "2025-05-21T13:52:33.997Z",
+    "outcome": "accepted",
+    "sources": [
+      2698
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0472-starting-tasks-synchronously-from-caller-context/80037"
+    ]
+  },
+  {
+    "number": 2699,
+    "start": "2025-02-19T17:56:56Z",
+    "ready": "2025-02-19T17:56:56Z",
+    "ready_state": "ready",
+    "exit": "2026-06-30T00:50:53Z",
+    "outcome": "superseded",
+    "sources": [
+      2699
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2699#issuecomment-4838882860"
+    ]
+  },
+  {
+    "number": 2700,
+    "start": "2025-02-20T12:51:58Z",
+    "ready": "2025-02-20T12:51:58Z",
+    "ready_state": "ready",
+    "exit": "2025-04-05T17:08:37.953Z",
+    "outcome": "accepted",
+    "sources": [
+      2700
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0468-hashable-conformance-for-async-throwing-stream-continuation/79116"
+    ]
+  },
+  {
+    "number": 2716,
+    "start": "2025-03-03T08:01:01Z",
+    "ready": "2025-03-03T08:01:01Z",
+    "ready_state": "ready",
+    "exit": "2025-05-14T17:14:46.934Z",
+    "outcome": "accepted",
+    "sources": [
+      2716
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0471-improved-custom-serialexecutor-isolation-checking-for-concurrency-runtime/79894"
+    ]
+  },
+  {
+    "number": 2720,
+    "start": "2025-03-03T21:38:50Z",
+    "ready": "2025-03-03T21:38:50Z",
+    "ready_state": "ready",
+    "exit": "2025-04-09T15:21:52.992Z",
+    "outcome": "accepted",
+    "sources": [
+      2720
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0470-global-actor-isolated-conformances/79189"
+    ]
+  },
+  {
+    "number": 2722,
+    "start": "2025-03-05T01:09:35Z",
+    "ready": "2025-03-05T01:09:35Z",
+    "ready_state": "ready",
+    "exit": "2025-04-10T20:43:32.241Z",
+    "outcome": "accepted",
+    "sources": [
+      2722
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0473-clock-epochs/79221"
+    ]
+  },
+  {
+    "number": 2726,
+    "start": "2025-03-05T20:52:46Z",
+    "ready": "2025-03-05T20:52:46Z",
+    "ready_state": "ready",
+    "exit": "2025-06-10T13:27:35.752Z",
+    "outcome": "accepted",
+    "sources": [
+      2726
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0475-transactional-observation-of-values/80389"
+    ]
+  },
+  {
+    "number": 2741,
+    "start": "2025-03-17T02:15:05Z",
+    "ready": "2025-03-17T02:15:05Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2741
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2750,
+    "start": "2025-03-22T01:16:41Z",
+    "ready": "2025-03-22T01:16:41Z",
+    "ready_state": "ready",
+    "exit": "2026-03-09T20:14:24Z",
+    "outcome": "superseded",
+    "sources": [
+      2750
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2750#issuecomment-4026613000"
+    ]
+  },
+  {
+    "number": 2768,
+    "start": "2025-03-29T02:08:56Z",
+    "ready": "2025-03-29T02:08:56Z",
+    "ready_state": "ready",
+    "exit": "2025-05-02T21:34:34.303Z",
+    "outcome": "accepted",
+    "sources": [
+      2768
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0476-controlling-the-abi-of-a-function-initializer-property-or-subscript/79644"
+    ]
+  },
+  {
+    "number": 2771,
+    "start": "2025-04-02T17:17:06Z",
+    "ready": "2025-04-02T17:17:06Z",
+    "ready_state": "ready",
+    "exit": "2025-05-14T18:22:04.297Z",
+    "outcome": "accepted",
+    "sources": [
+      2771
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0481-weak-let/79895"
+    ]
+  },
+  {
+    "number": 2772,
+    "start": "2025-04-04T20:29:25Z",
+    "ready": "2025-04-04T20:29:25Z",
+    "ready_state": "ready",
+    "exit": "2025-05-01T01:23:18.332Z",
+    "outcome": "accepted",
+    "sources": [
+      2772
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modification-se-0477-default-value-in-string-interpolations/79609"
+    ]
+  },
+  {
+    "number": 2776,
+    "start": "2025-04-07T18:32:46Z",
+    "ready": "2025-05-02T19:01:45Z",
+    "ready_state": "ready",
+    "exit": "2025-08-05T21:14:53.243Z",
+    "outcome": "accepted",
+    "sources": [
+      2776
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0483-inlinearray-type-sugar/81509"
+    ]
+  },
+  {
+    "number": 2777,
+    "start": "2025-04-08T16:53:49Z",
+    "ready": "2025-04-22T01:30:47Z",
+    "ready_state": "ready",
+    "exit": "2026-07-14T18:43:14.765Z",
+    "outcome": "accepted",
+    "sources": [
+      2777
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0478-file-level-defaults/88293"
+    ]
+  },
+  {
+    "number": 2796,
+    "start": "2025-04-19T18:31:16Z",
+    "ready": "2025-04-19T18:31:16Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2796
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2803,
+    "start": "2025-04-23T16:51:20Z",
+    "ready": "2025-04-23T16:51:20Z",
+    "ready_state": "ready",
+    "exit": "2025-06-12T20:42:06.863Z",
+    "outcome": "accepted",
+    "sources": [
+      2803
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0485-outputspan-delegate-initialization-of-contiguous-memory/80435"
+    ]
+  },
+  {
+    "number": 2813,
+    "start": "2025-04-28T19:37:16Z",
+    "ready": "2025-04-28T19:37:16Z",
+    "ready_state": "ready",
+    "exit": "2025-10-23T18:27:50.599Z",
+    "outcome": "accepted",
+    "sources": [
+      2813
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0495-c-compatible-functions-and-enums/82833"
+    ]
+  },
+  {
+    "number": 2814,
+    "start": "2025-04-28T20:08:46Z",
+    "ready": "2025-05-06T19:51:04Z",
+    "ready_state": "ready",
+    "exit": "2025-05-27T20:34:13.258Z",
+    "outcome": "accepted",
+    "sources": [
+      2814
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0484-allow-additional-arguments-to-dynamicmemberlookup-subscripts/80167"
+    ]
+  },
+  {
+    "number": 2821,
+    "start": "2025-05-02T01:46:45Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": "2025-06-04T22:30:26Z",
+    "outcome": "superseded",
+    "sources": [
+      2821
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2821#issuecomment-2941775461"
+    ]
+  },
+  {
+    "number": 2843,
+    "start": "2025-05-10T05:58:10Z",
+    "ready": "2025-07-09T15:23:11Z",
+    "ready_state": "ready",
+    "exit": "2025-07-29T22:10:55.192Z",
+    "outcome": "accepted",
+    "sources": [
+      2843
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0489-improve-encodingerror-and-decodingerrors-printed-descriptions/81380"
+    ]
+  },
+  {
+    "number": 2875,
+    "start": "2025-06-04T22:29:42Z",
+    "ready": "2025-06-04T22:29:42Z",
+    "ready_state": "ready",
+    "exit": "2025-10-16T00:18:10.776Z",
+    "outcome": "accepted",
+    "sources": [
+      2875
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0494-add-isidentical-to-methods-for-quick-comparison-to-concrete-types/82695"
+    ]
+  },
+  {
+    "number": 2876,
+    "start": "2025-06-05T07:30:10Z",
+    "ready": "2025-06-05T07:30:10Z",
+    "ready_state": "ready",
+    "exit": "2025-08-12T17:28:29Z",
+    "outcome": "rejected",
+    "sources": [
+      2876
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/2876#issuecomment-3180309143"
+    ]
+  },
+  {
+    "number": 2877,
+    "start": "2025-06-05T19:21:08Z",
+    "ready": "2025-06-05T19:21:08Z",
+    "ready_state": "ready",
+    "exit": "2025-07-21T17:27:29.568Z",
+    "outcome": "accepted",
+    "sources": [
+      2877
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0488-apply-the-extracting-slicing-pattern-more-widely/81235"
+    ]
+  },
+  {
+    "number": 2914,
+    "start": "2025-07-15T18:33:09Z",
+    "ready": "2025-07-15T18:33:09Z",
+    "ready_state": "ready",
+    "exit": "2025-10-09T00:35:02.804Z",
+    "outcome": "accepted",
+    "sources": [
+      2914,
+      2954
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0491-module-selectors-for-name-disambiguation/82589"
+    ]
+  },
+  {
+    "number": 2943,
+    "start": "2025-08-23T20:50:48Z",
+    "ready": "2025-09-13T22:52:11Z",
+    "ready_state": "ready",
+    "exit": "2025-11-04T16:14:45.925Z",
+    "outcome": "accepted",
+    "sources": [
+      2943
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0493-support-async-calls-in-defer-bodies/83023"
+    ]
+  },
+  {
+    "number": 2949,
+    "start": "2025-09-03T23:30:36Z",
+    "ready": "2025-09-03T23:30:36Z",
+    "ready_state": "ready",
+    "exit": "2025-10-16T02:29:27.835Z",
+    "outcome": "accepted",
+    "sources": [
+      2949
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0492-section-placement-control/82701"
+    ]
+  },
+  {
+    "number": 2956,
+    "start": "2025-09-16T15:02:18Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2956
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2958,
+    "start": "2025-09-16T19:53:53Z",
+    "ready": "2025-09-16T19:53:53Z",
+    "ready_state": "ready",
+    "exit": "2025-10-23T13:11:30.186Z",
+    "outcome": "accepted",
+    "sources": [
+      2958
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0496-inline-always-attribute/82825"
+    ]
+  },
+  {
+    "number": 2959,
+    "start": "2025-09-18T20:05:07Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2959
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 2974,
+    "start": "2025-09-25T21:22:14Z",
+    "ready": "2025-09-30T20:24:33Z",
+    "ready_state": "ready",
+    "exit": "2025-11-06T19:54:35.115Z",
+    "outcome": "accepted",
+    "sources": [
+      2974
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0497-controlling-function-definition-visibility-in-clients/83068"
+    ]
+  },
+  {
+    "number": 2975,
+    "start": "2025-09-26T18:25:30Z",
+    "ready": "2026-07-21T18:14:00Z",
+    "ready_state": "ready",
+    "exit": "2026-08-25T22:51:05.724Z",
+    "outcome": "accepted",
+    "sources": [
+      2975
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0544-mutation-and-consumption-in-non-copyable-type-deinits/89190"
+    ]
+  },
+  {
+    "number": 2989,
+    "start": "2025-10-09T08:27:32Z",
+    "ready": "2025-10-27T13:25:02Z",
+    "ready_state": "ready",
+    "exit": "2026-01-13T16:01:24.562Z",
+    "outcome": "accepted",
+    "sources": [
+      2989
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0498-expose-demangle-function-in-runtime-module/84111"
+    ]
+  },
+  {
+    "number": 2990,
+    "start": "2025-10-09T13:43:27Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      2990
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3005,
+    "start": "2025-10-18T00:36:34Z",
+    "ready": "2025-10-18T00:36:34Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3005
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3022,
+    "start": "2025-11-07T20:23:14Z",
+    "ready": "2025-11-07T20:23:14Z",
+    "ready_state": "ready",
+    "exit": "2025-12-18T03:32:25.918Z",
+    "outcome": "accepted",
+    "sources": [
+      3022
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0499-support-copyable-escapable-in-simple-standard-library-protocols/83754"
+    ]
+  },
+  {
+    "number": 3030,
+    "start": "2025-11-18T23:27:42Z",
+    "ready": "2025-11-18T23:27:42Z",
+    "ready_state": "ready",
+    "exit": "2026-03-17T21:08:27.040Z",
+    "outcome": "accepted",
+    "sources": [
+      3030
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0518-sendable-for-explicitly-marking-non-sendable-types/85397"
+    ]
+  },
+  {
+    "number": 3037,
+    "start": "2025-11-21T06:00:53Z",
+    "ready": "2025-11-21T06:00:53Z",
+    "ready_state": "ready",
+    "exit": "2026-02-10T23:58:27.561Z",
+    "outcome": "accepted",
+    "sources": [
+      3037
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0504-task-cancellation-shields/84667"
+    ]
+  },
+  {
+    "number": 3038,
+    "start": "2025-11-21T17:09:54Z",
+    "ready": "2025-11-21T17:09:54Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3038
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3046,
+    "start": "2025-12-05T13:28:15Z",
+    "ready": "2025-12-05T13:28:15Z",
+    "ready_state": "ready",
+    "exit": "2026-02-04T19:31:21.018Z",
+    "outcome": "accepted",
+    "sources": [
+      3046
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0502-exclude-private-initialized-properties-from-memberwise-initializer/84565"
+    ]
+  },
+  {
+    "number": 3047,
+    "start": "2025-12-06T00:59:01Z",
+    "ready": "2026-01-11T22:23:13Z",
+    "ready_state": "ready",
+    "exit": "2026-02-16T22:20:31.296Z",
+    "outcome": "accepted",
+    "sources": [
+      3047
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0503-suppressed-default-conformances-on-associated-types-with-defaults/84774"
+    ]
+  },
+  {
+    "number": 3050,
+    "start": "2025-12-09T18:25:43Z",
+    "ready": "2025-12-09T18:25:43Z",
+    "ready_state": "ready",
+    "exit": "2026-02-11T22:13:10.013Z",
+    "outcome": "accepted",
+    "sources": [
+      3050
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0506-advanced-observation-tracking/84688"
+    ]
+  },
+  {
+    "number": 3060,
+    "start": "2026-01-02T20:10:41Z",
+    "ready": "2026-01-02T21:15:09Z",
+    "ready_state": "ready",
+    "exit": "2026-03-03T18:59:07.679Z",
+    "outcome": "accepted",
+    "sources": [
+      3060
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0510-dictionary-mapvalueswithkeys/85124"
+    ]
+  },
+  {
+    "number": 3061,
+    "start": "2026-01-02T22:48:08Z",
+    "ready": "2026-01-02T22:48:08Z",
+    "ready_state": "ready",
+    "exit": "2026-03-10T23:01:54.435Z",
+    "outcome": "accepted",
+    "sources": [
+      3061
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0507-borrow-and-mutate-accessors/85266"
+    ]
+  },
+  {
+    "number": 3062,
+    "start": "2026-01-03T21:21:02Z",
+    "ready": "2026-01-03T21:21:02Z",
+    "ready_state": "ready",
+    "exit": "2026-12-02T00:10:04.842Z",
+    "outcome": "accepted",
+    "sources": [
+      3062
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0566-infer-generic-arguments-of-result-builder-attributes/91296"
+    ]
+  },
+  {
+    "number": 3063,
+    "start": "2026-01-04T21:23:32Z",
+    "ready": "2026-01-04T21:23:32Z",
+    "ready_state": "ready",
+    "exit": "2026-02-13T16:39:36.641Z",
+    "outcome": "accepted",
+    "sources": [
+      3063
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0508-array-expression-trailing-closures/84728"
+    ]
+  },
+  {
+    "number": 3065,
+    "start": "2026-01-05T17:16:30Z",
+    "ready": "2026-01-05T17:16:30Z",
+    "ready_state": "ready",
+    "exit": "2026-04-29T02:46:32.141Z",
+    "outcome": "accepted",
+    "sources": [
+      3065
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0525-safe-loading-api-for-rawspan/86329"
+    ]
+  },
+  {
+    "number": 3067,
+    "start": "2026-01-06T23:56:31Z",
+    "ready": "2026-01-06T23:56:31Z",
+    "ready_state": "ready",
+    "exit": "2026-04-21T01:11:14.066Z",
+    "outcome": "accepted",
+    "sources": [
+      3067
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0517-uniquebox/86138"
+    ]
+  },
+  {
+    "number": 3074,
+    "start": "2026-01-13T20:43:48Z",
+    "ready": "2026-02-16T19:08:56Z",
+    "ready_state": "ready",
+    "exit": "2026-03-11T18:25:36.817Z",
+    "outcome": "accepted",
+    "sources": [
+      3074
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0515-allow-reduce-to-produce-noncopyable-results/85286"
+    ]
+  },
+  {
+    "number": 3078,
+    "start": "2026-01-14T18:53:45Z",
+    "ready": "2026-01-14T18:53:45Z",
+    "ready_state": "ready",
+    "exit": "2026-07-01T20:53:16.321Z",
+    "outcome": "accepted",
+    "sources": [
+      3078
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0513-api-to-get-the-path-to-the-current-executable/87925"
+    ]
+  },
+  {
+    "number": 3090,
+    "start": "2026-01-21T19:29:57Z",
+    "ready": "2026-01-21T19:29:57Z",
+    "ready_state": "ready",
+    "exit": "2026-03-09T18:15:53.781Z",
+    "outcome": "accepted",
+    "sources": [
+      3090
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0512-document-that-mutex-withlockifavailable-cannot-spuriously-fail/85225"
+    ]
+  },
+  {
+    "number": 3093,
+    "start": "2026-01-23T21:00:00Z",
+    "ready": "2026-02-26T02:47:46Z",
+    "ready_state": "ready",
+    "exit": "2026-08-05T21:35:52.702Z",
+    "outcome": "accepted",
+    "sources": [
+      3093
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0516-iterable/88806"
+    ]
+  },
+  {
+    "number": 3106,
+    "start": "2026-01-30T17:53:28Z",
+    "ready": "2026-01-30T17:53:28Z",
+    "ready_state": "ready",
+    "exit": "2026-03-09T18:28:26.847Z",
+    "outcome": "accepted",
+    "sources": [
+      3106
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0514-hashable-conformance-for-dictionary-keys-collectionofone-and-emptycollection/85228"
+    ]
+  },
+  {
+    "number": 3107,
+    "start": "2026-01-30T22:17:59Z",
+    "ready": "2026-01-30T22:17:59Z",
+    "ready_state": "ready",
+    "exit": "2026-05-04T05:01:42.864Z",
+    "outcome": "accepted",
+    "sources": [
+      3107
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0519-borrow-and-inout-types-for-safe-first-class-references/86461"
+    ]
+  },
+  {
+    "number": 3127,
+    "start": "2026-02-10T16:11:40Z",
+    "ready": "2026-02-14T16:47:20Z",
+    "ready_state": "ready",
+    "exit": "2026-04-19T19:05:39.214Z",
+    "outcome": "accepted",
+    "sources": [
+      3127
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0521-improved-syntax-for-optionals-of-opaque-and-existential-types/86115"
+    ]
+  },
+  {
+    "number": 3133,
+    "start": "2026-02-13T02:04:07Z",
+    "ready": "2026-02-13T02:04:07Z",
+    "ready_state": "ready",
+    "exit": "2026-04-21T20:15:39.278Z",
+    "outcome": "accepted",
+    "sources": [
+      3133
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0520-discardable-result-use-in-task-initializers/86159"
+    ]
+  },
+  {
+    "number": 3139,
+    "start": "2026-02-19T14:46:40Z",
+    "ready": "2026-02-19T14:46:40Z",
+    "ready_state": "ready",
+    "exit": "2026-06-05T04:21:21.537Z",
+    "outcome": "accepted",
+    "sources": [
+      3139
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0529-filepath/87125"
+    ]
+  },
+  {
+    "number": 3145,
+    "start": "2026-02-25T04:48:56Z",
+    "ready": "2026-02-25T04:48:56Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3145
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3146,
+    "start": "2026-02-25T18:37:32Z",
+    "ready": "2026-02-25T18:37:32Z",
+    "ready_state": "ready",
+    "exit": "2026-07-30T01:43:04.199Z",
+    "outcome": "accepted",
+    "sources": [
+      3146
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0526-withdeadline/88645"
+    ]
+  },
+  {
+    "number": 3148,
+    "start": "2026-02-26T12:53:30Z",
+    "ready": "2026-02-26T12:53:30Z",
+    "ready_state": "ready",
+    "exit": "2026-04-07T16:42:02.942Z",
+    "outcome": "accepted",
+    "sources": [
+      3148
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0522-source-level-control-over-compiler-warnings/85860"
+    ]
+  },
+  {
+    "number": 3161,
+    "start": "2026-03-04T10:23:52Z",
+    "ready": "2026-03-04T10:23:52Z",
+    "ready_state": "ready",
+    "exit": "2026-04-09T18:56:58.481Z",
+    "outcome": "accepted",
+    "sources": [
+      3161
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0523-hashable-conformance-for-unownedtaskexecutor/85931"
+    ]
+  },
+  {
+    "number": 3165,
+    "start": "2026-03-05T15:12:42Z",
+    "ready": "2026-04-15T04:39:27Z",
+    "ready_state": "ready",
+    "exit": "2026-05-06T19:51:25.680Z",
+    "outcome": "accepted",
+    "sources": [
+      3165,
+      3246
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0528-non-copyable-continuation/86533"
+    ]
+  },
+  {
+    "number": 3202,
+    "start": "2026-03-19T19:47:43Z",
+    "ready": "2026-03-19T19:47:43Z",
+    "ready_state": "ready",
+    "exit": "2026-05-27T01:56:53.150Z",
+    "outcome": "accepted",
+    "sources": [
+      3202
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-in-principle-se-0527-uniquearray/86943"
+    ]
+  },
+  {
+    "number": 3207,
+    "start": "2026-03-24T19:18:22Z",
+    "ready": "2026-03-24T19:18:22Z",
+    "ready_state": "ready",
+    "exit": "2026-04-14T22:58:34.306Z",
+    "outcome": "accepted",
+    "sources": [
+      3207
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0524-add-withtemporaryallocation-using-output-raw-span/86032"
+    ]
+  },
+  {
+    "number": 3234,
+    "start": "2026-04-08T15:32:50Z",
+    "ready": "2026-04-22T15:53:54Z",
+    "ready_state": "ready",
+    "exit": "2026-05-14T15:36:11.607Z",
+    "outcome": "accepted",
+    "sources": [
+      3234
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0530-async-result-support/86725"
+    ]
+  },
+  {
+    "number": 3244,
+    "start": "2026-04-14T23:16:53Z",
+    "ready": "2026-04-14T23:16:53Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3244
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3258,
+    "start": "2026-04-22T13:44:23Z",
+    "ready": "2026-05-19T03:10:58Z",
+    "ready_state": "ready",
+    "exit": "2026-06-30T16:13:33.442Z",
+    "outcome": "accepted",
+    "sources": [
+      3258
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0531-literal-expressions/87890"
+    ]
+  },
+  {
+    "number": 3259,
+    "start": "2026-04-22T15:36:41Z",
+    "ready": "2026-04-22T15:36:41Z",
+    "ready_state": "ready",
+    "exit": "2026-07-10T01:04:46.637Z",
+    "outcome": "rejected",
+    "sources": [
+      3259
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/rejected-se-0533-generating-synchronous-overloads-of-async-functions-with-a-macro/88186"
+    ]
+  },
+  {
+    "number": 3287,
+    "start": "2026-05-09T20:03:01Z",
+    "ready": "2026-05-09T20:03:01Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3287
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3295,
+    "start": "2026-05-14T21:14:25Z",
+    "ready": "2026-05-14T21:14:25Z",
+    "ready_state": "ready",
+    "exit": "2026-07-07T22:26:30.353Z",
+    "outcome": "accepted",
+    "sources": [
+      3295
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0532-optional-noncopyable-improvements-and-generalizations/88126"
+    ]
+  },
+  {
+    "number": 3300,
+    "start": "2026-05-19T14:24:19Z",
+    "ready": "2026-05-19T14:24:19Z",
+    "ready_state": "ready",
+    "exit": "2026-08-25T15:45:36.160Z",
+    "outcome": "accepted",
+    "sources": [
+      3300
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0538-disconnected/89181"
+    ]
+  },
+  {
+    "number": 3305,
+    "start": "2026-05-20T04:37:05Z",
+    "ready": "2026-05-20T04:37:05Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3305
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3321,
+    "start": "2026-06-06T21:29:54Z",
+    "ready": "2026-06-06T21:29:54Z",
+    "ready_state": "ready",
+    "exit": "2026-08-12T01:56:01.558Z",
+    "outcome": "accepted",
+    "sources": [
+      3321
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0537-section-placement-control-for-functions/88933"
+    ]
+  },
+  {
+    "number": 3349,
+    "start": "2026-07-07T17:34:51Z",
+    "ready": "2026-07-07T17:34:51Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3349
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3360,
+    "start": "2026-07-15T21:19:00Z",
+    "ready": "2026-07-15T21:19:00Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3360
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3361,
+    "start": "2026-07-17T18:20:18Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3361
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3367,
+    "start": "2026-07-21T15:16:47Z",
+    "ready": "2026-07-21T15:16:47Z",
+    "ready_state": "ready",
+    "exit": "2026-08-18T21:15:58.352Z",
+    "outcome": "accepted",
+    "sources": [
+      3367
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0543-inlinearray-hashable/89056"
+    ]
+  },
+  {
+    "number": 3368,
+    "start": "2026-07-22T22:58:14Z",
+    "ready": "2026-07-22T22:58:14Z",
+    "ready_state": "ready",
+    "exit": "2026-09-27T02:57:09.192Z",
+    "outcome": "accepted",
+    "sources": [
+      3368,
+      3430
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0546-same-file-memberwise-initializer-extensions/89782"
+    ]
+  },
+  {
+    "number": 3371,
+    "start": "2026-07-23T22:50:33Z",
+    "ready": "2026-07-23T22:50:33Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3371
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3379,
+    "start": "2026-07-28T19:52:47Z",
+    "ready": "2026-07-28T19:52:47Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3379
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3418,
+    "start": "2026-08-13T22:46:49Z",
+    "ready": "2026-08-13T22:46:49Z",
+    "ready_state": "ready",
+    "exit": "2026-10-23T20:38:25.534Z",
+    "outcome": "accepted",
+    "sources": [
+      3418
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0550-instrumentation-attribute-for-functions-was-nosanitize-attribute-for-functions/90225"
+    ]
+  },
+  {
+    "number": 3428,
+    "start": "2026-08-20T02:12:30Z",
+    "ready": "2026-08-26T18:31:46Z",
+    "ready_state": "ready",
+    "exit": "2026-09-22T19:14:40.959Z",
+    "outcome": "accepted",
+    "sources": [
+      3428
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0548-resignremoteid-for-remote-distributed-actor-references/89703"
+    ]
+  },
+  {
+    "number": 3429,
+    "start": "2026-08-20T17:53:15Z",
+    "ready": "2026-11-13T23:12:52Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3429
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3444,
+    "start": "2026-08-25T17:10:54Z",
+    "ready": "2026-08-25T17:10:54Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3444
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3445,
+    "start": "2026-08-25T22:12:53Z",
+    "ready": "2026-08-25T22:12:53Z",
+    "ready_state": "ready",
+    "exit": "2026-10-07T20:06:29.929Z",
+    "outcome": "accepted",
+    "sources": [
+      3445
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0551-span-over-a-single-value/89939"
+    ]
+  },
+  {
+    "number": 3450,
+    "start": "2026-08-27T06:42:29Z",
+    "ready": "2026-08-27T06:42:29Z",
+    "ready_state": "ready",
+    "exit": "2026-10-08T18:08:57.158Z",
+    "outcome": "accepted",
+    "sources": [
+      3450
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0553-task-identity/89958"
+    ]
+  },
+  {
+    "number": 3465,
+    "start": "2026-09-01T06:32:18Z",
+    "ready": "2026-09-01T06:32:18Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3465
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3467,
+    "start": "2026-09-01T20:31:59Z",
+    "ready": "2026-09-01T20:31:59Z",
+    "ready_state": "ready",
+    "exit": "2026-12-01T23:17:34.833Z",
+    "outcome": "accepted",
+    "sources": [
+      3467
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0563-improve-interaction-between-main-and-top-level-code/91295"
+    ]
+  },
+  {
+    "number": 3478,
+    "start": "2026-09-08T06:35:26Z",
+    "ready": "2026-09-08T06:35:26Z",
+    "ready_state": "ready",
+    "exit": "2026-11-09T14:44:29.181Z",
+    "outcome": "rejected",
+    "sources": [
+      3478
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/rejected-se-0554-deployment-target-conditional-compilation/90589"
+    ]
+  },
+  {
+    "number": 3481,
+    "start": "2026-09-12T02:01:09Z",
+    "ready": "2026-09-12T02:01:09Z",
+    "ready_state": "ready",
+    "exit": "2026-10-07T16:30:49.615Z",
+    "outcome": "accepted",
+    "sources": [
+      3481
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0552-rounding-of-float-pi/89936"
+    ]
+  },
+  {
+    "number": 3487,
+    "start": "2026-09-14T19:38:26Z",
+    "ready": "2026-09-14T19:38:26Z",
+    "ready_state": "ready",
+    "exit": "2026-10-31T14:43:13.661Z",
+    "outcome": "accepted",
+    "sources": [
+      3487,
+      3517
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0555-inout-overload-of-borrowingiteratorprotocol-skip-by/90356"
+    ]
+  },
+  {
+    "number": 3488,
+    "start": "2026-09-15T11:56:46Z",
+    "ready": "2026-09-15T11:56:46Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3488
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3489,
+    "start": "2026-09-15T17:51:42Z",
+    "ready": "2026-09-15T17:51:42Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3489
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3490,
+    "start": "2026-09-15T21:45:57Z",
+    "ready": "2026-09-17T17:22:50Z",
+    "ready_state": "ready",
+    "exit": "2026-10-23T16:26:56.965Z",
+    "outcome": "accepted",
+    "sources": [
+      3490
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0557-add-rawspan-primitive-to-hasher/90219"
+    ]
+  },
+  {
+    "number": 3492,
+    "start": "2026-09-16T13:38:17Z",
+    "ready": "2026-09-16T13:38:17Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3492
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3501,
+    "start": "2026-09-22T22:53:01Z",
+    "ready": "2026-09-22T22:53:01Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3501
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3510,
+    "start": "2026-09-25T22:29:12Z",
+    "ready": "2026-09-25T22:29:12Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3510
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3515,
+    "start": "2026-09-28T17:29:32Z",
+    "ready": "2026-09-28T17:29:32Z",
+    "ready_state": "ready",
+    "exit": "2026-11-21T02:55:27.989Z",
+    "outcome": "accepted",
+    "sources": [
+      3515
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0562-ownership-for-subscript-parameters/90957"
+    ]
+  },
+  {
+    "number": 3518,
+    "start": "2026-09-29T16:47:35Z",
+    "ready": "2026-09-30T17:48:55Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3518
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3521,
+    "start": "2026-09-30T16:54:33Z",
+    "ready": "2026-09-30T16:54:33Z",
+    "ready_state": "ready",
+    "exit": "2026-11-20T23:19:08.251Z",
+    "outcome": "accepted",
+    "sources": [
+      3521
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0558-bulk-update-operations-for-mutablespan-and-mutablerawspan/90951"
+    ]
+  },
+  {
+    "number": 3523,
+    "start": "2026-10-04T12:52:56Z",
+    "ready": "2026-10-04T12:52:56Z",
+    "ready_state": "ready",
+    "exit": "2026-12-02T21:03:58.274Z",
+    "outcome": "accepted",
+    "sources": [
+      3523
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-with-modifications-se-0559-add-bidiclass-to-unicode-scalar-properties/91332"
+    ]
+  },
+  {
+    "number": 3533,
+    "start": "2026-10-09T07:50:34Z",
+    "ready": "2026-10-09T07:50:34Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3533
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3545,
+    "start": "2026-10-14T02:19:26Z",
+    "ready": "2026-10-14T02:19:26Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3545
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3548,
+    "start": "2026-10-15T08:08:41Z",
+    "ready": "2026-10-15T08:08:41Z",
+    "ready_state": "ready",
+    "exit": "2026-11-18T01:05:17.917Z",
+    "outcome": "accepted",
+    "sources": [
+      3548
+    ],
+    "exit_refs": [
+      "https://forums.swift.org/t/accepted-se-0564-split-continuations/90846"
+    ]
+  },
+  {
+    "number": 3549,
+    "start": "2026-10-16T19:43:12Z",
+    "ready": "2026-10-16T19:43:12Z",
+    "ready_state": "ready",
+    "exit": "2026-11-19T16:28:26Z",
+    "outcome": "accepted",
+    "sources": [
+      3549
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/3549#issuecomment-7015227417"
+    ]
+  },
+  {
+    "number": 3560,
+    "start": "2026-10-28T17:29:04Z",
+    "ready": "2026-10-28T17:29:04Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3560
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3561,
+    "start": "2026-10-28T17:29:44Z",
+    "ready": "2026-10-28T17:29:44Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3561
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3571,
+    "start": "2026-11-04T08:02:57Z",
+    "ready": "2026-11-04T08:02:57Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3571
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3574,
+    "start": "2026-11-04T20:44:33Z",
+    "ready": "2026-11-04T20:44:33Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3574
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3578,
+    "start": "2026-11-09T21:16:22Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": "2026-11-09T21:16:42Z",
+    "outcome": "closed",
+    "sources": [
+      3578
+    ],
+    "exit_refs": [
+      "https://github.com/swiftlang/swift-evolution/pull/3578#event-35615416789"
+    ]
+  },
+  {
+    "number": 3582,
+    "start": "2026-11-11T19:21:58Z",
+    "ready": "2026-11-11T19:21:58Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3582
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3606,
+    "start": "2026-11-20T16:29:59Z",
+    "ready": "2026-11-20T16:29:59Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3606
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3608,
+    "start": "2026-11-20T18:20:03Z",
+    "ready": "2026-11-20T18:20:03Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3608
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3609,
+    "start": "2026-11-20T22:44:23Z",
+    "ready": "2026-11-20T22:44:23Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3609
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3612,
+    "start": "2026-11-21T00:47:19Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3612
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3616,
+    "start": "2026-11-23T09:14:30Z",
+    "ready": "2026-11-23T09:14:30Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3616
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3631,
+    "start": "2026-12-08T12:01:30Z",
+    "ready": "2026-12-08T12:01:30Z",
+    "ready_state": "ready",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3631
+    ],
+    "exit_refs": []
+  },
+  {
+    "number": 3632,
+    "start": "2026-12-08T19:30:36Z",
+    "ready": null,
+    "ready_state": "never",
+    "exit": null,
+    "outcome": null,
+    "sources": [
+      3632
+    ],
+    "exit_refs": []
+  }
+]

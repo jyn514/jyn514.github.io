@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proposal outcomes — Methods and sources</title>
+  <style>
+    body { margin: 0 auto; padding: 1rem; max-width: 46rem; font: 1rem/1.5 system-ui, sans-serif; }
+    li + li { margin-top: .5em; }
+    code { overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Proposal outcomes: methods and sources</h1>
+  <nav aria-label="Charts">
+    <a href="index.html">Public opening</a> · <a href="readiness.html">First non-draft submission</a>
+  </nav>
+  <p>
+    The dataset follows public proposals filed from 2019 through December 10, 2026, 17:36:58 UTC, inclusive.
+    It counts one row per documented proposal lineage: an identifiable copy or refiling of the same design shares a row,
+    but materially different designs count separately.
+    The wait starts at filing or first non-draft submission, not at the first public pitch, and ends at a recorded disposition, not at implementation.
+  </p>
+
+  <h2>When the clock starts</h2>
+  <ul>
+    <li><strong>Public opening:</strong> the first eligible pull request (PR) or issue opening in the lineage.</li>
+    <li>
+      <strong>First non-draft submission:</strong> the earliest eligible non-draft PR opening or native GitHub Ready for Review event in the lineage.
+      The first native draft transition shows how a PR opened; if a complete timeline has no transitions, use the captured draft flag.
+      Later redrafting does not reset the clock.
+      This measures GitHub state, not the document’s draft status or the start of formal review.
+      Go issues have no native draft stage, so both clocks start at issue opening.
+    </li>
+  </ul>
+  <p>
+    Each chart groups proposals by the UTC year of its own start date.
+    The readiness view reports coverage by <em>opening</em> year, but uses <em>readiness</em> year for its outcome cohorts.
+    Rows still in draft through closure or cutoff (<code>never</code>), or with insufficient evidence to locate readiness (<code>unknown</code>),
+    stay in the opening cohorts but not the readiness cohorts.
+  </p>
+
+  <h2>Which filings count and what ends the wait</h2>
+  <p>
+    The endpoint is the first recorded disposition that actually ends consideration of the proposal.
+    Acceptance and rejection are separate from withdrawal, postponement, supersession, and a final close without a more specific recorded outcome.
+    Closing a ticket to move discussion elsewhere does not end a continuing proposal.
+    A generic close can conceal a decision; it does not establish that no merits decision happened.
+    The charts and display tables group reviewer declines, author withdrawals, and documented refusals at intake under Declined.
+    The source rows and CSV keep the three outcomes separate.
+    If the record supports Declined but does not distinguish among those outcomes, the source rows and CSV use <code>declined_unspecified</code>.
+  </p>
+  <ul>
+    <li>
+      <strong>Rust:</strong> PRs in <a href="https://github.com/rust-lang/rfcs#what-the-process-is">rust-lang/rfcs</a>, excluding <code>not-rfc</code> and <code>april-1st</code>.
+      <code>T-lang</code> is an archived jurisdiction label; that subgroup is also included in all RFCs.
+      A merge can record acceptance, and an effective final comment period announcement can supply an earlier decision.
+      A proposed, cancelled, or restarted final comment period is not a decision.
+      Many older non-<code>T-lang</code> PRs have only merge or close metadata, so earlier decisions and reasons for closure can be missing.
+    </li>
+    <li>
+      <strong>Go:</strong> <a href="https://github.com/golang/go/issues?q=is%3Aissue+label%3AProposal">golang/go proposal issues</a>
+      selected by a language label or <code>spec:</code> title in the saved capture, not necessarily at filing.
+      These filters miss some language designs and include some non-spec changes; the title-only subset uses <code>spec:</code> alone.
+      A signed review-group decision, an explicit entry in the <a href="https://github.com/golang/go/issues/33502">review minutes</a>,
+      or a <code>Proposal-Accepted</code> event can supply the exit before implementation closure.
+      A closure after a likely-decline final call also counts as a decline if the review minutes confirm that consensus did not change.
+      A likely-decline call by itself, a bare close, or a GitHub close reason is not enough.
+      A filing explicitly closed in favor of another issue is excluded rather than counted as declined.
+      Where an earlier filing is a verified copy of the same proposal, the surviving lineage uses its original opening date.
+      Documented refusals at intake count as declines in the charts, but remain distinct from review decisions in the data.
+      See the <a href="data/go-closure-audit.json">Go closure audit</a> for classified and excluded issues.  The closure audit reviewed the saved threads for unclassified closures within 365 days of filing in every cohort.
+      It also counts a decline where the same reviewer made a final likely-decline call and closed the issue after reporting no further comments on the proposal.
+      Later closures were not systematically reviewed.
+    </li>
+    <li>
+      <strong>Swift:</strong> language and core-library submissions in <a href="https://github.com/swiftlang/swift-evolution/pulls">swiftlang/swift-evolution</a>,
+      including unnumbered filings and drafts.
+      Package manager, separate testing library, toolchain-only and process-only work are outside scope.
+      Use recorded dispositions in the <a href="https://www.swift.org/swift-evolution/">evolution archive</a>, forum announcements or PR records,
+      or a final unmerged close; a merge or return for revision is not acceptance.
+      The archive does not cover every forum or PR reply, and native draft state predates its
+      <a href="https://github.com/swiftlang/swift-evolution/pull/2189">documented use in the process</a>.
+    </li>
+    <li>
+      <strong>Python:</strong> language and core-library PEP submissions with identifiable eligible PRs in
+      <a href="https://github.com/python/peps/pulls">python/peps</a>, including unpublished drafts but not discussion-only or direct-to-repository PEPs without a filing PR.
+      Prefer a recorded disposition, including formal provisional acceptance; a dated official status change can stand in for a missing pronouncement.
+      <a href="https://peps.python.org/pep-0001/">Merging a draft into the PEP archive</a> does not accept it.
+      For an unpublished lineage with no decision, use the last closure only if all eligible PRs are closed and unmerged at cutoff.
+    </li>
+  </ul>
+
+  <h2>What the follow-up ranges cover</h2>
+  <p>
+    At a given age, a recorded exit by that age is counted even if the proposal is too young at cutoff to reach that age.
+    With no recorded exit by that age, it counts as waiting if it reached the age by cutoff; otherwise it is unobserved at that age.
+    The lower waiting count includes only those known to be waiting; the upper count adds those with insufficient follow-up.
+    Both use the full cohort as denominator; these are not confidence intervals.
+    A year is 365 elapsed days.
+    The curves stop at five years or the oldest age reached in the cohort, whichever comes first.
+  </p>
+  <p>
+    These ranges account for incomplete follow-up only.
+    They do not account for missed announcements, deleted or edited records, excluded submissions, or continuations that could not be linked.
+    Some exit dates mark when a decision was publicly recorded rather than when it was made.
+  </p>
+
+  <h2>Inspect a row or rebuild the figures</h2>
+  <p>
+    Open the <a href="data/rust.json">Rust</a>, <a href="data/go.json">Go</a>, <a href="data/swift.json">Swift</a>,
+    or <a href="data/python.json">Python</a> row data and search for the filing number.
+    <code>number</code> is the canonical PR or issue ID, and <code>sources</code> lists filing IDs used to trace the row, not every excluded duplicate.
+    Compare <code>start</code> and <code>ready</code> (or check <code>ready_state</code> when <code>ready</code> is null).
+    Check <code>exit</code> and <code>outcome</code> against the public links in <code>exit_refs</code> where provided.
+    When no exit was observed, <code>exit</code> and <code>outcome</code> are null.
+    The membership flags are <code>t_lang</code> for Rust and <code>language_label</code> and <code>title_spec</code> for Go.
+  </p>
+  <p>
+    For example, Go row <code>77273</code> starts at the earlier same-design filing
+    <a href="https://github.com/golang/go/issues/49085">#49085</a> on October 20, 2021.
+    The <a href="https://github.com/golang/go/issues/77273#issuecomment-3962618141">recorded acceptance</a> on February 25, 2026,
+    ends the wait, not the later closure of the implementation issue.
+  </p>
+  <p>
+    Exact counts are in the <a href="opening-outcomes.csv">opening CSV</a> and <a href="ready-outcomes.csv">readiness CSV</a>.
+    <a href="reproduce.zip">Download the reproduction archive</a>. 
+    To rebuild the charts, exact outcome tables and checks offline from normalized rows, run
+    <code>python3 -B charts/build.py --public --data-dir data --output-dir replay</code>
+    from the extracted archive root with Python 3.11 or later.
+    This does not replay the raw census or reconstruct its classification decisions.
+  </p>
+</main>
+</body>
+</html>

@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Funding incentives for OSS are changing</title>
+    
+    <meta name="description" content="LLMs are making software cheap, but not hardware">
+    
+    <meta name="author" content="jyn">
+
+    <link rel="alternate" type="application/atom+xml" title="the website of jyn" href="/atom.xml">
+    <link rel="icon" type="image/x-icon" href="https://jyn.dev/favicon.jpg">
+    <script src="/main.js?v=oQqX8u2lnlfSbG6ogg77FNPBlo+sQ5BJYIIHF+xZPzKwvbI0js2W0lrYAGLh&#x2F;KNX" defer></script>
+    <link rel="stylesheet" href="/minima.css?v=YgDJHTWTuWlUCmRYi+uD7XfeRTVkvl+fmrhg4Kcl53VAbsVekMe2bClmXNnGcqM5">
+</head>
+<body>
+      <header class="site-header" role="banner">
+
+      <div class="wrapper">
+        <a class="site-title" href="/">the website of jyn</a>
+
+        
+        
+          <nav class="site-nav">
+            <input type="checkbox" id="nav-trigger" class="nav-trigger" />
+            <label for="nav-trigger">
+              <span class="menu-icon">
+                <svg viewBox="0 0 18 15" width="18px" height="15px">
+                  <title>menu</title>
+                  <path fill="#424242" d="M18,1.484c0,0.82-0.665,1.484-1.484,1.484H1.484C0.665,2.969,0,2.304,0,1.484l0,0C0,0.665,0.665,0,1.484,0 h15.031C17.335,0,18,0.665,18,1.484L18,1.484z"/>
+                  <path fill="#424242" d="M18,7.516C18,8.335,17.335,9,16.516,9H1.484C0.665,9,0,8.335,0,7.516l0,0c0-0.82,0.665-1.484,1.484-1.484 h15.031C17.335,6.031,18,6.696,18,7.516L18,7.516z"/>
+                  <path fill="#424242" d="M18,13.516C18,14.335,17.335,15,16.516,15H1.484C0.665,15,0,14.335,0,13.516l0,0 c0-0.82,0.665-1.484,1.484-1.484h15.031C17.335,12.031,18,12.696,18,13.516L18,13.516z"/>
+                </svg>
+              </span>
+            </label>
+
+            <div class="trigger">
+              
+                
+                
+              
+                
+                
+                <a class="page-link" href="&#x2F;liberating&#x2F;">computers should be liberating</a>
+                
+              
+                
+                
+                <a class="page-link" href="&#x2F;about&#x2F;">about</a>
+                
+              
+                
+                
+                <a class="page-link" href="&#x2F;talks&#x2F;">talks</a>
+                
+              
+                <a class="page-link" href="/computer-of-the-future">the computer of the next 200 years</a>
+                <!-- <a class="page-link" href="/four-posts-about-build-systems">four posts about build systems</a> -->
+            </div>
+          </nav>
+        
+      </div>
+    </header>
+
+    <main class="page-content" aria-label="Content">
+      <div class="wrapper">
+        
+<article class="post" itemscope itemtype="http://schema.org/BlogPosting">
+
+  <header class="post-header">
+		<h1 title="LLMs are making software cheap, but not hardware" class="post-title" itemprop="name headline">Funding incentives for OSS are changing</h1>
+    <p class="post-meta">
+      <time datetime="2026-12-10" itemprop="datePublished">
+        2026-12-10
+      </time>
+      
+      
+      
+    </p>
+  </header>
+
+  
+
+	
+
+
+<div class=toc-container><div class="toc-content">
+	<details><summary>Table of contents</summary>
+	
+<ol class=toc>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#show-me-the-incentives-and-i-ll-show-you-the-outcomes">Show me the incentives and I&#x27;ll show you the outcomes</a>
+		
+
+<ol class=toc>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#hosted-infrastructure">Hosted infrastructure</a>
+		
+	</li>
+		</ol>
+	</li>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#llms-are-changing-incentives">LLMs are changing incentives</a>
+		
+
+<ol class=toc>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#devtools-are-becoming-situated">Devtools are becoming situated</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#forks-are-becoming-cheaper-but-also-less-destructive">Forks are becoming cheaper—but also less destructive</a>
+		
+	</li>
+		</ol>
+	</li>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#compute-is-still-expensive">Compute is still expensive</a>
+		
+
+<ol class=toc>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#rust-needs-compute">Rust needs compute</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#ok-but-does-it-need-that-compute">OK, but does it need that compute?</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#buy-or-build-rent-or-own">Buy or build? Rent or own?</a>
+		
+	</li>
+		</ol>
+	</li>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#what-can-we-make-of-all-this">What can we make of all this?</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#appendix-compute-calculations">Appendix: Compute calculations</a>
+		
+
+<ol class=toc>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#ci">CI</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#crater">Crater</a>
+		
+	</li>
+	<li>
+		<a href="https://jyn.dev/funding-incentives-for-oss-are-changing/#cdn-egress">CDN Egress</a>
+		
+	</li>
+		</ol>
+	</li>
+		</ol></details></div></div>
+	
+
+  
+
+  <div class="post-content" itemprop="articleBody">
+    
+    
+    
+    
+      
+        
+      
+        
+          
+            
+            
+          
+          <p>This post is part 2/4 of <a href="&#x2F;rust-llms-and-open-source-funding&#x2F;">What should Rust do about AI reimplementations?</a>.
+The next post is <a href="&#x2F;open-source-is-about-interface-design&#x2F;" rel="next">Open Source is about design work</a>.</p>
+<hr />
+        
+      
+        
+      
+        
+      
+    
+    <figure>
+<blockquote cite="https://youtu.be/UC4QblJaMUc?si=qcg9TCi8LfwTrDSA&t=2228">
+<p>You can’t sell software, the only thing you can sell is infrastructure.
+I'm going to have to take the software and figure out infrastructure that's really hard for people to build, and then sell them that, and then we'll run our code on it.</p>
+</blockquote>
+<figcaption>
+<cite ><a href="https://youtu.be/UC4QblJaMUc?si=qcg9TCi8LfwTrDSA&t=2228">Ashley Williams</a></cite>
+</figcaption>
+</figure>
+<p>Previously, I talked about how OSS projects need to consider the needs of companies, even if only for their own self-interest. Now, I want to talk about how those needs are changing.</p>
+<h2 id="show-me-the-incentives-and-i-ll-show-you-the-outcomes">Show me the incentives and I'll show you the outcomes<a class="zola-anchor" href="#show-me-the-incentives-and-i-ll-show-you-the-outcomes" aria-label="Anchor link for: show-me-the-incentives-and-i-ll-show-you-the-outcomes"></a>
+</h2>
+<p>In order for us to talk about why funding is changing, we have to talk about how funding works today.</p>
+<p>For companies to <em>use</em> open-source, it has to be worth more to them than just rebuilding the software internally.
+A few years ago, the tradeoffs here were relatively clear:
+Building software is hard, the open-source software exists already, why bother rewriting your own thing when you can use curl for free?</p>
+<p>But <em>using</em> free software is different from <em>paying</em> for it.
+Some companies will pay the maintainer of curl, Daniel Stenberg, a pittance, but most of them will just ship a GPL license and call it a day.
+If Daniel actually wants to make money, he has three main choices:</p>
+<ul>
+<li>Run hosted infrastructure, a.k.a. the AWS model.</li>
+<li>Sell feature development, a.k.a. the Igalia model.</li>
+<li>Sell a support contract, a.k.a. the Red Hat model. <a href="https://www.wolfssl.com/products/curl/">Daniel does in fact do this</a>.</li>
+</ul>
+<p>Often these are combined in a single company, or paired with donations.</p>
+<h3 id="hosted-infrastructure">Hosted infrastructure<a class="zola-anchor" href="#hosted-infrastructure" aria-label="Anchor link for: hosted-infrastructure"></a>
+</h3>
+<p>Some hosted infrastructure is essentially "you can self-host this, or you can pay us to host it for you".
+Confluent, Bitwarden, Zulip, and other medium-sized companies tend to work this way.
+The problem with this is that it's really really easy for AWS to build Amazon Managed Streaming for Apache Kafka and shoot your margins down to a razor's edge.
+They have the compute, they have the economies of scale, and they have the engineers.
+As Evan Czaplicki says, <a href="https://youtu.be/XZ3w_jec1v8?si=vLedLvd4WvzaBEez&amp;t=1705">“Jeff Bezos is out there. He's looking for you.”</a>.</p>
+<p>This is how we get "open-core" software, like Cloudflare Workers.
+You can look at <a href="https://github.com/cloudflare/workerd">workerd</a> on GitHub, but you can't run it, not really.
+It's not useful unless it's running on <a href="https://www.cloudflare.com/network/">Cloudflare's edge</a>, or testing a program meant to run on Cloudflare's edge, because it's too interwoven with the rest of their product suite.
+So workerd is Open Source, in the sense of an open community, OSS license, and source-available, but it's not <strong>free software</strong> in the "libre" sense; you can't change it in any meaningful sense without Cloudflare's approval.
+This means that AWS can reuse ideas, by noticing new features from Workers and rebuilding them in AWS Lambda, but they can't reuse the code itself, it's just not useful to them.</p>
+<p>We'll come back to how workerd is interesting later.</p>
+<h2 id="llms-are-changing-incentives">LLMs are changing incentives<a class="zola-anchor" href="#llms-are-changing-incentives" aria-label="Anchor link for: llms-are-changing-incentives"></a>
+</h2>
+<p>LLMs, love 'em or hate 'em, are changing the software industry.
+In particular, if you look at our three models—hosted infra, feature development, and support contracts—LLMs are <em>really good</em> at those things.
+They can help you <a href="https://samuelkordik.com/guides/homelab-development-system/">self-host the homelab of your dreams</a>.
+They can build features in hours, not days.
+They can't be legally responsible for bugs in the way that Red Hat can, but they sure can fix the bugs for you, <a href="https://bigwalk.game/faq/#ai">even when paid support gives up</a>.</p>
+<p>How does this affect what open-source <em>is</em>?</p>
+<h3 id="devtools-are-becoming-situated">Devtools are becoming situated<a class="zola-anchor" href="#devtools-are-becoming-situated" aria-label="Anchor link for: devtools-are-becoming-situated"></a>
+</h3>
+<p>If you want to build, for example, <a href="https://www.reddit.com/r/commandline/comments/1rnrl3r/bskycli_a_fullfeatured_cli_client_for_bluesky/">a tool that searches Bluesky posts</a>, there's not really much point in reusing the code anymore because people can just <a href="https://github.com/jyn514/dotfiles/tree/dev/tools/search-bsky-likes/src">vibe-code up something similar</a> in a few minutes.
+Small devtools, as a category, are generally either going to date to before the LLM era, or be relegated to <a href="https://gwern.net/doc/technology/2004-03-30-shirky-situatedsoftware.html">situated</a> use only.</p>
+<h3 id="forks-are-becoming-cheaper-but-also-less-destructive">Forks are becoming cheaper—but also less destructive<a class="zola-anchor" href="#forks-are-becoming-cheaper-but-also-less-destructive" aria-label="Anchor link for: forks-are-becoming-cheaper-but-also-less-destructive"></a>
+</h3>
+<p>Large projects are affected too.
+It used to be that maintaining a fork was quite expensive.
+Libav, Waterfox, and io.js all eventually died or merged back into mainline because it was just too hard to keep them up-to-date.
+BoringSSL survived, but only because Google dedicated a team to working on it.
+"Soft-forks" were more often things like <a href="https://klee-se.org/">KLEE</a>:
+research projects that rebase only once every few years, and are accepted to be massively out of date if necessary.</p>
+<p>The forks that did survive turned into "hard-forks", which gathered their own community.
+We can see this in the "lineage" of software programs:
+We talk about Linux and BSD "deriving" from Unix, Rust being "descended" from C++ and OCaml, and rewrites like Mozilla's Quantum and Fission.
+Some of these aren't literally forked from the same code, but we can trace their ideas back to earlier projects, we can follow ideas as they spread through a community.
+Notably, these new projects tend to divert funding from the old ones.</p>
+<p>With LLMs, forking isn't so expensive anymore.
+You can literally tell an LLM to fix all the merge conflicts for you (including semantic conflicts!) and it will go and do it.
+People have used LLMs to soft-fork <a href="https://codefloe.com/">Forgejo</a>, <a href="https://cohere.com/blog/automating-fork-maintenance-with-ai-agents">vLLM</a>, <a href="https://github.com/outfox/2dog">Godot</a>, and <a href="https://github.com/open-noodle/gallery">Immich</a>.
+These are not trivial projects!</p>
+<p>What's interesting is that these aren't "sucking the energy out of the room" in the way that forks used to.
+There's not a giant community split between 2dog and Godot, like there was for BoringSSL and OpenSSL.
+Instead, LLMs make it so that there are "fuzzy clusters" of projects around a core: interacting, rather than competing.
+Even "semi-hostile" projects, like the <a href="https://makepad.github.io/relax/">Relax</a> compiler (a rewrite of Rust that changes the language, not just the toolchain that implements it), can serve to show the main project what's possible if we give up on backwards- and forwards-compatibility <sup class="footnote-reference" id="fr-7-1"><a href="#fn-7">1</a></sup>.
+Previously, this only tended to happen through entirely new projects, such as when Python added pattern matching in response to Rust/Haskell/OCaml; but now experiments can be done on the original codebase itself.</p>
+<p>These experiments and interactions can happen intentionally, through issues and discussions, but they can also happen unintentionally.
+Take for example Pi, a minimal open-source agent harness.
+If you tell an agent to build a Pi extension, the first thing it does is to search online for examples that other LLMs have built.
+In a way, this is a total rejection of the idea of copyright:
+Not only have the LLMs trained on every text a human has created, but now they go out and read the text that other LLMs have created, which <a href="https://en.wikipedia.org/wiki/Wikipedia:Large_language_models_and_copyright">cannot be copyrighted</a>.
+There's "tacit knowledge", spread through GitHub and forum posts and agent sessions, that isn't documented anywhere.
+Sometimes there aren't even humans involved!
+It's as-if for decades programming has been <em>invented</em>, but all of a sudden, it's instead being <em>discovered</em>. <sup class="footnote-reference" id="fr-5-1"><a href="#fn-5">2</a></sup></p>
+<h2 id="compute-is-still-expensive">Compute is still expensive<a class="zola-anchor" href="#compute-is-still-expensive" aria-label="Anchor link for: compute-is-still-expensive"></a>
+</h2>
+<p>So far, we've talked mostly about software.
+But you need hardware to run software; sometimes quite a lot of it.
+Let's take Rust as an example.</p>
+<h3 id="rust-needs-compute">Rust needs compute<a class="zola-anchor" href="#rust-needs-compute" aria-label="Anchor link for: rust-needs-compute"></a>
+</h3>
+<p>The Rust Foundation spends quite a lot every year: their <a href="https://rustfoundation.org/wp-content/uploads/2026/01/2025-Annual-Report.pdf#page=8">2025 annual report</a> shows nearly 5 million USD spent, most of which goes directly to <a href="https://rustfoundation.org/wp-content/uploads/2026/01/2025-Annual-Report.pdf#page=9">employing or contracting people</a> to work on the Rust Project.
+But looking at cash alone doesn't give us a good sense of what's happening, because most of the funding comes in the form of credits:
+<a href="https://rustfoundation.org/media/rust-foundation-and-github-sign-multiyear-enterprise-agreement/">GitHub Actions credits</a>, <a href="https://blog.rust-lang.org/inside-rust/2026/03/25/project-director-update/">AWS credits</a>, <a href="https://blog.rust-lang.org/inside-rust/2025/10/16/infrastructure-team-q3-recap-and-q4-plan/">GCP credits</a>, <a href="https://www.fastly.com/customers/rust-foundation">CDN credits</a>, <a href="https://developers.openai.com/community/codex-for-oss">AI tokens</a>.
+In other words, compute.</p>
+<p>Why does it need all this compute? Where is it even going?</p>
+<p>Most of it goes to CI and rustup downloads.
+By my numbers <sup class="footnote-reference" id="fr-6-1"><a href="#fn-6">3</a></sup>, Rust spends about a million and a half on that infra alone.</p>
+<h3 id="ok-but-does-it-need-that-compute">OK, but does it <em>need</em> that compute?<a class="zola-anchor" href="#ok-but-does-it-need-that-compute" aria-label="Anchor link for: ok-but-does-it-need-that-compute"></a>
+</h3>
+<p>“Rust is just bloated”, I already hear Hacker News say.
+No. Wrong.
+Python spends <a href="https://s3.dualstack.us-east-2.amazonaws.com/pythondotorg-assets/media/files/PythonSoftwareFoundation_Form990-2024_20251103.pdf">$6 million in cash</a> and <a href="https://www.python.org/psf/records/board/minutes/2026-06-10/">$4.5 million in in-kind donations</a> every year—and that's for an interpreted language.
+<a href="https://api.npmjs.org/downloads/point/2026-10-15:2026-11-14/typescript">TypeScript</a> uses <a href="https://aws.amazon.com/cloudfront/pricing/">$2.5 million</a> (estimated) worth of Azure credits on downloads alone; <a href="https://chromium-swarm.appspot.com/_ah/api/swarming/v1/bots/list?dimensions=pool%3Aluci.golang.ci-workers&amp;limit=1000">Go</a> uses <a href="https://chromium-swarm.appspot.com/_ah/api/swarming/v1/bots/list?dimensions=pool%3Aluci.golang.try-workers&amp;limit=1000">$2 million at GCP</a>.
+At this scale, there just aren't that many order-of-magnitude improvements possible.</p>
+<h3 id="buy-or-build-rent-or-own">Buy or build? Rent or own?<a class="zola-anchor" href="#buy-or-build-rent-or-own" aria-label="Anchor link for: buy-or-build-rent-or-own"></a>
+</h3>
+<p>The incentives around hardware spending are interesting.
+With software, there's a high fixed initial cost, plus a much lower ongoing cost for maintenance.
+Every piece of software is bespoke; engineer time and design are not fungible.
+With hardware it's the opposite: because it's so commoditized, you can slot just about any piece of compute into a time-sliced VM.</p>
+<p>How does this affect behavior?
+Well, for software, there's a strong incentive to reuse the existing code so you don't have to repay the initial cost.
+And for some companies, hardware really is a large up-front cost; not many companies are buying dozens of Oxide racks a month.
+But the Magnificent Seven already own millions (billions!) of dollars of fungible hardware.
+This is one of the reasons they're so willing to make in-kind donations; they're paying wholesale on existing capital.
+So actually running a million and a half of CI is not unthinkable for them, especially if they only support the platforms and download sources they actually care about.</p>
+<p>This means that the infrastructure costs of a fork are quite high for medium businesses, but rather low for hyperscalers.
+The same is true for token costs: expensive for small business, cheap for hyperscalers and frontier labs.
+Burning half a million dollars in tokens is quite expensive for Makepad, but relatively cheap for OpenAI.</p>
+<p>Earlier we talked about <code>workerd</code>.
+What makes <code>workerd</code> interesting is that exactly the same model that made it useless to AWS earlier still makes it useless today.
+Having cheap LLM tokens doesn't make it any easier for AWS to reuse <code>workerd</code>'s code; they still don't have Cloudflare's product suite, nor the settlement-free peering agreements that make it cheap for Cloudflare to give you free egress.
+So <em>companies</em> have a way to avoid the Jeff problem, by owning their own compute and product suite, and centering their code around that suite.</p>
+<p>What about open source? How can we avoid getting Jeff'd?</p>
+<h2 id="what-can-we-make-of-all-this">What can we make of all this?<a class="zola-anchor" href="#what-can-we-make-of-all-this" aria-label="Anchor link for: what-can-we-make-of-all-this"></a>
+</h2>
+<p>I've talked a whole lot about how things are changing.
+The main takeaways I think are important are:</p>
+<ul>
+<li>All existing funding models for selling open-source software are being undermined by LLMs: hosted infra, service contracts, paid development.</li>
+<li>Hosted infrastructure can still be a differentiator, but only if your software can't be self-hosted, or if you own the underlying compute.</li>
+<li>Forks have become massively cheaper, while also becoming much less destructive.</li>
+</ul>
+<p>In my next post, I'll talk about what open source projects can do in response.</p>
+<h2 id="appendix-compute-calculations">Appendix: Compute calculations<a class="zola-anchor" href="#appendix-compute-calculations" aria-label="Anchor link for: appendix-compute-calculations"></a>
+</h2>
+<p><em>NOTE: all numbers in this section are derived purely from public information.
+That said, given my insider knowledge, these numbers look about right, at least to an order of magnitude.</em></p>
+<h3 id="ci">CI<a class="zola-anchor" href="#ci" aria-label="Anchor link for: ci"></a>
+</h3>
+<p>Rust's CI is on a whole 'nother level.
+It starts <a href="https://github.com/rust-lang/rust/actions/runs/43491806957">92</a> <a href="https://github.com/rust-lang/rust/blob/5f4effd579500175af844241eb179e756190f1e7/.github/workflows/ci.yml">GitHub Actions jobs</a> on each full workflow (PR merges and <a href="https://bors.rust-lang.org/help"><code>@bors try</code> runs</a>), split between hosted runners and <a href="https://github.com/rust-lang/rust/blob/5f4effd579500175af844241eb179e756190f1e7/src/ci/github-actions/jobs.yml#L46-L63">self-hosted AWS EC2 instances</a>, which take a total of 144 runner-hours (3 hours wall-time). <sup class="footnote-reference" id="fr-2-1"><a href="#fn-2">4</a></sup>
+It runs about <a href="https://api.github.com/repos/rust-lang/rust/actions/workflows/ci.yml/runs?event=push&amp;created=2026-10-01..2026-10-31&amp;per_page=1">1750 full workflows in a month</a>.
+If it were to pay <a href="https://docs.github.com/en/billing/reference/actions-runner-pricing">full pricing</a> for that compute, it would spend about $600,000 USD on CI alone every year.</p>
+<h3 id="crater">Crater<a class="zola-anchor" href="#crater" aria-label="Anchor link for: crater"></a>
+</h3>
+<p>Crater runs <a href="https://forge.rust-lang.org/release/crater.html">once per release</a> (possibly including multiple beta releases),
+and <a href="https://rustc-dev-guide.rust-lang.org/tests/crater.html">on-demand as requested by a Rust team member</a>, about 275 times a year in total, nearly continuously.
+Each <a href="https://crater-reports.s3.amazonaws.com/beta-1.100/config.json">run</a> takes about 40,000 CPU-hours.
+At <a href="https://cloud.google.com/compute/all-pricing">full pricing</a>, it would cost about $1,300 per run.
+Accounting for smaller subsets and cancelled runs, Rust would spend about <a href="https://github.com/rust-lang/simpleinfra/blob/2118294ae60198a09d1cc23675bc398ed77f492d/terraform/crater/main.tf">$200,000 USD on Crater in a year</a> if it paid full pricing.</p>
+<h3 id="cdn-egress">CDN Egress<a class="zola-anchor" href="#cdn-egress" aria-label="Anchor link for: cdn-egress"></a>
+</h3>
+<p>Fastly <a href="https://www.fastly.com/customers/rust-foundation">reports</a> that the Rust Foundation used about 2.5 <em>petabytes per month</em> in 2024; it's likely higher now.
+Naïvely extending their <a href="https://www.fastly.com/pricing">8 cents/GB</a> to that scale would give $2,400,000 USD per-year;
+but if we compare against CloudFront's pay-as-you-go <a href="https://aws.amazon.com/cloudfront/pricing/">blended pricing</a> of 3 cents/GB for the first 5 PB, a large company would probably pay closer to $1,000,000 USD.
+It's still a staggering amount of money.</p>
+<section class="footnotes">
+<ol class="footnotes-list">
+<li id="fn-7">
+<p>I think LLMs could make breaking changes much easier for users by writing migration tooling that handles <em>every</em> breaking change, a-la <a href="https://github.com/ast-grep/ast-grep">ast-grep</a>. <a href="#fr-7-1">↩</a></p>
+</li>
+<li id="fn-5">
+<p>See the <a href="https://leanprover-community.github.io/blog/posts/riemann-hypothesis">proof of the Riemann Hypothesis</a> for similar controversies in mathematics. <a href="#fr-5-1">↩</a></p>
+</li>
+<li id="fn-6">
+<p>see appendix <a href="#fr-6-1">↩</a></p>
+</li>
+<li id="fn-2">
+<p>This is <em>after</em> quite a lot of <a href="https://rustfoundation.org/wp-content/uploads/2025/08/technology-report-2025.pdf#page=16">cost-optimization</a> was done during 2025, each workflow used to use a lot more runner-hours. <a href="#fr-2-1">↩</a></p>
+</li>
+</ol>
+</section>
+
+    
+      <hr>
+      <p><i>This post is continued in <a href="&#x2F;open-source-is-about-interface-design&#x2F;" rel="next">Open Source is about design work</a>.</i></p>
+    
+  </div>
+</article>
+
+<hr>
+  
+  
+  
+  
+  
+  
+  
+  
+    
+    
+  
+  
+    
+    
+  
+<small>Discuss on
+    <a href="https:&#x2F;&#x2F;hn.algolia.com&#x2F;?query=jyn.dev&#x2F;funding-incentives-for-oss-are-changing&#x2F;&amp;type=story">Hacker News</a>,
+    
+    <a href="https:&#x2F;&#x2F;lobste.rs&#x2F;stories&#x2F;url&#x2F;latest?url=https:&#x2F;&#x2F;jyn.dev&#x2F;funding-incentives-for-oss-are-changing&#x2F;">Lobste.rs</a>,
+    
+    <a href="https:&#x2F;&#x2F;tech.lgbt&#x2F;@jyn&#x2F;117779248098800826">Mastodon</a>, or
+    <a href="https:&#x2F;&#x2F;bsky.app&#x2F;profile&#x2F;jyn.dev&#x2F;post&#x2F;3n4kjskgybs2p">Bluesky</a></small>
+
+
+      </div>
+    </main>
+
+    <footer class="site-footer">
+
+  <div class="wrapper">
+
+    <div class="footer-col-wrapper">
+      <div class="footer-col footer-col-1">
+        <h2 class="footer-heading"><a href="https://jyn.dev">the website of jyn</a></h2>
+
+        <ul class="contact-list">
+            
+            <li><a href="mailto:blog@jyn.dev">blog@jyn.dev</a></li>
+            
+            
+            <li><a href="https://jyn.dev/assets/Resume.pdf">Resume</a>
+
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col-2">
+        <a type="application/atom+xml" href="/atom.xml"><img width="16px" class="icon" src="/assets/rss.png"> Subscribe via RSS</a>
+
+        <ul class="social-media-list">
+          
+          <li>
+            <a href="https://github.com/jyn514"><span class="icon icon--github"><svg role="img" aria-label="github logo" viewBox="0 0 16 16" width="16px" height="16px"><title>github logo</title><path fill="#828282" d="M7.999,0.431c-4.285,0-7.76,3.474-7.76,7.761 c0,3.428,2.223,6.337,5.307,7.363c0.388,0.071,0.53-0.168,0.53-0.374c0-0.184-0.007-0.672-0.01-1.32 c-2.159,0.469-2.614-1.04-2.614-1.04c-0.353-0.896-0.862-1.135-0.862-1.135c-0.705-0.481,0.053-0.472,0.053-0.472 c0.779,0.055,1.189,0.8,1.189,0.8c0.692,1.186,1.816,0.843,2.258,0.645c0.071-0.502,0.271-0.843,0.493-1.037 C4.86,11.425,3.049,10.76,3.049,7.786c0-0.847,0.302-1.54,0.799-2.082C3.768,5.507,3.501,4.718,3.924,3.65 c0,0,0.652-0.209,2.134,0.796C6.677,4.273,7.34,4.187,8,4.184c0.659,0.003,1.323,0.089,1.943,0.261 c1.482-1.004,2.132-0.796,2.132-0.796c0.423,1.068,0.157,1.857,0.077,2.054c0.497,0.542,0.798,1.235,0.798,2.082 c0,2.981-1.814,3.637-3.543,3.829c0.279,0.24,0.527,0.713,0.527,1.437c0,1.037-0.01,1.874-0.01,2.129 c0,0.208,0.14,0.449,0.534,0.373c3.081-1.028,5.302-3.935,5.302-7.362C15.76,3.906,12.285,0.431,7.999,0.431z"/></svg>
+</span><span class="username">jyn514</span></a>
+          </li>
+          
+
+          
+
+          
+
+          
+          <li>
+            <a href="https://www.linkedin.com/in/jynelson514">
+              <span class="icon icon--linkedin"><?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   version="1.1"
+   role="img"
+   aria-label="LinkedIn logo"
+   width="16"
+   height="16"
+   viewBox="0 0 16 16"
+   sodipodi:docname="icon-linkedin.svg"
+   inkscape:version="0.92.1 r15371">
+  <title>LinkedIn logo</title>
+  <metadata>
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title>LinkedIn logo</dc:title>
+        <cc:license
+           rdf:resource="http://creativecommons.org/licenses/by-sa/4.0/" />
+      </cc:Work>
+      <cc:License
+         rdf:about="http://creativecommons.org/licenses/by-sa/4.0/">
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Reproduction" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#Distribution" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Notice" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#Attribution" />
+        <cc:permits
+           rdf:resource="http://creativecommons.org/ns#DerivativeWorks" />
+        <cc:requires
+           rdf:resource="http://creativecommons.org/ns#ShareAlike" />
+      </cc:License>
+    </rdf:RDF>
+  </metadata>
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="667"
+     inkscape:window-height="429"
+     showgrid="false"
+     inkscape:zoom="4"
+     inkscape:cx="1.6884357e-08"
+     inkscape:cy="-8"
+     inkscape:window-x="182"
+     inkscape:window-y="326"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg2" />
+  <image
+     width="16"
+     height="16"
+     preserveAspectRatio="none"
+     style="image-rendering:optimizeQuality"
+     xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABHNCSVQICAgIfAhkiAAAAydJREFU eJztmz9MGlEcx7/vghY6gJbBQEmKJl3aREgYbKJGhk6dTIhjUybHykQ76tYwMbsUJ4emqUPbyQET GRxIpUnbgQTP5CJxwEMHz3/xdbiYatJ67+jJ78HdZ4T33n3f53jv3nvhGAAg/zEGDBYANgPGouhn ON8D+AZwlkchozGz8/dqYOwBdbauwnkLOE0qwGDBdZ0HAMbCwGBBAViaOgsdbEYBYxHqGGQwFlWo M1DjCaAOQI3rBfhECw4FBpCbjCM3NYqQ36x2eHKB4uYOihUVbeP8zkLeJQxvvnCrQkOBAZTnJ5CI BP/6fa15hPTyVk9KsBwCVp0HgEQkiPL8BIYCA46G6waWAnKT8Vs7f0UiEkRuMu5Epq5iLWBqVLgx O2VlwVLA1YQnQsjv67lh4PhjsNcmQksBhycXwo3ZKSsLlgKKmzvCjdkpKwvWAioqas0jy4ZqzSMU K6oTmbqKpYC2cY708tatEvp6IQT8kbC0Xr8xzg9PLrC0Xu/ZzgOCS+F+xvW7QdcLEF/mEZAeCyOb eoj48H3MjJkH17u6AVU3oOrHKDcOsPZz/7/mH6E5gL97IdbY268d179eNxkNojQ3LrQJA4CVqobF 9TpU3RAqfx3phkA2FcO311PCnQeAV6kYthemMft0xPb1pBKQTcXwfm68o7ohvw+fXqaQjIqLAyQS kB4Ld9z565Tnn9nakUojoORA5wHzl2DnYEYaAY+GA461ZedgRhoBThLy+4QnxL4UAJhzighSLoQ2 GgcoVnaw9mMfgHkyPftkBIvPHwsPlaTgY1Q6AStVDdkP32981jbOUapqKDda2F6YFjqnFH0cSjUE dnUDuc+//vm9qhsoVTWhtkQPc6USILKuvxoWTiGVgHKj1fVrSiWgbVifKqv6saPXlEqACJ3s+G5D KgFO310RJBPg7N0VQSoBFHgCqANQ4wmgDkCNJ4A6ADWeAOoA1HgCqANQ4wmgDkCN6wV4f5GhDkCN J4A6ADWK+S6tS+F8TzFfJHYrfEMBzvLg/IA6StfhvAWc5RUUMhpwmgC/XAXnTepcdw7nTfDLVeA0 iUJG+w1B+v3Clyog6wAAAABJRU5ErkJggg== "
+     id="image10"
+     x="0"
+     y="0" />
+</svg>
+</span>
+              <span class="username">jynelson514</span>
+            </a>
+          </li>
+          
+
+        </ul>
+      </div>
+
+      <div class="footer-col footer-col-3">
+        <p>LLMs are making software cheap, but not hardware</p>
+      </div>
+    </div>
+
+  </div>
+
+</footer>
+
+</body>
+</html>
