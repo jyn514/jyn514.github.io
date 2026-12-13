@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proposal timing checks</title>
+  <style>
+    body { margin: 0 auto; padding: 1rem; max-width: 46rem; font: 1rem/1.5 system-ui, sans-serif; }
+    nav ul { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; padding-left: 1.25rem; }
+    section { margin-block: 2rem; }
+    table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
+    caption { text-align: left; font-weight: bold; margin-bottom: .35rem; }
+    th, td { border-bottom: 1px solid; padding: .3rem .2rem; text-align: right; }
+    th:first-child { text-align: left; }
+    .fraction { white-space: nowrap; }
+    td small { display: block; }
+  </style>
+</head>
+<body>
+<main>
+  <h1>Proposal timing checks</h1>
+  <nav aria-label="Evidence bundle">
+    <ul>
+      <li><a href="index.html">Public opening</a></li>
+      <li><a href="readiness.html">First non-draft submission</a></li>
+      <li><a href="methods.html">Methods</a></li>
+      <li><a href="opening-outcomes.csv">Opening counts (CSV)</a></li>
+      <li><a href="ready-outcomes.csv">Non-draft counts (CSV)</a></li>
+    </ul>
+  </nav>
+  <p>Still waiting means no recorded decision or other final exit by that age.
+    In a range such as 3–5/10, 3 are known to be waiting at that age and up to 2 more could be waiting:
+    they had no exit at the cutoff but had not reached that age. Percentages are rounded.
+    The cutoff is December 10, 2026, 17:36:58 UTC; 2026 is partial.</p>
+  <section id="go">
+  <h2>Go: Does the proposal filter change the result?</h2>
+  <p>The broad set includes issues with a language proposal label or a <code>spec:</code> title.
+    The narrower set uses the title alone; every proposal in it also counts in the broad set.
+    Both sets exclude filings explicitly closed in favor of another issue.</p>
+  <table><caption>Still waiting at 365 days from public opening</caption><thead><tr><th scope="col">Year</th><th scope="col">Broad</th><th scope="col">Spec title</th></tr></thead><tbody>
+<tr><th scope="row">2019</th><td><span class="fraction">21/137</span><small>15.3%</small></td><td><span class="fraction">14/19</span><small>73.7%</small></td></tr>
+<tr><th scope="row">2020</th><td><span class="fraction">15/96</span><small>15.6%</small></td><td><span class="fraction">6/8</span><small>75.0%</small></td></tr>
+<tr><th scope="row">2021</th><td><span class="fraction">10/70</span><small>14.3%</small></td><td><span class="fraction">8/29</span><small>27.6%</small></td></tr>
+<tr><th scope="row">2022</th><td><span class="fraction">11/62</span><small>17.7%</small></td><td><span class="fraction">10/22</span><small>45.5%</small></td></tr>
+<tr><th scope="row">2023</th><td><span class="fraction">10/79</span><small>12.7%</small></td><td><span class="fraction">10/33</span><small>30.3%</small></td></tr>
+<tr><th scope="row">2024</th><td><span class="fraction">3/79</span><small>3.8%</small></td><td><span class="fraction">3/39</span><small>7.7%</small></td></tr>
+<tr><th scope="row">2025</th><td><span class="fraction">3–5/63</span><small>4.8%–7.9%</small></td><td><span class="fraction">2–3/34</span><small>5.9%–8.8%</small></td></tr>
+<tr><th scope="row">2026</th><td><span class="fraction">0–4/24</span><small>0.0%–16.7%</small></td><td><span class="fraction">0–3/18</span><small>0.0%–16.7%</small></td></tr>
+</tbody></table>
+  <table><caption>Declined and unclear at 365 days from public opening</caption><thead><tr><th scope="col">Year</th><th scope="col">Broad</th><th scope="col">Spec title</th></tr></thead><tbody>
+<tr><th scope="row">2019</th><td>93/137 declined<small>23/137 unclear</small></td><td>4/19 declined<small>1/19 unclear</small></td></tr>
+<tr><th scope="row">2020</th><td>56/96 declined<small>25/96 unclear</small></td><td>2/8 declined<small>0/8 unclear</small></td></tr>
+<tr><th scope="row">2021</th><td>45/70 declined<small>10/70 unclear</small></td><td>14/29 declined<small>2/29 unclear</small></td></tr>
+<tr><th scope="row">2022</th><td>37/62 declined<small>9/62 unclear</small></td><td>5/22 declined<small>2/22 unclear</small></td></tr>
+<tr><th scope="row">2023</th><td>50/79 declined<small>12/79 unclear</small></td><td>13/33 declined<small>3/33 unclear</small></td></tr>
+<tr><th scope="row">2024</th><td>58/79 declined<small>16/79 unclear</small></td><td>31/39 declined<small>3/39 unclear</small></td></tr>
+<tr><th scope="row">2025</th><td>46/63 declined<small>10/63 unclear</small></td><td>28/34 declined<small>1/34 unclear</small></td></tr>
+<tr><th scope="row">2026</th><td>12/24 declined<small>7/24 unclear</small></td><td>10/18 declined<small>4/18 unclear</small></td></tr>
+</tbody></table>
+  <p>Declined includes author withdrawals and documented intake refusals.
+    Unclear means the filing closed without a classified disposition; it can still include decisions on the merits.
+    The CSV and source rows distinguish the types of decline.</p>
+</section><section id="swift">
+  <h2>Swift: What changes when the clock starts at non-draft?</h2>
+  <p>Of the 54 Swift proposals opened in 2025, 49 reached first non-draft submission by the cutoff.
+    The two Swift rows use those same 49 proposals and exits, including 2 that became non-draft in 2026.
+    The readiness-year cohort also has 49 proposals, but it excludes the 2026 transitions and includes
+    2 proposals that opened before 2025. The Rust rows use the 2025 T-lang cohort for each clock.</p>
+  <table><caption>2025 still waiting by clock</caption><thead><tr><th scope="col">Cohort and clock</th><th scope="col">90 days</th><th scope="col">365 days</th></tr></thead><tbody>
+<tr><th scope="row">Swift · opening</th><td><span class="fraction">19/49</span><small>38.8%</small></td><td><span class="fraction">9/49</span><small>18.4%</small></td></tr>
+<tr><th scope="row">Swift · non-draft</th><td><span class="fraction">17/49</span><small>34.7%</small></td><td><span class="fraction">9/49</span><small>18.4%</small></td></tr>
+<tr><th scope="row">T-lang · opening</th><td><span class="fraction">37/41</span><small>90.2%</small></td><td><span class="fraction">30–31/41</span><small>73.2%–75.6%</small></td></tr>
+<tr><th scope="row">T-lang · non-draft</th><td><span class="fraction">37/41</span><small>90.2%</small></td><td><span class="fraction">30–31/41</span><small>73.2%–75.6%</small></td></tr>
+</tbody></table>
+</section><section id="rust">
+  <h2>Rust T-lang: How much do the year and age matter?</h2>
+  <table><caption>Still waiting from public opening</caption><thead><tr><th scope="col">Cohort</th><th scope="col">90 days</th><th scope="col">365 days</th><th scope="col">1,095 days</th></tr></thead><tbody>
+<tr><th scope="row">T-lang 2019</th><td><span class="fraction">24/38</span><small>63.2%</small></td><td><span class="fraction">17/38</span><small>44.7%</small></td><td><span class="fraction">4/38</span><small>10.5%</small></td></tr>
+<tr><th scope="row">T-lang 2020</th><td><span class="fraction">27/35</span><small>77.1%</small></td><td><span class="fraction">14/35</span><small>40.0%</small></td><td><span class="fraction">8/35</span><small>22.9%</small></td></tr>
+<tr><th scope="row">T-lang 2021</th><td><span class="fraction">11/20</span><small>55.0%</small></td><td><span class="fraction">8/20</span><small>40.0%</small></td><td><span class="fraction">7/20</span><small>35.0%</small></td></tr>
+<tr><th scope="row">T-lang 2022</th><td><span class="fraction">21/35</span><small>60.0%</small></td><td><span class="fraction">14/35</span><small>40.0%</small></td><td><span class="fraction">10/35</span><small>28.6%</small></td></tr>
+<tr><th scope="row">T-lang 2023</th><td><span class="fraction">46/62</span><small>74.2%</small></td><td><span class="fraction">32/62</span><small>51.6%</small></td><td><span class="fraction">25–26/62</span><small>40.3%–41.9%</small></td></tr>
+<tr><th scope="row">T-lang 2024</th><td><span class="fraction">48/66</span><small>72.7%</small></td><td><span class="fraction">42/66</span><small>63.6%</small></td><td><span class="fraction">0–38/66</span><small>0.0%–57.6%</small></td></tr>
+<tr><th scope="row">T-lang 2025</th><td><span class="fraction">37/41</span><small>90.2%</small></td><td><span class="fraction">30–31/41</span><small>73.2%–75.6%</small></td><td><span class="fraction">0–29/41</span><small>0.0%–70.7%</small></td></tr>
+<tr><th scope="row">T-lang 2026</th><td><span class="fraction">17–22/31</span><small>54.8%–71.0%</small></td><td><span class="fraction">0–19/31</span><small>0.0%–61.3%</small></td><td><span class="fraction">0–19/31</span><small>0.0%–61.3%</small></td></tr>
+<tr><th scope="row">Swift 2019</th><td><span class="fraction">24/43</span><small>55.8%</small></td><td><span class="fraction">12/43</span><small>27.9%</small></td><td><span class="fraction">11/43</span><small>25.6%</small></td></tr>
+</tbody></table>
+  <p>At both 90 and 365 days, the 2026 T-lang upper bound is below the 2025 lower bound. This compares the recorded 2026 cohort so far, which is partial. In 2019, a larger share of T-lang proposals than Swift proposals was still waiting at one year, but a smaller share was still waiting at three years. No proposal opened in 2024–2026 had reached 1,095 days at the cutoff;
+    their three-year upper bounds count only proposals with no exit by the cutoff.</p>
+</section>
+</main>
+</body>
+</html>

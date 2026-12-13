@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proposal outcomes — First non-draft submission</title>
+<style>
+  body { margin: 0 auto; padding: 1rem; max-width: 75rem; font: 1rem/1.5 system-ui, sans-serif; }
+  p { max-width: 78ch; }
+  nav ul { display: flex; flex-wrap: wrap; gap: .3rem 1.5rem; padding-left: 1.25rem; }
+  section { margin-block: 2rem; }
+  figure { margin: 0; }
+  .chart { overflow-x: auto; margin-block: .75rem; border: 1px solid #aeb8c7; }
+  img { display: block; height: auto; width: 100%; min-width: 51rem; }
+  img.wide { min-width: 60rem; }
+</style>
+<main>
+  <h1>Proposal outcomes</h1>
+  <nav aria-label="Cohort clock">
+    <strong>First non-draft submission</strong> · <a href="index.html">Public opening</a>
+  </nav>
+  <nav aria-label="Charts and data">
+    <ul>
+      <li><a href="#fixed">Fixed ages</a></li>
+      <li><a href="#outcomes">Outcome breakdown</a></li>
+      <li><a href="#steps">Step curves</a></li>
+      <li><a href="#heatmaps">Heatmaps</a></li>
+      <li><a href="checks.html">Comparison checks</a></li>
+      <li><a href="methods.html">Methods and source rows</a></li>
+      <li>Exact counts: <a href="ready-tables.md">tables (Markdown)</a> · <a href="ready-outcomes.csv">CSV</a></li>
+    </ul>
+  </nav>
+
+  <details>
+    <summary>What the charts measure</summary>
+    <p>The readiness clock starts at the first non-draft submission in the lineage. Only observed-ready proposals appear here; the outcome tables account for those not ready by the cutoff or with unknown readiness. Go has no draft issue state.</p>
+    <p>One row per documented proposal lineage. “Still waiting” means no recorded acceptance, rejection, or other final exit by that age. Rust’s dashed line includes the solid <code>T-lang</code> subgroup. Observation cutoff: December 10, 2026, 17:36:58 UTC.</p><p>These are times from a recorded filing to a recorded decision or other final exit. The projects do not admit the same kinds of proposals at the same stage. A long wait does not show who could take the next step. Use the outcome breakdown to distinguish decisions from closures and the comparison checks to see how changing the intake or clock affects the result.</p>
+  </details>
+
+  <section id="fixed">
+    <h2>Compare waits across cohort years</h2>
+    <figure>
+      <div class="chart" tabindex="0" role="region" aria-label="Fixed-age charts, scroll horizontally on narrow screens">
+        <img src="ready-waiting-by-cohort-year.svg" width="900" height="898" alt="Three line charts show the share still waiting by cohort year at 90 days, one year, and three years.">
+      </div>
+      <figcaption>Ranges show what incomplete follow-up allows. <a href="ready-waiting-by-cohort-year.svg">Open the fixed-age SVG</a>.</figcaption>
+    </figure>
+  </section>
+
+  <section id="outcomes">
+    <h2>Compare one-year outcomes</h2>
+    <figure>
+      <div class="chart" tabindex="0" role="region" aria-label="One-year outcome breakdown, scroll horizontally on narrow screens">
+        <img src="ready-outcomes.svg" width="940" height="935" alt="Stacked bars show seven one-year outcomes: accepted, declined, postponed, superseded, closed without a clear disposition, still waiting, or not yet known.">
+      </div>
+      <figcaption><a href="ready-tables.md">Exact counts at all five ages</a>. Declined includes author withdrawals and documented refusals at intake; the CSV keeps them separate. A close without a clear disposition can still reflect a decision on the merits. <a href="ready-outcomes.svg">Open the outcome SVG</a>.</figcaption>
+    </figure>
+  </section>
+
+  <section id="steps">
+    <h2>Compare waits within a cohort year</h2>
+    <figure>
+      <div class="chart" tabindex="0" role="region" aria-label="Step curves by cohort year, scroll horizontally on narrow screens">
+        <img class="wide" src="ready-waiting-by-age.svg" width="1120" height="1082" alt="Eight panels show the share waiting as proposals age. Shading indicates incomplete follow-up.">
+      </div>
+      <figcaption>Shading shows possible shares rather than confidence intervals. Lines stop at five years or the oldest age reached in the cohort. <a href="ready-waiting-by-age.svg">Open the step-curve SVG</a>.</figcaption>
+    </figure>
+  </section>
+
+  <section id="heatmaps">
+    <h2>Scan all cohorts and ages</h2>
+    <figure>
+      <div class="chart" tabindex="0" role="region" aria-label="Heatmaps by project, scroll horizontally on narrow screens">
+        <img src="ready-waiting-heatmaps.svg" width="940" height="1026" alt="Five heatmaps show the waiting percentages and denominators by cohort. Darker cells mean larger shares still waiting.">
+      </div>
+      <figcaption>Split cells show ranges from incomplete follow-up. <a href="ready-waiting-heatmaps.svg">Open the heatmap SVG</a>.</figcaption>
+    </figure>
+  </section>
+</main>

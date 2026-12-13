@@ -1,0 +1,270 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 935" width="940" height="935" role="img" aria-labelledby="title desc" font-family="DejaVu Sans, sans-serif">
+  <title id="title">What happened by one year?</title>
+  <desc id="desc">Five panels show the one-year outcome for each cohort year: accepted, declined, postponed, superseded, closed without a clear disposition, still waiting, or not yet known. Declined includes withdrawals and refusals at intake. Exact counts and all ages are in the outcome tables.</desc>
+  <rect x="0" y="0" width="940" height="935" fill="white" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="42" font-size="28" font-weight="bold" text-anchor="start" fill="#253046">What happened by one year?</text>
+  <text x="30" y="70" font-size="15" font-weight="normal" text-anchor="start" fill="#253046">Public opening cohorts · percentages use the full cohort</text>
+  <rect x="30" y="91" width="13" height="13" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <text x="49" y="102" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Accepted</text>
+  <rect x="125" y="91" width="13" height="13" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <text x="144" y="102" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Declined</text>
+  <rect x="216" y="91" width="13" height="13" fill="#3b6493" stroke="none" rx="0" opacity="1" />
+  <text x="235" y="102" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Postponed</text>
+  <rect x="321" y="91" width="13" height="13" fill="#64b5aa" stroke="none" rx="0" opacity="1" />
+  <text x="340" y="102" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Superseded</text>
+  <rect x="429" y="91" width="13" height="13" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <text x="448" y="102" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Closed without clear disposition</text>
+  <rect x="679" y="91" width="13" height="13" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="698" y="102" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Still waiting</text>
+  <rect x="796" y="91" width="13" height="13" fill="#dce2eb" stroke="none" rx="0" opacity="1" />
+  <text x="815" y="102" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Not yet known</text>
+  <text x="30" y="143" font-size="18" font-weight="bold" text-anchor="start" fill="#253046">Rust (T-lang)</text>
+  <text x="30" y="172" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2019</text>
+  <rect x="83" y="159" width="83.368" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="166.368" y="159" width="9.263" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="175.632" y="159" width="37.053" height="16" fill="#3b6493" stroke="none" rx="0" opacity="1" />
+  <rect x="212.684" y="159" width="64.842" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="277.526" y="159" width="157.474" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="195" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2020</text>
+  <rect x="83" y="182" width="110.629" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="193.629" y="182" width="20.114" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="213.743" y="182" width="20.114" height="16" fill="#3b6493" stroke="none" rx="0" opacity="1" />
+  <rect x="233.857" y="182" width="10.057" height="16" fill="#64b5aa" stroke="none" rx="0" opacity="1" />
+  <rect x="243.914" y="182" width="50.286" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="294.2" y="182" width="140.8" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="218" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2021</text>
+  <rect x="83" y="205" width="123.2" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="206.2" y="205" width="70.4" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="276.6" y="205" width="17.6" height="16" fill="#3b6493" stroke="none" rx="0" opacity="1" />
+  <rect x="294.2" y="205" width="140.8" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="241" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2022</text>
+  <rect x="83" y="228" width="150.857" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="233.857" y="228" width="20.114" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="253.971" y="228" width="40.229" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="294.2" y="228" width="140.8" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="264" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2023</text>
+  <rect x="83" y="251" width="96.516" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="179.516" y="251" width="11.355" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="190.871" y="251" width="62.452" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="253.323" y="251" width="181.677" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="287" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2024</text>
+  <rect x="83" y="274" width="90.667" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="173.667" y="274" width="5.333" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="179" y="274" width="32" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="211" y="274" width="224" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="310" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2025</text>
+  <rect x="83" y="297" width="34.341" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="117.341" y="297" width="17.171" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="134.512" y="297" width="34.341" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="168.854" y="297" width="257.561" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <rect x="426.415" y="297" width="8.585" height="16" fill="#dce2eb" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="333" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2026*</text>
+  <rect x="83" y="320" width="45.419" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="128.419" y="320" width="90.839" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="219.258" y="320" width="215.742" height="16" fill="#dce2eb" stroke="none" rx="0" opacity="1" />
+  <text x="83" y="361" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">0%</text>
+  <text x="171" y="361" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">25%</text>
+  <text x="259" y="361" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">50%</text>
+  <text x="347" y="361" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">75%</text>
+  <text x="435" y="361" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">100%</text>
+  <text x="488" y="143" font-size="18" font-weight="bold" text-anchor="start" fill="#253046">Rust (all RFCs)</text>
+  <text x="488" y="172" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2019</text>
+  <rect x="541" y="159" width="97.542" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="638.542" y="159" width="4.241" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="642.783" y="159" width="16.964" height="16" fill="#3b6493" stroke="none" rx="0" opacity="1" />
+  <rect x="659.747" y="159" width="59.373" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="719.12" y="159" width="173.88" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="195" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2020</text>
+  <rect x="541" y="182" width="128.333" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="669.333" y="182" width="7.333" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="676.667" y="182" width="7.333" height="16" fill="#3b6493" stroke="none" rx="0" opacity="1" />
+  <rect x="684" y="182" width="3.667" height="16" fill="#64b5aa" stroke="none" rx="0" opacity="1" />
+  <rect x="687.667" y="182" width="102.667" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="790.333" y="182" width="102.667" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="218" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2021</text>
+  <rect x="541" y="205" width="171.111" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="712.111" y="205" width="19.556" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="731.667" y="205" width="4.889" height="16" fill="#3b6493" stroke="none" rx="0" opacity="1" />
+  <rect x="736.556" y="205" width="39.111" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="775.667" y="205" width="117.333" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="241" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2022</text>
+  <rect x="541" y="228" width="114.286" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="655.286" y="228" width="9.143" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="664.429" y="228" width="77.714" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="742.143" y="228" width="150.857" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="264" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2023</text>
+  <rect x="541" y="251" width="97.613" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="638.613" y="251" width="5.916" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="644.529" y="251" width="82.824" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="727.353" y="251" width="165.647" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="287" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2024</text>
+  <rect x="541" y="274" width="115.077" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="656.077" y="274" width="10.154" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="666.231" y="274" width="3.385" height="16" fill="#3b6493" stroke="none" rx="0" opacity="1" />
+  <rect x="669.615" y="274" width="3.385" height="16" fill="#64b5aa" stroke="none" rx="0" opacity="1" />
+  <rect x="673" y="274" width="54.154" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="727.154" y="274" width="165.846" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="310" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2025</text>
+  <rect x="541" y="297" width="80.457" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="621.457" y="297" width="10.057" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="631.514" y="297" width="5.029" height="16" fill="#64b5aa" stroke="none" rx="0" opacity="1" />
+  <rect x="636.543" y="297" width="60.343" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="696.886" y="297" width="191.086" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <rect x="887.971" y="297" width="5.029" height="16" fill="#dce2eb" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="333" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2026*</text>
+  <rect x="541" y="320" width="83.111" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="624.111" y="320" width="24.444" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="648.556" y="320" width="102.667" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="751.222" y="320" width="141.778" height="16" fill="#dce2eb" stroke="none" rx="0" opacity="1" />
+  <text x="541" y="361" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">0%</text>
+  <text x="629" y="361" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">25%</text>
+  <text x="717" y="361" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">50%</text>
+  <text x="805" y="361" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">75%</text>
+  <text x="893" y="361" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">100%</text>
+  <text x="30" y="391" font-size="18" font-weight="bold" text-anchor="start" fill="#253046">Swift</text>
+  <text x="30" y="420" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2019</text>
+  <rect x="83" y="407" width="180.093" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="263.093" y="407" width="16.372" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="279.465" y="407" width="57.302" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="336.767" y="407" width="98.233" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="443" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2020</text>
+  <rect x="83" y="430" width="226.286" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="309.286" y="430" width="12.571" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="321.857" y="430" width="12.571" height="16" fill="#64b5aa" stroke="none" rx="0" opacity="1" />
+  <rect x="334.429" y="430" width="37.714" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="372.143" y="430" width="62.857" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="466" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2021</text>
+  <rect x="83" y="453" width="244.87" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="327.87" y="453" width="7.652" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="335.522" y="453" width="15.304" height="16" fill="#64b5aa" stroke="none" rx="0" opacity="1" />
+  <rect x="350.826" y="453" width="45.913" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="396.739" y="453" width="38.261" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="489" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2022</text>
+  <rect x="83" y="476" width="264" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="347" y="476" width="6.769" height="16" fill="#64b5aa" stroke="none" rx="0" opacity="1" />
+  <rect x="353.769" y="476" width="33.846" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="387.615" y="476" width="47.385" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="512" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2023</text>
+  <rect x="83" y="499" width="166.4" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="249.4" y="499" width="25.6" height="16" fill="#64b5aa" stroke="none" rx="0" opacity="1" />
+  <rect x="275" y="499" width="57.6" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="332.6" y="499" width="102.4" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="535" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2024</text>
+  <rect x="83" y="522" width="294.698" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="377.698" y="522" width="16.372" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="394.07" y="522" width="40.93" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="558" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2025</text>
+  <rect x="83" y="545" width="241.185" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="324.185" y="545" width="6.519" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="330.704" y="545" width="13.037" height="16" fill="#64b5aa" stroke="none" rx="0" opacity="1" />
+  <rect x="343.741" y="545" width="6.519" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="350.259" y="545" width="84.741" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="581" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2026*</text>
+  <rect x="83" y="568" width="189.895" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="272.895" y="568" width="9.263" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="282.158" y="568" width="4.632" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="286.789" y="568" width="148.211" height="16" fill="#dce2eb" stroke="none" rx="0" opacity="1" />
+  <text x="83" y="609" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">0%</text>
+  <text x="171" y="609" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">25%</text>
+  <text x="259" y="609" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">50%</text>
+  <text x="347" y="609" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">75%</text>
+  <text x="435" y="609" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">100%</text>
+  <text x="488" y="391" font-size="18" font-weight="bold" text-anchor="start" fill="#253046">Go (broad)</text>
+  <text x="488" y="420" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2019</text>
+  <rect x="541" y="407" width="238.949" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="779.949" y="407" width="59.095" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="839.044" y="407" width="53.956" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="443" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2020</text>
+  <rect x="541" y="430" width="205.333" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="746.333" y="430" width="91.667" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="838" y="430" width="55" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="466" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2021</text>
+  <rect x="541" y="453" width="20.114" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="561.114" y="453" width="226.286" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="787.4" y="453" width="5.029" height="16" fill="#64b5aa" stroke="none" rx="0" opacity="1" />
+  <rect x="792.429" y="453" width="50.286" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="842.714" y="453" width="50.286" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="489" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2022</text>
+  <rect x="541" y="476" width="28.387" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="569.387" y="476" width="210.065" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="779.452" y="476" width="51.097" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="830.548" y="476" width="62.452" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="512" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2023</text>
+  <rect x="541" y="499" width="31.19" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="572.19" y="499" width="222.785" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="794.975" y="499" width="53.468" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="848.443" y="499" width="44.557" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="535" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2024</text>
+  <rect x="541" y="522" width="8.911" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="549.911" y="522" width="258.43" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="808.342" y="522" width="71.291" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="879.633" y="522" width="13.367" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="558" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2025</text>
+  <rect x="541" y="545" width="11.175" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="552.175" y="545" width="257.016" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="809.19" y="545" width="55.873" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="865.063" y="545" width="16.762" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <rect x="881.825" y="545" width="11.175" height="16" fill="#dce2eb" stroke="none" rx="0" opacity="1" />
+  <text x="488" y="581" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2026*</text>
+  <rect x="541" y="568" width="14.667" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="555.667" y="568" width="176" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="731.667" y="568" width="102.667" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="834.333" y="568" width="58.667" height="16" fill="#dce2eb" stroke="none" rx="0" opacity="1" />
+  <text x="541" y="609" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">0%</text>
+  <text x="629" y="609" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">25%</text>
+  <text x="717" y="609" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">50%</text>
+  <text x="805" y="609" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">75%</text>
+  <text x="893" y="609" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">100%</text>
+  <text x="30" y="639" font-size="18" font-weight="bold" text-anchor="start" fill="#253046">Python</text>
+  <text x="30" y="668" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2019</text>
+  <rect x="83" y="655" width="176" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="259" y="655" width="50.286" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="309.286" y="655" width="25.143" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="334.429" y="655" width="100.571" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="691" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2020</text>
+  <rect x="83" y="678" width="176" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="259" y="678" width="64" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="323" y="678" width="16" height="16" fill="#64b5aa" stroke="none" rx="0" opacity="1" />
+  <rect x="339" y="678" width="32" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="371" y="678" width="64" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="714" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2021</text>
+  <rect x="83" y="701" width="124.235" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="207.235" y="701" width="41.412" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="248.647" y="701" width="41.412" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="290.059" y="701" width="144.941" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="737" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2022</text>
+  <rect x="83" y="724" width="269.176" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="352.176" y="724" width="20.706" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="372.882" y="724" width="62.118" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="760" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2023</text>
+  <rect x="83" y="747" width="78.222" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="161.222" y="747" width="78.222" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="239.444" y="747" width="39.111" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="278.556" y="747" width="156.444" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="783" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2024</text>
+  <rect x="83" y="770" width="148.211" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="231.211" y="770" width="55.579" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="286.789" y="770" width="37.053" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="323.842" y="770" width="111.158" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="806" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2025</text>
+  <rect x="83" y="793" width="117.333" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="200.333" y="793" width="32" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="232.333" y="793" width="42.667" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="275" y="793" width="138.667" height="16" fill="#793d82" stroke="none" rx="0" opacity="1" />
+  <rect x="413.667" y="793" width="21.333" height="16" fill="#dce2eb" stroke="none" rx="0" opacity="1" />
+  <text x="30" y="829" font-size="12" font-weight="normal" text-anchor="start" fill="#516077">2026*</text>
+  <rect x="83" y="816" width="28.16" height="16" fill="#166751" stroke="none" rx="0" opacity="1" />
+  <rect x="111.16" y="816" width="14.08" height="16" fill="#a3382a" stroke="none" rx="0" opacity="1" />
+  <rect x="125.24" y="816" width="28.16" height="16" fill="#91651d" stroke="none" rx="0" opacity="1" />
+  <rect x="153.4" y="816" width="281.6" height="16" fill="#dce2eb" stroke="none" rx="0" opacity="1" />
+  <text x="83" y="857" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">0%</text>
+  <text x="171" y="857" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">25%</text>
+  <text x="259" y="857" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">50%</text>
+  <text x="347" y="857" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">75%</text>
+  <text x="435" y="857" font-size="12" font-weight="normal" text-anchor="middle" fill="#516077">100%</text>
+  <text x="488" y="639" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Declined includes withdrawals and refusals at intake.</text>
+  <text x="488" y="663" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Gray marks proposals still waiting at the cutoff</text>
+  <text x="488" y="687" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">before they reached one year.</text>
+  <text x="30" y="899" font-size="13" font-weight="normal" text-anchor="start" fill="#516077">*2026 is partial. Cutoff: December 10, 2026, 17:36:58 UTC.</text>
+</svg>
