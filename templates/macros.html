@@ -15,6 +15,16 @@
 		</ol>{% if start %}</details></div></div>{%endif%}
 {%- endmacro %}
 
+{% macro series_post(post, author, date_format="%b %-d, %Y") %}
+<li>
+  <span class="post-meta">
+    {{ post.date | date(format=date_format) }}
+    • author—{{ author }}
+  </span>
+  <h2><a class="post-link" href="{{ post.path }}">{{ post.title | safe }}</a></h2>
+</li>
+{% endmacro %}
+
 {#
 {%- macro format_content(resource) %}
 	{%- set content = resource.content %}

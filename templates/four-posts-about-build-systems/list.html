@@ -1,3 +1,4 @@
+{% import "macros.html" as macros %}
 {% extends "default.html" %}
 {% block description %}
   <meta name="description" content="I want a better build system without having to rewrite my code into Buck2.">
@@ -25,17 +26,8 @@ This is a group of posts about how build systems work today, and how they could 
     {% set term = terms | filter(attribute="name", value=n | as_str) | nth(n=0) %}
     {% if not term %} oops !!! {{name}} {%continue%}{%endif%}
     {% for post in term.pages %} {# always just a single post #}
-    <li>
-    {% set date_format = site.minima.date_format | default(value = "%b %-d, %Y") %}
-    <span class="post-meta">
-      {{ post.date | date(value = date_format) }}
-      • author—jyn
-    </span>
-
-    <h2>
-      <a class="post-link" href="{{ post.path }}">{{ post.title | safe }}</a>
-    </h2>
-    </li>
+      {% set date_format = site.minima.date_format | default(value="%b %-d, %Y") %}
+      {{ macros::series_post(post=post, author="jyn", date_format=date_format) }}
     {% endfor %}
   {% endfor %}
 </ol>
