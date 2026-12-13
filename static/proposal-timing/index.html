@@ -23,11 +23,12 @@
   </nav>
   <nav aria-label="Charts and data">
     <ul>
-      <li><a href="#fixed">Fixed ages</a></li>
+      <li><a href="#one-year">2025 outcomes at one year</a></li>
+      <li><a href="#fixed">Waiting by filing year</a></li>
       <li><a href="#rolling">Rolling heatmap</a></li>
-      <li><a href="#outcomes">Outcome breakdown</a></li>
-      <li><a href="#steps">Step curves</a></li>
-      <li><a href="#heatmaps">Heatmaps</a></li>
+      <li><a href="#outcomes">How proposals ended</a></li>
+      <li><a href="#steps">Waiting as proposals age</a></li>
+      <li><a href="#heatmaps">Waiting counts</a></li>
       <li><a href="checks.html">Comparison checks</a></li>
       <li><a href="methods.html">Methods and source rows</a></li>
       <li>Exact counts: <a href="opening-tables.md">tables (Markdown)</a> · <a href="opening-outcomes.csv">CSV</a></li>
@@ -40,19 +41,29 @@
     <p>One row per documented proposal lineage. “Still waiting” means no recorded acceptance, rejection, or other final exit by that age. Rust’s dashed line includes the solid <code>T-lang</code> subgroup. Observation cutoff: December 10, 2026, 17:36:58 UTC.</p><p>These are times from a recorded filing to a recorded decision or other final exit. The projects do not admit the same kinds of proposals at the same stage. A long wait does not show who could take the next step. Use the outcome breakdown to distinguish decisions from closures and the comparison checks to see how changing the intake or clock affects the result.</p>
   </details>
 
-  <section id="fixed">
-    <h2>Compare waits across cohort years</h2>
+  <section id="one-year">
+    <h2>2025 proposals after one year</h2>
     <figure>
-      <div class="chart" tabindex="0" role="region" aria-label="Fixed-age charts, scroll horizontally on narrow screens">
-        <img src="waiting-by-cohort-year.svg" width="900" height="898" alt="Three line charts show the share still waiting by cohort year at 90 days, one year, and three years.">
+      <div class="chart" tabindex="0" role="region" aria-label="2025 proposal outcomes, scroll horizontally on narrow screens">
+        <img src="2025-one-year-outcomes.svg" width="900" height="430" alt="Most 2025 Rust RFCs were still waiting after a year: 54–56% of all Rust RFCs and 73–76% of T-lang RFCs, compared with 39–45% for Python, 24% for Swift, and 5–8% for Go.">
       </div>
-      <figcaption>Ranges show what incomplete follow-up allows. <a href="waiting-by-cohort-year.svg">Open the fixed-age SVG</a>.</figcaption>
+      <figcaption><a href="2025-one-year-outcomes.svg">Open the one-year outcome SVG</a>. <a href="#outcomes">Compare outcomes across filing years</a>.</figcaption>
+    </figure>
+  </section>
+
+  <section id="fixed">
+    <h2>How did one-year waits change?</h2>
+    <figure>
+      <div class="chart" tabindex="0" role="region" aria-label="One-year waits by filing year, scroll horizontally on narrow screens">
+        <img src="one-year-proposal-waits.svg" width="880" height="480" alt="Percentage still waiting after one year by filing year, for Rust T-lang, all Rust RFCs, Swift, Go, and Python. Rust T-lang rose from 40% in 2022 to 73–76% in 2025.">
+      </div>
+      <figcaption>Vertical bars show possible values with incomplete follow-up. <a href="waiting-by-cohort-year.svg">Compare waits at 90 days, one year, and three years</a>.</figcaption>
     </figure>
   </section>
 
   <section id="rolling">
     <h2>Does the gap depend on where the filing year starts?</h2>
-    <p>Follow the dashed one-year line in the Rust T-lang and Swift panels. The January 2026 column covers filings during 2025. Move left to July 2025: the window now covers July 2024 through June 2025, and the gap is still visible.</p>
+    <p>Follow the dashed one-year line in the Rust T-lang and Swift panels. For filings during 2025, 73–76% of T-lang proposals and 24% of Swift proposals were still waiting after a year. Shift the filing window back six months, to July 2024–June 2025, and the comparison is 74% versus 20%.</p>
     <figure>
       <div class="chart" tabindex="0" role="region" aria-label="Rolling heatmap, scroll horizontally on narrow screens">
         <img class="wide" src="rolling-proposal-waits.svg" width="1040" height="1000" alt="Five heatmaps compare how many proposals are still waiting by filing window and age. Along the one-year line, Rust T-lang shows a higher share than Swift around the 2025 filing windows.">
@@ -62,17 +73,19 @@
   </section>
 
   <section id="outcomes">
-    <h2>Compare one-year outcomes</h2>
+    <h2>Did proposals get a decision or end another way?</h2>
+    <p>Compare the accepted and rejected segments across filing years. The gray segments separate other known endings from closures whose reasons are unclear.</p>
     <figure>
       <div class="chart" tabindex="0" role="region" aria-label="One-year outcome breakdown, scroll horizontally on narrow screens">
-        <img src="opening-outcomes.svg" width="940" height="935" alt="Stacked bars show seven one-year outcomes: accepted, declined, postponed, superseded, closed without a clear disposition, still waiting, or not yet known.">
+        <img src="opening-outcomes.svg" width="940" height="935" alt="One-year outcomes by project and year. Acceptance, rejection, other endings and unclear closures are separate. Known waiting is aligned at the right edge, beside hatched incomplete follow-up.">
       </div>
-      <figcaption><a href="opening-tables.md">Exact counts at all five ages</a>. Declined includes author withdrawals and documented refusals at intake; the CSV keeps them separate. A close without a clear disposition can still reflect a decision on the merits. <a href="opening-outcomes.svg">Open the outcome SVG</a>.</figcaption>
+      <figcaption>Each bar represents the full group for that year. Hatching shows incomplete follow-up. An unclear close can still reflect a decision on the merits. <a href="opening-tables.md">Read the exact counts</a> or <a href="opening-outcomes.svg">open the outcome SVG</a>.</figcaption>
     </figure>
   </section>
 
   <section id="steps">
-    <h2>Compare waits within a cohort year</h2>
+    <h2>Does the comparison change as proposals age?</h2>
+    <p>Follow two lines across the same panel to compare filings from the same year at different ages.</p>
     <figure>
       <div class="chart" tabindex="0" role="region" aria-label="Step curves by cohort year, scroll horizontally on narrow screens">
         <img class="wide" src="waiting-by-age.svg" width="1120" height="1082" alt="Eight panels show the share waiting as proposals age. Shading indicates incomplete follow-up.">
@@ -82,12 +95,7 @@
   </section>
 
   <section id="heatmaps">
-    <h2>Scan all cohorts and ages</h2>
-    <figure>
-      <div class="chart" tabindex="0" role="region" aria-label="Heatmaps by project, scroll horizontally on narrow screens">
-        <img src="waiting-heatmaps.svg" width="940" height="1026" alt="Five heatmaps show the waiting percentages and denominators by cohort. Darker cells mean larger shares still waiting.">
-      </div>
-      <figcaption>Split cells show ranges from incomplete follow-up. <a href="waiting-heatmaps.svg">Open the heatmap SVG</a>.</figcaption>
-    </figure>
+    <h2>How many proposals were still waiting?</h2>
+    <p><a href="opening-tables.md">Read the exact counts as a table</a> or <a href="waiting-heatmaps.svg">open the full cohort heatmap</a>.</p>
   </section>
 </main>

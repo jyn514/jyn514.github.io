@@ -12,9 +12,9 @@
   <line x1="261" y1="101" x2="284" y2="101" stroke="#8a6518" stroke-width="2.5" stroke-dasharray="5 3" />
   <text x="291" y="105" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Rust (all RFCs)</text>
   <line x1="409" y1="101" x2="432" y2="101" stroke="#126a54" stroke-width="2.5" />
-  <text x="439" y="105" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Go (broad)</text>
-  <line x1="537" y1="101" x2="560" y2="101" stroke="#693b90" stroke-width="2.5" />
-  <text x="567" y="105" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Python</text>
+  <text x="439" y="105" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Go</text>
+  <line x1="499" y1="101" x2="522" y2="101" stroke="#693b90" stroke-width="2.5" />
+  <text x="529" y="105" font-size="13" font-weight="normal" text-anchor="start" fill="#253046">Python</text>
   <text x="90" y="143" font-size="16" font-weight="bold" text-anchor="start" fill="#253046">2019</text>
   <line x1="90" y1="298" x2="548" y2="298" stroke="#aab5c5" stroke-width="1" />
   <text x="82" y="302" font-size="12" font-weight="normal" text-anchor="end" fill="#516077">0%</text>

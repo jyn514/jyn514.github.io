@@ -20,10 +20,10 @@
   </nav>
   <nav aria-label="Charts and data">
     <ul>
-      <li><a href="#fixed">Fixed ages</a></li>
-      <li><a href="#outcomes">Outcome breakdown</a></li>
-      <li><a href="#steps">Step curves</a></li>
-      <li><a href="#heatmaps">Heatmaps</a></li>
+      <li><a href="#fixed">Waiting by filing year</a></li>
+      <li><a href="#outcomes">How proposals ended</a></li>
+      <li><a href="#steps">Waiting as proposals age</a></li>
+      <li><a href="#heatmaps">Waiting counts</a></li>
       <li><a href="checks.html">Comparison checks</a></li>
       <li><a href="methods.html">Methods and source rows</a></li>
       <li>Exact counts: <a href="ready-tables.md">tables (Markdown)</a> · <a href="ready-outcomes.csv">CSV</a></li>
@@ -37,27 +37,30 @@
   </details>
 
   <section id="fixed">
-    <h2>Compare waits across cohort years</h2>
+    <h2>How did one-year waits change?</h2>
+    <p>Start with the top panel. The other panels show whether the comparison looks different after 90 days or three years.</p>
     <figure>
       <div class="chart" tabindex="0" role="region" aria-label="Fixed-age charts, scroll horizontally on narrow screens">
-        <img src="ready-waiting-by-cohort-year.svg" width="900" height="898" alt="Three line charts show the share still waiting by cohort year at 90 days, one year, and three years.">
+        <img src="ready-waiting-by-cohort-year.svg" width="900" height="898" alt="Percentage still waiting by year, with separate panels for one year, 90 days, and three years.">
       </div>
-      <figcaption>Ranges show what incomplete follow-up allows. <a href="ready-waiting-by-cohort-year.svg">Open the fixed-age SVG</a>.</figcaption>
+      <figcaption>Vertical bars show the range possible with incomplete follow-up. They are not connected to the trend lines. <a href="ready-waiting-by-cohort-year.svg">Open the fixed-age SVG</a>.</figcaption>
     </figure>
   </section>
 
   <section id="outcomes">
-    <h2>Compare one-year outcomes</h2>
+    <h2>Did proposals get a decision or end another way?</h2>
+    <p>Compare the accepted and rejected segments across filing years. The gray segments separate other known endings from closures whose reasons are unclear.</p>
     <figure>
       <div class="chart" tabindex="0" role="region" aria-label="One-year outcome breakdown, scroll horizontally on narrow screens">
-        <img src="ready-outcomes.svg" width="940" height="935" alt="Stacked bars show seven one-year outcomes: accepted, declined, postponed, superseded, closed without a clear disposition, still waiting, or not yet known.">
+        <img src="ready-outcomes.svg" width="940" height="935" alt="One-year outcomes by project and year. Acceptance, rejection, other endings and unclear closures are separate. Known waiting is aligned at the right edge, beside hatched incomplete follow-up.">
       </div>
-      <figcaption><a href="ready-tables.md">Exact counts at all five ages</a>. Declined includes author withdrawals and documented refusals at intake; the CSV keeps them separate. A close without a clear disposition can still reflect a decision on the merits. <a href="ready-outcomes.svg">Open the outcome SVG</a>.</figcaption>
+      <figcaption>Each bar represents the full group for that year. Hatching shows incomplete follow-up. An unclear close can still reflect a decision on the merits. <a href="ready-tables.md">Read the exact counts</a> or <a href="ready-outcomes.svg">open the outcome SVG</a>.</figcaption>
     </figure>
   </section>
 
   <section id="steps">
-    <h2>Compare waits within a cohort year</h2>
+    <h2>Does the comparison change as proposals age?</h2>
+    <p>Follow two lines across the same panel to compare filings from the same year at different ages.</p>
     <figure>
       <div class="chart" tabindex="0" role="region" aria-label="Step curves by cohort year, scroll horizontally on narrow screens">
         <img class="wide" src="ready-waiting-by-age.svg" width="1120" height="1082" alt="Eight panels show the share waiting as proposals age. Shading indicates incomplete follow-up.">
@@ -67,12 +70,7 @@
   </section>
 
   <section id="heatmaps">
-    <h2>Scan all cohorts and ages</h2>
-    <figure>
-      <div class="chart" tabindex="0" role="region" aria-label="Heatmaps by project, scroll horizontally on narrow screens">
-        <img src="ready-waiting-heatmaps.svg" width="940" height="1026" alt="Five heatmaps show the waiting percentages and denominators by cohort. Darker cells mean larger shares still waiting.">
-      </div>
-      <figcaption>Split cells show ranges from incomplete follow-up. <a href="ready-waiting-heatmaps.svg">Open the heatmap SVG</a>.</figcaption>
-    </figure>
+    <h2>How many proposals were still waiting?</h2>
+    <p><a href="ready-tables.md">Read the exact counts as a table</a> or <a href="ready-waiting-heatmaps.svg">open the full cohort heatmap</a>.</p>
   </section>
 </main>
