@@ -1,0 +1,21 @@
+{% import "macros.html" as macros %}
+{% extends "default.html" %}
+
+{% block content %}
+<h1 class="page-heading">{{ page.title }}</h1>
+
+{% if page.draft %}
+<aside class="secret"><button class="close" aria-label="Close" title="Click here to dismiss">
+  <strong>This is a draft series. Please do not share it.</strong>
+</button></aside>
+{% endif %}
+
+{{ page.content | safe }}
+
+<ol class="post-list">
+  {% for path in page.extra.series_posts %}
+    {% set post = get_page(path=path) %}
+    {{ macros::series_post(post=post, author=post.author | default(value=config.author)) }}
+  {% endfor %}
+</ol>
+{% endblock content %}
