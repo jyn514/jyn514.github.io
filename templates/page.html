@@ -46,20 +46,24 @@
 
   <div class="post-content" itemprop="articleBody">
     {{ macros::build_system_series_navigation(post=page) }}
+    {% set next_post = false %}
     {# Look in the build's pages so published posts won't link to a draft index. #}
     {% for series in root.pages | filter(attribute="relative_path", value="rust-llms-and-open-source-funding.md") %}
       {% for path in series.extra.series_posts %}
         {% if path == page.relative_path %}
-          {% set next_post = false %}
           {% if not loop.last %}
             {% set next_path = series.extra.series_posts | nth(n=loop.index) %}
-            {% set next_post = get_page(path=next_path) %}
+            {% set_global next_post = get_page(path=next_path) %}
           {% endif %}
           {{ macros::series_navigation(part=loop.index, total=series.extra.series_posts | length, path=series.path, title=series.title, next_post=next_post) }}
         {% endif %}
       {% endfor %}
     {% endfor %}
     {{ page.content | safe }}
+    {% if next_post %}
+      <hr>
+      <p><i>This post is continued in <a href="{{ next_post.path }}" rel="next">{{ next_post.title | safe }}</a>.</i></p>
+    {% endif %}
   </div>
 </article>
 {% if not page.extra.no_discuss %}
